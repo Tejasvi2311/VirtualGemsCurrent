@@ -1,0 +1,23 @@
+2026-04-09 13:33:31.889 [warning] [CursorProclistService] Native module unavailable; disabling proclist metrics: Cannot find module './build/Release/cursor_proclist.node'
+Require stack:
+- C:\Users\nisha\AppData\Local\Programs\cursor\resources\app\node_modules\cursor-proclist\index.js
+- C:\Users\nisha\AppData\Local\Programs\cursor\resources\app\out\main.js
+2026-04-09 13:33:32.184 [error] Error: Error mutex already exists
+    at ug.installMutex (file:///C:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/main.js:265:21582)
+2026-04-09 13:33:32.244 [info] updateURL https://api2.cursor.sh/updates/api/update/win32-x64-user/cursor/2.6.22/456281c5b604790c7a22f3b5d40db7b6f2d7186a6a28c993357dbf229a33e520/stable
+2026-04-09 13:33:32.245 [info] update#setState idle
+2026-04-09 13:34:03.306 [info] update#setState checking for updates
+2026-04-09 13:34:04.206 [info] update#setState downloading
+2026-04-09 13:35:01.940 [info] update#setState downloaded
+2026-04-09 13:35:01.944 [info] update#setState updating
+2026-04-09 13:35:17.105 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-09 13:35:17.131 [info] update#setState ready
+2026-04-09 13:37:15.977 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-09 13:38:49.534 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-09 13:51:16.050 [info] update#setState idle
+2026-04-09 13:54:51.763 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-09 14:02:18.623 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-09 14:02:25.258 [warning] [storage main] detected slow close() operation: Time: 3292ms, DB size: 32768b, Large Keys: __$__targetStorageMarker:2257, terminal.integrated.environmentVariableCollectionsV2:1468, composer.composerData:1082, workbench.view.debug.state:593, workbench.panel.viewContainersWorkspaceState:324
+2026-04-09 14:02:25.260 [warning] [storage main] detected slow close() operation: Time: 3418ms, DB size: 770048b, Large Keys: workbench.experiments.statsigBootstrap:287650, iconThemeData:96922, colorThemeData:40117, src.vs.platform.reactivestorage.browser.reactiveStorageServiceImpl.persistentStorage.applicationUser:7121, __$__targetStorageMarker:2400
+2026-04-09 14:02:27.641 [info] Extension host with pid 23408 exited with code: 0, signal: unknown.
+2026-04-09 14:02:28.722 [error] Extension host with pid 23408 still exists, forcefully killing it...

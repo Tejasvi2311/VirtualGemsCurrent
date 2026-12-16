@@ -1,0 +1,5 @@
+2026-04-13 12:45:20.414 [error] #2: https://api2.cursor.sh/extensions-control - error GET net::ERR_NAME_NOT_RESOLVED
+2026-04-13 14:46:15.502 [error] #3: https://api2.cursor.sh/extensions-control - error GET net::ERR_NETWORK_IO_SUSPENDED
+2026-04-14 17:03:25.935 [error] #4: https://api2.cursor.sh/extensions-control - error GET net::ERR_NETWORK_IO_SUSPENDED
+2026-04-18 10:46:27.212 [error] #5: https://api2.cursor.sh/extensions-control - error GET net::ERR_NETWORK_IO_SUSPENDED
+2026-04-18 18:44:47.009 [error] #13: https://api2.cursor.sh/extensions-control - error GET net::ERR_NETWORK_IO_SUSPENDED

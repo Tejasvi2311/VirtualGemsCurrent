@@ -1,0 +1,66 @@
+.page {
+  padding: 18px;
+}
+
+.page h1 {
+  margin: 0 0 6px 0;
+  font-size: 28px;
+}
+
+.page p {
+  margin: 0 0 16px 0;
+  color: rgba(233, 236, 245, 0.75);
+}
+
+.grid {
+  display: grid;
+  gap: 14px;
+}
+
+.grid.two {
+  grid-template-columns: 1fr 1fr;
+}
+
+@media (max-width: 900px) {
+  .grid.two {
+    grid-template-columns: 1fr;
+  }
+}
+
+.form {
+  display: grid;
+  gap: 12px;
+  max-width: 520px;
+}
+
+.field label {
+  display: block;
+  font-size: 13px;
+  margin: 0 0 6px 0;
+  color: rgba(233, 236, 245, 0.75);
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(233, 236, 245, 0.85);
+  font-size: 13px;
+}
+
+.hint {
+  font-size: 13px;
+  color: rgba(233, 236, 245, 0.7);
+}
+

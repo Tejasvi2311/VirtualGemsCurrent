@@ -1,0 +1,33 @@
+import "./PageShell.css";
+
+export default function VirtualTryOn() {
+  return (
+    <section className="card page">
+      <h1>Virtual Try-On</h1>
+      <p>
+        Preview how jewelry looks on you. This page will call your try-on API.
+      </p>
+
+      <div className="grid two">
+        <div className="card page">
+          <h1 style={{ fontSize: 18 }}>Inputs</h1>
+          <p className="hint">
+            Later: user image + selected jewelry image/ID.
+          </p>
+          <div className="row">
+            <span className="pill">Face Image</span>
+            <span className="pill">Jewelry Item</span>
+          </div>
+        </div>
+        <div className="card page">
+          <h1 style={{ fontSize: 18 }}>Output</h1>
+          <p className="hint">
+            Later: show returned preview image from{" "}
+            <span className="pill">POST /api/ai/virtual-tryon</span>.
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+}
+

@@ -1,0 +1,85 @@
+2026-04-09 14:03:56.762 [info] Constructor: scheduling initial write
+2026-04-09 14:03:56.762 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:03:58.653 [info] Lease change event received
+2026-04-09 14:03:58.770 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:03:59.428 [info] Lease change event received
+2026-04-09 14:03:59.435 [info] Lease change event received
+2026-04-09 14:03:59.544 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:03:59.598 [info] Lease change event received
+2026-04-09 14:03:59.706 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:04:01.420 [info] Lease change event received
+2026-04-09 14:04:01.421 [info] Lease change event received
+2026-04-09 14:04:01.532 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:04:05.004 [info] Lease change event received
+2026-04-09 14:04:05.110 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:05:24.354 [info] Lease change event received
+2026-04-09 14:05:24.372 [info] Lease change event received
+2026-04-09 14:05:24.476 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:05:56.909 [info] Lease change event received
+2026-04-09 14:05:57.016 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:06:14.406 [info] Constructor: scheduling initial write
+2026-04-09 14:06:14.406 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:06:14.787 [info] Lease change event received
+2026-04-09 14:06:14.790 [info] Lease change event received
+2026-04-09 14:06:14.845 [info] Lease change event received
+2026-04-09 14:06:14.951 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:06:15.616 [info] Lease change event received
+2026-04-09 14:06:15.617 [info] Lease change event received
+2026-04-09 14:06:15.733 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:06:18.410 [info] Lease change event received
+2026-04-09 14:06:18.421 [info] Lease change event received
+2026-04-09 14:06:18.533 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:07:00.140 [info] MCP filesystem sync check {"mcpFileSystemMeta":{"synced":true,"expectedServers":0,"actualServers":0,"serversMissing":0,"serversStale":0,"toolMismatches":0,"source":"workbench_lease","configuredServers":0,"configuredServersBucket":"0"},"mcpFsStructuredLogOptIn":true}
+2026-04-09 14:10:50.938 [info] Lease change event received
+2026-04-09 14:10:51.042 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:11:33.720 [info] MCP filesystem sync check {"mcpFileSystemMeta":{"synced":true,"expectedServers":0,"actualServers":0,"serversMissing":0,"serversStale":0,"toolMismatches":0,"source":"workbench_lease","configuredServers":0,"configuredServersBucket":"0"},"mcpFsStructuredLogOptIn":true}
+2026-04-09 14:12:17.344 [info] Lease change event received
+2026-04-09 14:12:17.456 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:12:41.891 [info] Lease change event received
+2026-04-09 14:12:41.995 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:12:43.842 [info] MCP filesystem sync check {"mcpFileSystemMeta":{"synced":true,"expectedServers":0,"actualServers":0,"serversMissing":0,"serversStale":0,"toolMismatches":0,"source":"workbench_lease","configuredServers":0,"configuredServersBucket":"0"},"mcpFsStructuredLogOptIn":true}
+2026-04-09 14:12:48.678 [info] Lease change event received
+2026-04-09 14:12:48.812 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:13:41.044 [info] MCP filesystem sync check {"mcpFileSystemMeta":{"synced":true,"expectedServers":0,"actualServers":0,"serversMissing":0,"serversStale":0,"toolMismatches":0,"source":"workbench_lease","configuredServers":0,"configuredServersBucket":"0"},"mcpFsStructuredLogOptIn":true}
+2026-04-09 14:14:32.741 [info] MCP filesystem sync check {"mcpFileSystemMeta":{"synced":true,"expectedServers":0,"actualServers":0,"serversMissing":0,"serversStale":0,"toolMismatches":0,"source":"workbench_lease","configuredServers":0,"configuredServersBucket":"0"},"mcpFsStructuredLogOptIn":true}
+2026-04-09 14:14:40.483 [info] Lease change event received
+2026-04-09 14:14:40.601 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:15:50.812 [info] Lease change event received
+2026-04-09 14:15:50.927 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:16:31.201 [info] Lease change event received
+2026-04-09 14:16:31.317 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:17:39.397 [info] Lease change event received
+2026-04-09 14:17:39.506 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:17:52.054 [info] Lease change event received
+2026-04-09 14:17:52.176 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:20:56.424 [info] Lease change event received
+2026-04-09 14:20:56.535 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:24:27.097 [info] Lease change event received
+2026-04-09 14:24:27.155 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:27:42.468 [info] MCP filesystem sync check {"mcpFileSystemMeta":{"synced":true,"expectedServers":0,"actualServers":0,"serversMissing":0,"serversStale":0,"toolMismatches":0,"source":"workbench_lease","configuredServers":0,"configuredServersBucket":"0"},"mcpFsStructuredLogOptIn":true}
+2026-04-09 14:28:45.578 [info] Lease change event received
+2026-04-09 14:28:45.721 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:29:53.944 [info] Lease change event received
+2026-04-09 14:29:54.046 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:30:14.405 [info] Lease change event received
+2026-04-09 14:30:14.507 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:30:37.535 [info] Lease change event received
+2026-04-09 14:30:37.655 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:33:50.792 [info] Lease change event received
+2026-04-09 14:33:50.793 [info] Lease change event received
+2026-04-09 14:33:50.916 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:33:51.813 [info] Lease change event received
+2026-04-09 14:33:51.927 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:34:59.468 [info] Lease change event received
+2026-04-09 14:34:59.578 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:38:54.168 [info] MCP filesystem sync check {"mcpFileSystemMeta":{"synced":true,"expectedServers":0,"actualServers":0,"serversMissing":0,"serversStale":0,"toolMismatches":0,"source":"workbench_lease","configuredServers":0,"configuredServersBucket":"0"},"mcpFsStructuredLogOptIn":true}
+2026-04-09 14:39:47.205 [info] Lease change event received
+2026-04-09 14:39:47.409 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:43:41.566 [info] Lease change event received
+2026-04-09 14:43:41.676 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:47:15.727 [info] Lease change event received
+2026-04-09 14:47:15.852 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:47:29.920 [info] Lease change event received
+2026-04-09 14:47:30.030 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-09 14:47:44.376 [info] Lease change event received
+2026-04-09 14:47:44.495 [info] fetchAndWrite: lease returned 0 tools across 0 clients

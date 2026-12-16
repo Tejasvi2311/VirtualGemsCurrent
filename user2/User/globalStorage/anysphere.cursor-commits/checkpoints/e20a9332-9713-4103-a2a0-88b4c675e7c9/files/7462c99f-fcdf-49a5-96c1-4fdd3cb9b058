@@ -1,0 +1,274 @@
+import { useEffect, useMemo, useRef, useState } from "react";
+import { FilesetResolver, FaceLandmarker } from "@mediapipe/tasks-vision";
+import { apiPost } from "../services/api";
+import "./PageShell.css";
+import "./VirtualTryOn.css";
+
+const MODEL_URL =
+  "https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task";
+
+function clamp(n, lo, hi) {
+  return Math.max(lo, Math.min(hi, n));
+}
+
+function lerp(a, b, t) {
+  return a + (b - a) * t;
+}
+
+function lerpPoint(prev, next, t) {
+  if (!prev) return next;
+  if (!next) return prev;
+  return { x: lerp(prev.x, next.x, t), y: lerp(prev.y, next.y, t) };
+}
+
+export default function VirtualTryOn() {
+  const videoRef = useRef(null);
+  const canvasRef = useRef(null);
+  const landmarkerRef = useRef(null);
+  const rafRef = useRef(0);
+  const lastVideoTimeRef = useRef(-1);
+  const lastBackendAtRef = useRef(0);
+  const anchorsRef = useRef(null);
+
+  const [cameraOn, setCameraOn] = useState(false);
+  const [status, setStatus] = useState("Idle");
+  const [error, setError] = useState("");
+
+  const canDraw = useMemo(() => cameraOn && !!landmarkerRef.current, [cameraOn]);
+
+  useEffect(() => {
+    let cancelled = false;
+
+    async function init() {
+      setStatus("Loading MediaPipe...");
+      setError("");
+      try {
+        const vision = await FilesetResolver.forVisionTasks(
+          "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@latest/wasm"
+        );
+        if (cancelled) return;
+        landmarkerRef.current = await FaceLandmarker.createFromOptions(vision, {
+          baseOptions: { modelAssetPath: MODEL_URL },
+          runningMode: "VIDEO",
+          numFaces: 1,
+          outputFaceBlendshapes: false,
+          outputFacialTransformationMatrixes: false,
+        });
+        if (cancelled) return;
+        setStatus("Ready");
+      } catch (e) {
+        if (cancelled) return;
+        setStatus("Failed");
+        setError(String(e?.message || e));
+      }
+    }
+
+    init();
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  useEffect(() => {
+    return () => {
+      cancelAnimationFrame(rafRef.current);
+      const v = videoRef.current;
+      const stream = v?.srcObject;
+      if (stream && typeof stream.getTracks === "function") {
+        for (const t of stream.getTracks()) t.stop();
+      }
+    };
+  }, []);
+
+  async function startCamera() {
+    setError("");
+    setStatus("Starting camera...");
+    try {
+      const stream = await navigator.mediaDevices.getUserMedia({
+        video: { facingMode: "user" },
+        audio: false,
+      });
+      const v = videoRef.current;
+      if (!v) return;
+      v.srcObject = stream;
+      await v.play();
+      setCameraOn(true);
+      setStatus("Camera on");
+    } catch (e) {
+      setStatus("Camera error");
+      setError(String(e?.message || e));
+    }
+  }
+
+  function stopCamera() {
+    cancelAnimationFrame(rafRef.current);
+    const v = videoRef.current;
+    const stream = v?.srcObject;
+    if (stream && typeof stream.getTracks === "function") {
+      for (const t of stream.getTracks()) t.stop();
+    }
+    if (v) v.srcObject = null;
+    setCameraOn(false);
+    setStatus("Camera off");
+  }
+
+  function ensureCanvasSize() {
+    const v = videoRef.current;
+    const c = canvasRef.current;
+    if (!v || !c) return false;
+    const w = v.videoWidth || 0;
+    const h = v.videoHeight || 0;
+    if (!w || !h) return false;
+    if (c.width !== w) c.width = w;
+    if (c.height !== h) c.height = h;
+    return true;
+  }
+
+  async function maybeCallBackend(landmarks, w, h) {
+    const now = performance.now();
+    if (now - lastBackendAtRef.current < 150) return;
+    lastBackendAtRef.current = now;
+    try {
+      const data = await apiPost("/api/ai/tryon/anchors", {
+        imageWidth: w,
+        imageHeight: h,
+        landmarks,
+      });
+      const next = data?.anchors;
+      if (!next) return;
+      const prev = anchorsRef.current;
+      anchorsRef.current = {
+        leftEar: lerpPoint(prev?.leftEar, next.leftEar, 0.35),
+        rightEar: lerpPoint(prev?.rightEar, next.rightEar, 0.35),
+        neckCenter: lerpPoint(prev?.neckCenter, next.neckCenter, 0.35),
+        sizes: data?.sizes || prev?.sizes || null,
+      };
+    } catch {
+      // Keep last anchors; backend may be offline while developing.
+    }
+  }
+
+  function drawFrame(faceLandmarks) {
+    const c = canvasRef.current;
+    if (!c) return;
+    const ctx = c.getContext("2d");
+    if (!ctx) return;
+    ctx.clearRect(0, 0, c.width, c.height);
+
+    // Face points
+    if (faceLandmarks && faceLandmarks.length) {
+      ctx.fillStyle = "rgba(0, 255, 128, 0.75)";
+      for (const p of faceLandmarks) {
+        const x = p.x * c.width;
+        const y = p.y * c.height;
+        ctx.beginPath();
+        ctx.arc(x, y, 1.2, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+
+    // Jewelry overlay from backend anchors
+    const a = anchorsRef.current;
+    if (!a?.leftEar || !a?.rightEar || !a?.neckCenter) return;
+    const earDist =
+      ((a.rightEar.x - a.leftEar.x) ** 2 + (a.rightEar.y - a.leftEar.y) ** 2) **
+      0.5;
+    const earringR = clamp(
+      a?.sizes?.earringRadius ?? 0.045 * earDist,
+      6,
+      40
+    );
+    const necklaceR = clamp(
+      a?.sizes?.necklaceRadius ?? 0.6 * earDist,
+      40,
+      520
+    );
+
+    // Earrings (simple gold studs)
+    ctx.fillStyle = "rgba(255, 205, 64, 0.95)";
+    ctx.strokeStyle = "rgba(255, 235, 180, 0.9)";
+    ctx.lineWidth = 2;
+    for (const ear of [a.leftEar, a.rightEar]) {
+      ctx.beginPath();
+      ctx.arc(ear.x, ear.y + earringR * 0.35, earringR, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+    }
+
+    // Necklace (curved arc)
+    const nc = a.neckCenter;
+    ctx.strokeStyle = "rgba(255, 205, 64, 0.95)";
+    ctx.lineWidth = clamp(necklaceR * 0.04, 2, 10);
+    ctx.beginPath();
+    ctx.arc(nc.x, nc.y, necklaceR, Math.PI * 0.15, Math.PI * 0.85, false);
+    ctx.stroke();
+
+    // Pendant
+    ctx.fillStyle = "rgba(255, 205, 64, 0.95)";
+    ctx.beginPath();
+    ctx.arc(nc.x, nc.y + necklaceR * 0.22, clamp(earringR * 0.9, 6, 22), 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  function loop() {
+    rafRef.current = requestAnimationFrame(loop);
+    const v = videoRef.current;
+    const landmarker = landmarkerRef.current;
+    if (!v || !landmarker) return;
+    if (!ensureCanvasSize()) return;
+
+    const now = performance.now();
+    if (v.currentTime === lastVideoTimeRef.current) return;
+    lastVideoTimeRef.current = v.currentTime;
+
+    const result = landmarker.detectForVideo(v, now);
+    const face = result?.faceLandmarks?.[0] || null;
+    drawFrame(face);
+
+    if (face) {
+      maybeCallBackend(face, v.videoWidth, v.videoHeight);
+    }
+  }
+
+  useEffect(() => {
+    if (!canDraw) return;
+    cancelAnimationFrame(rafRef.current);
+    rafRef.current = requestAnimationFrame(loop);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [canDraw]);
+
+  return (
+    <section className="card page">
+      <h1>Virtual Try-On (Webcam)</h1>
+      <p className="hint">
+        Webcam + MediaPipe face landmarks, with earrings and necklace overlays.
+      </p>
+
+      <div className="row" style={{ marginBottom: 12 }}>
+        {!cameraOn ? (
+          <button className="btn" onClick={startCamera}>
+            Start Camera
+          </button>
+        ) : (
+          <button className="btn" onClick={stopCamera}>
+            Stop Camera
+          </button>
+        )}
+        <span className="pill">Status: {status}</span>
+        {error ? <span className="pill tryonError">Error: {error}</span> : null}
+      </div>
+
+      <div className="tryonStage card">
+        <video
+          ref={videoRef}
+          className="tryonVideo"
+          playsInline
+          muted
+          autoPlay
+        />
+        <canvas ref={canvasRef} className="tryonCanvas" />
+      </div>
+    </section>
+  );
+}
+

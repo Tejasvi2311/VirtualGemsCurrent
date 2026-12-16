@@ -1,0 +1,27 @@
+2026-04-09 13:36:21.553 [info] [main] Log level: Info
+2026-04-09 13:36:21.554 [info] [main] Validating found git in: "C:\Program Files\Git\cmd\git.exe"
+2026-04-09 13:36:22.151 [info] [main] Using git "2.45.0.windows.1" from "C:\Program Files\Git\cmd\git.exe"
+2026-04-09 13:36:22.151 [info] [Model][doInitialScan] Initial repository scan started
+2026-04-09 13:36:22.161 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-04-09 13:36:24.127 [info] > git config --get remote.origin.url [1188ms] 
+2026-04-09 13:36:24.773 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [575ms] 
+2026-04-09 13:36:24.774 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-04-09 13:36:24.775 [info] > git config --get remote.origin.url [595ms] 
+2026-04-09 13:36:24.777 [info] > git log --skip=0 --max-count=1 --pretty=format:%H [607ms] 
+2026-04-09 13:36:24.777 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-04-09 13:36:25.697 [info] > git rev-parse --show-toplevel [787ms] (getGitRepoPathForWorkspacePath)
+2026-04-09 13:36:25.698 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-04-09 13:36:25.698 [info] > git rev-parse --verify origin/main [873ms] 
+2026-04-09 13:36:25.698 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-04-09 13:36:26.777 [info] > git rev-parse --verify origin/master [1067ms] 
+2026-04-09 13:36:26.778 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-04-09 13:36:27.036 [info] > git rev-parse --verify origin/develop [248ms] 
+2026-04-09 13:36:27.036 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-04-09 13:36:27.178 [info] > git branch -r [131ms] 
+2026-04-09 13:36:27.179 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-04-09 13:36:27.317 [info] > git config --get init.defaultBranch [128ms] 
+2026-04-09 13:36:29.779 [info] > git remote get-url --push origin [390ms] 
+2026-04-09 13:36:29.779 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-04-09 13:36:32.282 [info] > git config --global user.name [148ms] 
+2026-04-09 13:36:32.420 [info] > git config --global user.email [127ms] 
+2026-04-09 13:36:32.421 [info] [main] Stored git author name in global state: Nishank Maheshwar <nishankrmaheshwar@gmail.com>

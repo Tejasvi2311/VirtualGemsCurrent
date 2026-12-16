@@ -1,0 +1,19 @@
+import "./PageShell.css";
+
+export default function Cart() {
+  return (
+    <section className="card page">
+      <h1>Cart</h1>
+      <p>Your selected jewelry items will appear here.</p>
+
+      <div className="card page">
+        <h1 style={{ fontSize: 18 }}>Cart items</h1>
+        <p className="hint">
+          Later connect to <span className="pill">GET /api/cart</span>,{" "}
+          <span className="pill">POST /api/cart/add</span>.
+        </p>
+      </div>
+    </section>
+  );
+}
+

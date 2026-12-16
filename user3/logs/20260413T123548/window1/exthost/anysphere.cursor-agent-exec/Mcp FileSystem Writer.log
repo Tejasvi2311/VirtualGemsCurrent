@@ -1,0 +1,34 @@
+2026-04-13 12:36:24.684 [info] Constructor: scheduling initial write
+2026-04-13 12:36:24.684 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-13 12:36:26.695 [info] Lease change event received {"reason":"cursor_mcp_lease_settings"}
+2026-04-13 12:36:26.696 [info] Lease change event received {"reason":"cursor_mcp_lease_settings"}
+2026-04-13 12:36:26.808 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-13 12:36:27.828 [info] Lease change event received {"reason":"cursor_mcp_lease_settings"}
+2026-04-13 12:36:27.942 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-13 12:36:28.799 [info] Lease change event received {"reason":"cursor_mcp_lease_providers"}
+2026-04-13 12:36:28.801 [info] Lease change event received {"serverIdentifiers":["cursor-ide-browser"],"reason":"cursor_mcp_lease_server_status"}
+2026-04-13 12:36:28.855 [info] Lease change event received {"reason":"cursor_mcp_lease_settings"}
+2026-04-13 12:36:28.965 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-13 12:36:30.059 [info] Lease change event received {"reason":"cursor_mcp_lease_settings"}
+2026-04-13 12:36:30.169 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-13 12:40:01.939 [info] Lease change event received {"reason":"cursor_mcp_lease_settings"}
+2026-04-13 12:40:01.951 [info] Lease change event received {"reason":"cursor_mcp_lease_settings"}
+2026-04-13 12:40:02.054 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-13 12:40:28.667 [info] Constructor: scheduling initial write
+2026-04-13 12:40:28.667 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-13 12:40:29.312 [info] Lease change event received {"reason":"cursor_mcp_lease_providers"}
+2026-04-13 12:40:29.314 [info] Lease change event received {"serverIdentifiers":["cursor-ide-browser"],"reason":"cursor_mcp_lease_server_status"}
+2026-04-13 12:40:29.359 [info] Lease change event received {"serverIdentifiers":["cursor-ide-browser"],"reason":"cursor_mcp_lease_snapshot_store"}
+2026-04-13 12:40:29.462 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-13 12:40:38.299 [info] buildOptionsFromSnapshots completed in 2ms: 0 snapshots, 0 descriptors, 0 tools
+2026-04-13 12:40:38.306 [info] MCP filesystem sync check {"mcpFileSystemMeta":{"synced":true,"expectedServers":0,"actualServers":0,"serversMissing":0,"serversStale":0,"toolMismatches":0,"source":"snapshot","configuredServers":0,"configuredServersBucket":"0"},"mcpFsStructuredLogOptIn":true}
+2026-04-18 11:08:21.892 [info] buildOptionsFromSnapshots completed in 125ms: 0 snapshots, 0 descriptors, 0 tools
+2026-04-18 11:08:22.235 [info] MCP filesystem sync check {"mcpFileSystemMeta":{"synced":true,"expectedServers":0,"actualServers":0,"serversMissing":0,"serversStale":0,"toolMismatches":0,"source":"snapshot","configuredServers":0,"configuredServersBucket":"0"},"mcpFsStructuredLogOptIn":true}
+2026-04-18 11:21:05.104 [info] buildOptionsFromSnapshots completed in 3ms: 0 snapshots, 0 descriptors, 0 tools
+2026-04-18 11:21:05.115 [info] MCP filesystem sync check {"mcpFileSystemMeta":{"synced":true,"expectedServers":0,"actualServers":0,"serversMissing":0,"serversStale":0,"toolMismatches":0,"source":"snapshot","configuredServers":0,"configuredServersBucket":"0"},"mcpFsStructuredLogOptIn":true}
+2026-04-18 19:13:42.466 [info] buildOptionsFromSnapshots completed in 95ms: 0 snapshots, 0 descriptors, 0 tools
+2026-04-18 19:13:42.653 [info] MCP filesystem sync check {"mcpFileSystemMeta":{"synced":true,"expectedServers":0,"actualServers":0,"serversMissing":0,"serversStale":0,"toolMismatches":0,"source":"snapshot","configuredServers":0,"configuredServersBucket":"0"},"mcpFsStructuredLogOptIn":true}
+2026-04-18 19:36:57.892 [info] buildOptionsFromSnapshots completed in 28ms: 0 snapshots, 0 descriptors, 0 tools
+2026-04-18 19:36:58.041 [info] MCP filesystem sync check {"mcpFileSystemMeta":{"synced":true,"expectedServers":0,"actualServers":0,"serversMissing":0,"serversStale":0,"toolMismatches":0,"source":"snapshot","configuredServers":0,"configuredServersBucket":"0"},"mcpFsStructuredLogOptIn":true}
+2026-04-18 19:45:09.404 [info] buildOptionsFromSnapshots completed in 45ms: 0 snapshots, 0 descriptors, 0 tools
+2026-04-18 19:45:09.419 [info] MCP filesystem sync check {"mcpFileSystemMeta":{"synced":true,"expectedServers":0,"actualServers":0,"serversMissing":0,"serversStale":0,"toolMismatches":0,"source":"snapshot","configuredServers":0,"configuredServersBucket":"0"},"mcpFsStructuredLogOptIn":true}

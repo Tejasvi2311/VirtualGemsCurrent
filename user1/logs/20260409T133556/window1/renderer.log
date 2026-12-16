@@ -1,0 +1,417 @@
+2026-04-09 13:36:06.676 [info] [CursorExtensionIsolationService] Extension isolation gate is disabled, effective isolation is disabled
+2026-04-09 13:36:06.680 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-toolsai.datawrangler' wants API proposal 'debugFocus' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:36:06.681 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vscode.vscode-copilot-data-analysis' wants API proposal 'chatVariableResolver' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:36:06.682 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.python' wants API proposal 'terminalShellType' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:36:06.683 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.vscode-python-envs' wants API proposal 'terminalShellType' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:36:06.684 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.copilot-chat' wants API proposal 'chatReadonlyPromptReference' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:36:06.685 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-azuretools.vscode-azure-github-copilot' wants API proposal 'lmTools' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:36:06.686 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'vscjava.vscode-java-pack' wants API proposal 'lmTools' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:36:06.686 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'apidev.azure-api-center' wants API proposal 'chatParticipant' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:36:06.687 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'apidev.azure-api-center' wants API proposal 'languageModels' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:36:06.895 [warning] Missing property "alwaysKeepComposerInBound" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.896 [warning] Missing property "location2" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.897 [warning] Missing property "defaultCapabilities" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.898 [warning] Missing property "autoApplyFilesOutsideContext" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.899 [warning] Missing property "yoloCommandAllowlist" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.900 [warning] Missing property "yoloCommandDenylist" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.901 [warning] Missing property "smartAllowlistEnabled" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.902 [warning] Missing property "smartAllowlistDenylist" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.903 [warning] Missing property "yoloMcpToolsDisabled" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.903 [warning] Missing property "doNotShowYoloModeWarningAgain" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.904 [warning] Missing property "doNotShowFullYoloModeWarningAgain" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.905 [warning] Missing property "selectedFakeStreamerId" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.906 [warning] Missing property "yoloDeleteFileDisabled" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.907 [warning] Missing property "yoloOutsideWorkspaceDisabled" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.908 [warning] Missing property "yoloEnableRunEverything" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.909 [warning] Missing property "isWebSearchToolEnabled" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.910 [warning] Missing property "isWebSearchToolEnabled2" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.911 [warning] Missing property "isWebSearchToolEnabled3" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.911 [warning] Missing property "autoAcceptWebSearchTool" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.912 [warning] Missing property "isWebFetchToolEnabled" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.913 [warning] Missing property "webFetchDomainAllowlist" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.914 [warning] Missing property "autoApprovedModeTransitions" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.915 [warning] Missing property "autoRejectedModeTransitions" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.916 [warning] Missing property "backgroundComposerEnv" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.917 [warning] Missing property "useLegacyTerminalTool" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.918 [warning] Missing property "modes4" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.918 [warning] Missing property "codeBlockDisplayPreference" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.919 [warning] Missing property "thinkingLevel" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.920 [warning] Missing property "composerMigrationVersion" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.921 [warning] Missing property "mcpServers" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.922 [warning] Missing property "mcpDisabledTools" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.923 [warning] Missing property "availableDefaultModels2" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.924 [warning] Missing property "featureModelConfigs" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.924 [warning] Missing property "backgroundComposerState" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.925 [warning] Missing property "dialogDontAskAgainPreferences" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.926 [warning] Missing property "cursorIgnore" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.927 [warning] Missing property "teamAdminSettings" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.928 [warning] Missing property "shouldShowViewZoneWhenPreviewBoxIsClipped6" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.929 [warning] Missing property "isFirstLoadForAutoVariants" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.929 [warning] Missing property "cppModelsState" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.930 [warning] Missing property "aiSettings" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.930 [warning] Missing property "authenticationSettings" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.931 [warning] Missing property "websiteUrl" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.932 [warning] Missing property "backendUrl" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.932 [warning] Missing property "authClientId" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.933 [warning] Missing property "authDomain" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.933 [warning] Missing property "repoBackendUrl" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.934 [warning] Missing property "telemBackendUrl" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.935 [warning] Missing property "cmdkBackendUrl" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.936 [warning] Missing property "geoCppBackendUrl" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.936 [warning] Missing property "cppConfigBackendUrl" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.937 [warning] Missing property "bcProxyUrl" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.937 [warning] Missing property "agentBackendUrlPrivacy" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.938 [warning] Missing property "agentBackendUrlNonPrivacy" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.939 [warning] Missing property "credentialsDisplayName" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.940 [warning] Missing property "cmdLineHookState" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.941 [warning] Missing property "shouldOnlyImportOnAccept" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.942 [warning] Missing property "cppAutoImportDecorationStyle" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.942 [warning] Missing property "newUserData" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.943 [warning] Missing property "azureState" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.944 [warning] Missing property "personalDocs" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.944 [warning] Missing property "cppInCmdF" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.945 [warning] Missing property "cppTriggerInComments" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.946 [warning] Missing property "cppShowWhitespaceOnlyChanges" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.947 [warning] Missing property "cppConfig" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.948 [warning] Missing property "indexRepository" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.949 [warning] Missing property "haveNotImportedFromVSC" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.949 [warning] Missing property "shouldAutoParseCmdKLinks" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.950 [warning] Missing property "autoCreateNewChatAfterTimeout" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.951 [warning] Missing property "isFileSyncClientEnabled" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.952 [warning] Missing property "membershipType" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.953 [warning] Missing property "fastApplyModelType" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.954 [warning] Missing property "explicitlyEnableSemanticSearch" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.955 [warning] Missing property "backgroundComposerEnv" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.955 [warning] Missing property "preferredEmbeddingModel" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.956 [warning] Missing property "oneTimeSettings" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.957 [warning] Missing property "eligibleForSnippetLearning" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.958 [warning] Missing property "goneThroughCodeSnippetOnboarding" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.959 [warning] Missing property "goneThroughCodeSnippetChangeManagement" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.960 [warning] Missing property "hasResetModelOnce" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.960 [warning] Missing property "rpcFileLoggerEnabled" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:06.961 [warning] Missing property "rpcFileLoggerFolder" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:36:07.051 [info] [storage] Database optimization (VACUUM) is disabled via feature flag
+2026-04-09 13:36:08.216 [warning] Unexpected error checking unified sidebar visibility: Index out of bounds
+2026-04-09 13:36:08.217 [warning] Unexpected error checking unified sidebar visibility: Index out of bounds
+2026-04-09 13:36:08.220 [warning] Unexpected error checking unified sidebar visibility: Index out of bounds
+2026-04-09 13:36:08.221 [warning] Unexpected error checking unified sidebar visibility: Index out of bounds
+2026-04-09 13:36:08.223 [warning] Unexpected error checking unified sidebar visibility: Index out of bounds
+2026-04-09 13:36:08.224 [warning] Unexpected error checking unified sidebar visibility: Index out of bounds
+2026-04-09 13:36:08.226 [warning] Unexpected error checking unified sidebar visibility: Index out of bounds
+2026-04-09 13:36:08.228 [warning] Unexpected error checking unified sidebar visibility: Index out of bounds
+2026-04-09 13:36:08.229 [warning] Unexpected error checking unified sidebar visibility: Index out of bounds
+2026-04-09 13:36:08.231 [warning] Unexpected error checking unified sidebar visibility: Index out of bounds
+2026-04-09 13:36:08.922 [info] Started local extension host with pid 22512.
+2026-04-09 13:36:11.941 [info] [WorktreeCleanupCron] Registering cleanup task with interval of 6 hours
+2026-04-09 13:36:11.943 [info] [WorktreeCleanupCron] Cleanup task registered with interval of 6 hours (21600000ms)
+2026-04-09 13:36:13.521 [info] [Debug] Registered command palette action: debug.classifyRecentConversations
+2026-04-09 13:36:13.522 [info] [Debug] Registered command palette action: debug.getLayoutState
+2026-04-09 13:36:13.522 [info] [Debug] Registered command palette action: debug.simulateSidebarBug
+2026-04-09 13:36:13.523 [info] [Debug] Registered command palette action: debug.simulateLeftIconFlippedHenryBug
+2026-04-09 13:36:13.524 [info] [Debug] Registered command palette action: debug.setSidebarPosition
+2026-04-09 13:36:13.525 [info] [Debug] Registered command palette action: debug.toggleSyncMode
+2026-04-09 13:36:13.525 [info] [Debug] Registered command palette action: debug.toggleAgentMode
+2026-04-09 13:36:13.528 [info] [Debug] Registered command palette action: debug.testLayoutPersistence
+2026-04-09 13:36:13.529 [info] [Debug] Registered command palette action: debug.logComposer
+2026-04-09 13:36:13.529 [info] [Debug] Registered command palette action: debug.getContextKeyValue
+2026-04-09 13:36:13.531 [info] [Debug] Registered command palette action: debug.getApplicationProperty
+2026-04-09 13:36:13.531 [info] [Debug] Registered command palette action: debug.testLinearIssues
+2026-04-09 13:36:13.631 [info] OpenInBrowserWatcher: Initializing terminal log watcher
+2026-04-09 13:36:13.704 [info] [Cursor Proclist Polling] Local collection disabled by config
+2026-04-09 13:36:17.465 [info] [perf] Render performance baseline is 58ms
+2026-04-09 13:36:20.945 [info] [LocalProcessExtensionHost] getDefaultShell result: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2026-04-09 13:36:20.948 [info] [LocalProcessExtensionHost] Final userTerminalHint: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2026-04-09 13:36:21.058 [info] [MainThreadCursor] mcp_snapshot_synchronization gate (session-sticky): false
+2026-04-09 13:36:21.112 [info] [MainThreadShellExec] $updateShellExecCapabilities: hostKind=1, expectedHost=1, isRemote=false, sandboxSupported=false, linuxKernelVersion=none
+2026-04-09 13:36:21.112 [info] [MainThreadShellExec] AppArmor suggestion skipped: sandboxSupported=false, linuxKernelVersion=none
+2026-04-09 13:36:21.640 [info] [ShellExec] Created session f774c8e5-eed2-4ba7-a27f-168caf88be32 on LocalProcess host
+2026-04-09 13:36:22.916 [error] [Extension Host] (node:22512) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `Cursor --trace-deprecation ...` to show where the warning was created)
+2026-04-09 13:36:30.626 [error] [unauthenticated] Error: ConnectError: [unauthenticated] Error
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.availableModels (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async Wrd.keepCppModelStateUpdated (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:49817:16501)
+    at async Wrd.loadCppConfigIncludingHandlingProAccess (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:49827:1259) [unauthenticated] Error
+2026-04-09 13:36:30.640 [error] [unauthenticated] Error: ConnectError: [unauthenticated] Error
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.getEmail (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async qqa.getEmailAndSignUpType (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48642:836) [unauthenticated] Error
+2026-04-09 13:36:30.796 [error] [unauthenticated] Error: ConnectError: [unauthenticated] Error
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.availableDocs (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async o3u.availableDocs (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:46710:8022)
+    at async Object.fn (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43658:31500) [unauthenticated] Error
+2026-04-09 13:36:30.878 [error] [unauthenticated] Error: ConnectError: [unauthenticated] Error
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.getDefaultModelNudgeData (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async o3u.performDefaultModelRequest (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:46710:13193) [unauthenticated] Error
+2026-04-09 13:36:32.884 [error] Error fetching user privacy mode: [unauthenticated] Error
+2026-04-09 13:36:32.902 [error] [unauthenticated] Error: ConnectError: [unauthenticated] Error
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.getEmail (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async qqa.getEmailAndSignUpType (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48642:836) [unauthenticated] Error
+2026-04-09 13:36:32.907 [error] Error fetching user pricing info: [unauthenticated] Error
+2026-04-09 13:36:34.550 [error] [unauthenticated] Error: ConnectError: [unauthenticated] Error
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.availableDocs (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async o3u.availableDocs (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:46710:8022)
+    at async vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:49853:66758 [unauthenticated] Error
+2026-04-09 13:36:40.464 [info] [Cursor Proclist] Local collection enabled by dynamic config change
+2026-04-09 13:36:40.489 [info] [Cursor Proclist Polling] Started polling (every 5 min)
+2026-04-09 13:37:58.027 [info] [Extensions]: Checking for updates. Reason: Product update
+2026-04-09 13:39:02.765 [error] Failed to fetch: TypeError: Failed to fetch
+    at vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:30242 Failed to fetch
+2026-04-09 13:39:23.293 [error] Failed to fetch: TypeError: Failed to fetch
+    at vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:30242 Failed to fetch
+2026-04-09 13:39:23.311 [info] Extension host (LocalProcess pid: 22512) is unresponsive.
+2026-04-09 13:39:26.752 [warning] [ExtensionService] No inspect port found for LocalProcess pid: 22512
+2026-04-09 13:39:26.754 [info] Extension host (LocalProcess pid: 22512) is responsive.
+2026-04-09 13:39:26.759 [error] Failed to fetch: TypeError: Failed to fetch
+    at vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:30242 Failed to fetch
+2026-04-09 13:39:29.394 [error] Failed to fetch: TypeError: Failed to fetch
+    at vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:30242 Failed to fetch
+2026-04-09 13:41:09.967 [error] Error fetching user privacy mode: [unauthenticated] Error
+2026-04-09 13:41:17.158 [error] [unauthenticated] Error: ConnectError: [unauthenticated] Error
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.getDefaultModelNudgeData (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async o3u.performDefaultModelRequest (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:46710:13193)
+    at async Promise.all (index 1)
+    at async Iba.withSemaphore (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34205:257661) [unauthenticated] Error
+2026-04-09 13:41:49.882 [error] An unknown error occurred. Please consult the log for more details. {"name":"ConnectError","rawMessage":"read ECONNRESET","code":10,"metadata":{},"details":[],"cause":{"errno":-4077,"code":"ECONNRESET","syscall":"read"}}
+2026-04-09 13:43:07.040 [error] Error fetching user pricing info: [unavailable]
+2026-04-09 13:43:07.043 [error] [unavailable]: ConnectError: [unavailable]
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.getDefaultModelNudgeData (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async o3u.performDefaultModelRequest (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:46710:13193) [unavailable]
+2026-04-09 13:43:07.044 [error] [unavailable]: ConnectError: [unavailable]
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.getEmail (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async qqa.getEmailAndSignUpType (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48642:836) [unavailable]
+2026-04-09 13:43:07.046 [error] Error fetching user pricing info: [unavailable]
+2026-04-09 13:43:07.054 [error] [unavailable]: ConnectError: [unavailable]
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.getTeams (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async qqa.getTeams (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:40706)
+    at async qqa.refreshMembership (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:26101)
+    at async vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:30889 [unavailable]
+2026-04-09 13:43:07.055 [error] [unavailable]: ConnectError: [unavailable]
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.getDefaultModelNudgeData (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async o3u.performDefaultModelRequest (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:46710:13193) [unavailable]
+2026-04-09 13:43:11.210 [error] Failed to fetch: TypeError: Failed to fetch
+    at qqa.refreshMembership (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:28539)
+    at async vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:30889 Failed to fetch
+2026-04-09 13:43:14.919 [error] Failed to fetch: TypeError: Failed to fetch
+    at qqa.refreshMembership (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:28539)
+    at async vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:30889 Failed to fetch
+2026-04-09 13:43:17.787 [error] Error fetching user pricing info: [unavailable]
+2026-04-09 13:43:41.230 [error] Failed to fetch: TypeError: Failed to fetch
+    at qqa.refreshMembership (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:28539)
+    at async vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:30889 Failed to fetch
+2026-04-09 13:43:42.263 [error] Failed to fetch: TypeError: Failed to fetch
+    at qqa.refreshMembership (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:28539)
+    at async vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:30889 Failed to fetch
+2026-04-09 13:43:43.277 [error] Failed to fetch: TypeError: Failed to fetch
+    at qqa.refreshMembership (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:28539)
+    at async vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:30889 Failed to fetch
+2026-04-09 13:43:43.830 [error] Failed to fetch: TypeError: Failed to fetch
+    at qqa.refreshMembership (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:28539) Failed to fetch
+2026-04-09 13:43:45.024 [error] Failed to fetch: TypeError: Failed to fetch
+    at qqa.refreshMembership (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:28539)
+    at async vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:30889 Failed to fetch
+2026-04-09 13:43:47.254 [error] [unavailable]: ConnectError: [unavailable]
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.getDefaultModelNudgeData (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async o3u.performDefaultModelRequest (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:46710:13193) [unavailable]
+2026-04-09 13:43:47.269 [error] Error fetching user pricing info: [unavailable]
+2026-04-09 13:43:47.270 [error] Error fetching user privacy mode: [unavailable]
+2026-04-09 13:43:47.272 [error] [unavailable]: ConnectError: [unavailable]
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.getTeams (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async qqa.getTeams (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:40706)
+    at async qqa.refreshMembership (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:26101)
+    at async vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:30889 [unavailable]
+2026-04-09 13:43:47.273 [error] Error fetching user privacy mode: [unavailable]
+2026-04-09 13:43:47.363 [error] Error fetching user privacy mode: [unavailable]
+2026-04-09 13:43:47.709 [error] Error fetching user privacy mode: [unavailable]
+2026-04-09 13:43:48.315 [error] Error fetching user privacy mode: [unavailable]
+2026-04-09 13:43:48.343 [error] Error fetching user privacy mode: [unavailable]
+2026-04-09 13:43:48.654 [error] Error fetching user privacy mode: [unavailable]
+2026-04-09 13:43:52.689 [error] [Extension Host] [otel.error] {"stack":"Error: getaddrinfo ENOTFOUND api2.cursor.sh\n\tat GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)\n\tat GetAddrInfoReqWrap.callbackTrampoline (node:internal/async_hooks:130:17)","message":"getaddrinfo ENOTFOUND api2.cursor.sh","errno":"-3008","code":"ENOTFOUND","syscall":"getaddrinfo","hostname":"api2.cursor.sh","name":"Error"}
+2026-04-09 13:43:54.190 [error] Failed to fetch: TypeError: Failed to fetch
+    at qqa.refreshMembership (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:28539)
+    at async vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:30889 Failed to fetch
+2026-04-09 13:43:58.537 [error] [Extension Host] [otel.error] {"stack":"Error: getaddrinfo ENOTFOUND api2.cursor.sh\n\tat GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)\n\tat GetAddrInfoReqWrap.callbackTrampoline (node:internal/async_hooks:130:17)","message":"getaddrinfo ENOTFOUND api2.cursor.sh","errno":"-3008","code":"ENOTFOUND","syscall":"getaddrinfo","hostname":"api2.cursor.sh","name":"Error"}
+2026-04-09 13:44:05.548 [error] [Extension Host] [otel.error] {"stack":"Error: getaddrinfo ENOTFOUND api2.cursor.sh\n\tat GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)\n\tat GetAddrInfoReqWrap.callbackTrampoline (node:internal/async_hooks:130:17)","message":"getaddrinfo ENOTFOUND api2.cursor.sh","errno":"-3008","code":"ENOTFOUND","syscall":"getaddrinfo","hostname":"api2.cursor.sh","name":"Error"}
+2026-04-09 13:44:08.449 [error] [aborted] read ECONNRESET: ConnectError: [aborted] read ECONNRESET
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.getTeams (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async qqa.getTeams (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:40706)
+    at async qqa.refreshMembership (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:26101)
+    at async vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:30889 [aborted] read ECONNRESET
+2026-04-09 13:44:08.536 [error] An unknown error occurred. Please consult the log for more details. {"name":"ConnectError","rawMessage":"read ECONNRESET","code":10,"metadata":{},"details":[],"cause":{"errno":-4077,"code":"ECONNRESET","syscall":"read"}}
+2026-04-09 13:44:08.547 [error] Error fetching user pricing info: [aborted] read ECONNRESET
+2026-04-09 13:44:09.091 [error] [aborted] read ECONNRESET: ConnectError: [aborted] read ECONNRESET
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.getTeams (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async qqa.getTeams (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:40706)
+    at async qqa.refreshMembership (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:26101)
+    at async vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:30889 [aborted] read ECONNRESET
+2026-04-09 13:44:09.342 [error] An unknown error occurred. Please consult the log for more details. {"name":"ConnectError","rawMessage":"getaddrinfo ENOTFOUND api2.cursor.sh","code":14,"metadata":{},"details":[],"cause":{"errno":-3008,"code":"ENOTFOUND","syscall":"getaddrinfo","hostname":"api2.cursor.sh"}}
+2026-04-09 13:44:09.402 [error] [aborted] read ECONNRESET: ConnectError: [aborted] read ECONNRESET
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.getTeams (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async qqa.getTeams (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:40706)
+    at async qqa.refreshMembership (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:26101)
+    at async vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:30889 [aborted] read ECONNRESET
+2026-04-09 13:44:10.006 [error] [aborted] read ECONNRESET: ConnectError: [aborted] read ECONNRESET
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.getEmail (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async qqa.getEmailAndSignUpType (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48642:836) [aborted] read ECONNRESET
+2026-04-09 13:44:11.026 [error] An unknown error occurred. Please consult the log for more details. {"name":"ConnectError","rawMessage":"getaddrinfo ENOTFOUND api2.cursor.sh","code":14,"metadata":{},"details":[],"cause":{"errno":-3008,"code":"ENOTFOUND","syscall":"getaddrinfo","hostname":"api2.cursor.sh"}}
+2026-04-09 13:44:12.352 [error] An unknown error occurred. Please consult the log for more details. {"name":"ConnectError","rawMessage":"getaddrinfo ENOTFOUND api2.cursor.sh","code":14,"metadata":{},"details":[],"cause":{"errno":-3008,"code":"ENOTFOUND","syscall":"getaddrinfo","hostname":"api2.cursor.sh"}}
+2026-04-09 13:44:14.452 [error] [Extension Host] [otel.error] {"stack":"Error: getaddrinfo ENOTFOUND api2.cursor.sh\n\tat GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26)\n\tat GetAddrInfoReqWrap.callbackTrampoline (node:internal/async_hooks:130:17)","message":"getaddrinfo ENOTFOUND api2.cursor.sh","errno":"-3008","code":"ENOTFOUND","syscall":"getaddrinfo","hostname":"api2.cursor.sh","name":"Error"}
+2026-04-09 13:44:15.348 [error] An unknown error occurred. Please consult the log for more details. {"name":"ConnectError","rawMessage":"getaddrinfo ENOTFOUND api2.cursor.sh","code":14,"metadata":{},"details":[],"cause":{"errno":-3008,"code":"ENOTFOUND","syscall":"getaddrinfo","hostname":"api2.cursor.sh"}}
+2026-04-09 13:44:21.078 [error] [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh: ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.getTeams (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async qqa.getTeams (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:40706)
+    at async qqa.refreshMembership (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48641:26101) [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+2026-04-09 13:44:23.957 [error] Error fetching user pricing info: [aborted] read ECONNRESET
+2026-04-09 13:44:24.374 [error] An unknown error occurred. Please consult the log for more details. {"name":"ConnectError","rawMessage":"getaddrinfo ENOTFOUND api2.cursor.sh","code":14,"metadata":{},"details":[],"cause":{"errno":-3008,"code":"ENOTFOUND","syscall":"getaddrinfo","hostname":"api2.cursor.sh"}}
+2026-04-09 13:44:33.661 [error] Error fetching user pricing info: Canceled
+2026-04-09 13:44:33.663 [error] Error fetching user pricing info: Canceled
+2026-04-09 13:44:33.666 [error] Error fetching user pricing info: Canceled
+2026-04-09 13:44:33.667 [error] Error fetching user pricing info: Canceled
+2026-04-09 13:44:33.669 [error] Error fetching user pricing info: Canceled
+2026-04-09 13:44:33.672 [error] Error fetching user pricing info: Canceled
+2026-04-09 13:44:33.673 [error] Error fetching user pricing info: Canceled
+2026-04-09 13:44:33.674 [error] Error fetching user privacy mode: Canceled
+2026-04-09 13:44:33.674 [error] Error fetching user privacy mode: Canceled
+2026-04-09 13:44:33.674 [error] Error fetching user privacy mode: Canceled
+2026-04-09 13:44:33.675 [error] Error fetching user privacy mode: Canceled
+2026-04-09 13:44:33.990 [warning] [lifecycle] onWillShutdown is taking a long time, pending operations: join.closeStorage
+2026-04-09 13:45:37.309 [info] [CursorExtensionIsolationService] Extension isolation gate is enabled, effective isolation is enabled
+2026-04-09 13:45:37.608 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-toolsai.datawrangler' wants API proposal 'debugFocus' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:45:37.608 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vscode.vscode-copilot-data-analysis' wants API proposal 'chatVariableResolver' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:45:37.609 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.python' wants API proposal 'terminalShellType' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:45:37.609 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.vscode-python-envs' wants API proposal 'terminalShellType' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:45:37.609 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.copilot-chat' wants API proposal 'chatReadonlyPromptReference' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:45:37.609 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-azuretools.vscode-azure-github-copilot' wants API proposal 'lmTools' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:45:37.609 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'vscjava.vscode-java-pack' wants API proposal 'lmTools' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:45:37.610 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'apidev.azure-api-center' wants API proposal 'chatParticipant' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:45:37.610 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'apidev.azure-api-center' wants API proposal 'languageModels' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:45:39.765 [warning] Missing property "cppConfig" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:45:39.766 [warning] Missing property "rpcFileLoggerFolder" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:45:41.006 [warning] Creation of workbench contribution 'workbench.contrib.extensionPoints' took 28ms.
+2026-04-09 13:45:41.028 [warning] Creation of workbench contribution 'workbench.contrib.viewsExtensionHandler' took 22ms.
+2026-04-09 13:45:41.085 [warning] Creation of workbench contribution 'workbench.contrib.preferences' took 21ms.
+2026-04-09 13:45:41.139 [warning] Creation of workbench contribution 'workbench.contrib.notebook' took 55ms.
+2026-04-09 13:45:41.188 [warning] Creation of workbench contribution 'workbench.contrib.notebookMetadataContentProvider' took 36ms.
+2026-04-09 13:45:41.448 [warning] Creation of workbench contribution 'workbench.contrib.explorerViewletViews' took 258ms.
+2026-04-09 13:45:41.655 [warning] Creation of workbench contribution 'workbench.contrib.searchEditor' took 205ms.
+2026-04-09 13:45:41.689 [warning] Creation of workbench contribution 'workbench.contrib.mergeEditorResolver' took 33ms.
+2026-04-09 13:45:41.744 [warning] Creation of workbench contribution 'workbench.contrib.multiDiffEditorResolver' took 56ms.
+2026-04-09 13:45:41.986 [warning] Creation of workbench contribution 'workbench.contrib.remoteLabel' took 225ms.
+2026-04-09 13:45:42.038 [warning] Creation of workbench contribution 'workbench.contrib.remoteStatusIndicator' took 52ms.
+2026-04-09 13:45:42.206 [warning] Creation of workbench contribution 'workbench.contrib.startupPageEditorResolver' took 168ms.
+2026-04-09 13:45:42.259 [warning] Creation of workbench contribution 'workbench.contrib.partsSplash' took 34ms.
+2026-04-09 13:45:42.259 [info] [storage] Database optimization (VACUUM) is disabled via feature flag
+2026-04-09 13:45:42.392 [warning] Creation of workbench contribution 'workbench.contrib.editorStatus' took 131ms.
+2026-04-09 13:45:42.525 [warning] Creation of workbench contribution 'workbench.contrib.textMateTokenizationInstantiator' took 116ms.
+2026-04-09 13:45:42.602 [warning] Creation of workbench contribution 'composer.startupContribution' took 76ms.
+2026-04-09 13:45:42.639 [warning] Creation of workbench contribution 'workbench.contrib.notebookClipboard' took 34ms.
+2026-04-09 13:45:42.668 [warning] Creation of workbench contribution 'workbench.contrib.notebookLanguageSelectorScoreRefine' took 27ms.
+2026-04-09 13:45:42.874 [warning] Creation of workbench contribution 'workbench.contrib.interactiveDocument' took 204ms.
+2026-04-09 13:45:43.040 [warning] Creation of workbench contribution 'workbench.contrib.bulkEditPreview' took 162ms.
+2026-04-09 13:45:43.113 [warning] Creation of workbench contribution 'workbench.contrib.userDataProfiles' took 39ms.
+2026-04-09 13:45:43.222 [warning] Creation of workbench contribution 'workbench.contrib.workspaceTrustRequestHandler' took 97ms.
+2026-04-09 13:45:43.519 [warning] Creation of workbench contribution 'workbench.contrib.onboarding.onStart.cursor' took 296ms.
+2026-04-09 13:45:43.657 [warning] Creation of workbench contribution 'workbench.contrib.syntaxTheme' took 137ms.
+2026-04-09 13:45:43.681 [warning] Creation of workbench contribution 'workbench.contrib.remoteTelemetryEnablementUpdater' took 24ms.
+2026-04-09 13:45:59.420 [info] Started local extension host with pid 35796.
+2026-04-09 13:46:00.611 [warning] Creation of workbench contribution 'keybindingMigration' took 116ms.
+2026-04-09 13:46:05.923 [info] Placing extension(s) anysphere.cursor-always-local, anysphere.cursor-resolver, anysphere.cursor-retrieval on a separate extension host.
+2026-04-09 13:46:05.924 [info] Placing extension(s) anysphere.cursor-agent-exec on a separate extension host.
+2026-04-09 13:46:06.465 [info] Started local extension host with pid 10724.
+2026-04-09 13:46:06.479 [info] Started local extension host with pid 34872.
+2026-04-09 13:46:12.863 [info] [WorktreeCleanupCron] Registering cleanup task with interval of 6 hours
+2026-04-09 13:46:12.864 [info] [WorktreeCleanupCron] Cleanup task registered with interval of 6 hours (21600000ms)
+2026-04-09 13:46:17.275 [warning] Creation of workbench contribution 'workbench.contrib.editorStateGauges' took 1155ms.
+2026-04-09 13:46:17.278 [warning] Creation of workbench contribution 'workbench.contrib.mcpUptimeGauges' took 106ms.
+2026-04-09 13:46:17.915 [warning] Creation of workbench contribution 'workbench.contrib.experimentContribution' took 117ms.
+2026-04-09 13:46:19.099 [warning] Creation of workbench contribution 'workbench.contrib.onboardingResumeCheck' took 656ms.
+2026-04-09 13:46:20.519 [warning] No search provider registered for scheme: file, waiting
+2026-04-09 13:46:25.890 [warning] Creation of workbench contribution 'chat.edits.editorOverlay' took 321ms.
+2026-04-09 13:46:26.101 [warning] Creation of workbench contribution 'markdownPlanEditor.breadcrumbContribution' took 118ms.
+2026-04-09 13:46:32.413 [warning] Creation of workbench contribution 'EditorTextPropertySignalsContribution' took 109ms.
+2026-04-09 13:46:32.544 [warning] Creation of workbench contribution 'workbench.contrib.speechAccessibilitySignal' took 119ms.
+2026-04-09 13:46:36.194 [info] [Debug] Registered command palette action: debug.classifyRecentConversations
+2026-04-09 13:46:36.195 [info] [Debug] Registered command palette action: debug.getLayoutState
+2026-04-09 13:46:36.195 [info] [Debug] Registered command palette action: debug.simulateSidebarBug
+2026-04-09 13:46:36.195 [info] [Debug] Registered command palette action: debug.simulateLeftIconFlippedHenryBug
+2026-04-09 13:46:36.195 [info] [Debug] Registered command palette action: debug.setSidebarPosition
+2026-04-09 13:46:36.195 [info] [Debug] Registered command palette action: debug.toggleSyncMode
+2026-04-09 13:46:36.195 [info] [Debug] Registered command palette action: debug.toggleAgentMode
+2026-04-09 13:46:36.195 [info] [Debug] Registered command palette action: debug.testLayoutPersistence
+2026-04-09 13:46:36.196 [info] [Debug] Registered command palette action: debug.logComposer
+2026-04-09 13:46:36.196 [info] [Debug] Registered command palette action: debug.getContextKeyValue
+2026-04-09 13:46:36.196 [info] [Debug] Registered command palette action: debug.getApplicationProperty
+2026-04-09 13:46:36.196 [info] [Debug] Registered command palette action: debug.testLinearIssues
+2026-04-09 13:46:38.206 [warning] Creation of workbench contribution 'terminalWslRecommendation' took 126ms.
+2026-04-09 13:46:38.451 [info] OpenInBrowserWatcher: Initializing terminal log watcher
+2026-04-09 13:46:39.567 [warning] Creation of workbench contribution 'workbench.contrib.syncScrolling' took 512ms.
+2026-04-09 13:46:39.691 [warning] Creation of workbench contribution 'workbench.contrib.dropOrPasteInto' took 121ms.
+2026-04-09 13:46:40.613 [info] [Cursor Proclist Polling] Started polling (every 5 min)
+2026-04-09 13:46:40.744 [warning] Creation of workbench contribution 'agentsTelemetry' took 125ms.
+2026-04-09 13:46:52.402 [info] [perf] Render performance baseline is 28ms
+2026-04-09 13:46:59.411 [error] Error received from starting extension host (kind: LocalProcess)
+2026-04-09 13:46:59.412 [error] The local extension host took longer than 60s to send its ready message.
+2026-04-09 13:47:07.192 [error] Error received from starting extension host (kind: LocalProcess)
+2026-04-09 13:47:07.193 [error] The local extension host took longer than 60s to send its ready message.
+2026-04-09 13:47:07.194 [error] Error received from starting extension host (kind: LocalProcess)
+2026-04-09 13:47:07.194 [error] The local extension host took longer than 60s to send its ready message.
+2026-04-09 13:47:08.477 [info] [LocalProcessExtensionHost] getDefaultShell result: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2026-04-09 13:47:08.479 [info] [LocalProcessExtensionHost] getDefaultShell result: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2026-04-09 13:47:08.480 [info] [LocalProcessExtensionHost] Final userTerminalHint: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2026-04-09 13:47:08.496 [info] [LocalProcessExtensionHost] Final userTerminalHint: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2026-04-09 13:47:08.779 [info] [LocalProcessExtensionHost] getDefaultShell result: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2026-04-09 13:47:08.781 [info] [LocalProcessExtensionHost] Final userTerminalHint: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2026-04-09 13:49:04.816 [error] Error fetching user pricing info: No Connect transport provider registered.
+2026-04-09 13:49:04.843 [error] Error fetching user privacy mode: No Connect transport provider registered.
+2026-04-09 13:49:04.877 [error] No Connect transport provider registered.: Error: No Connect transport provider registered.
+    at Rfa.transport (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34178:614573)
+    at async YS.createSingleServer (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34178:616165) No Connect transport provider registered.
+2026-04-09 13:49:16.609 [error] No Connect transport provider registered.: Error: No Connect transport provider registered.
+    at Rfa.transport (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34178:614573)
+    at async YS.createSingleServer (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34178:616165) No Connect transport provider registered.
+2026-04-09 13:49:22.968 [error] No Connect transport provider registered.: Error: No Connect transport provider registered.
+    at Rfa.transport (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34178:614573)
+    at async YS.createSingleServer (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34178:616165) No Connect transport provider registered.
+2026-04-09 13:49:22.968 [error] No Connect transport provider registered.: Error: No Connect transport provider registered.
+    at Rfa.transport (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34178:614573)
+    at async YS.createSingleServer (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34178:616165)
+    at async YS.get (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34178:615371)
+    at async Wrd.keepCppModelStateUpdated (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:49817:16507)
+    at async Wrd.loadCppConfigIncludingHandlingProAccess (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:49827:1259) No Connect transport provider registered.
+2026-04-09 13:50:40.117 [error] Error fetching user privacy mode: No Connect transport provider registered.
+2026-04-09 13:50:40.119 [error] No Connect transport provider registered.: Error: No Connect transport provider registered.
+    at Rfa.transport (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34178:614573)
+    at async YS.createSingleServer (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34178:616165) No Connect transport provider registered.
+2026-04-09 13:51:33.144 [error] No Connect transport provider registered.: Error: No Connect transport provider registered.
+    at Rfa.transport (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34178:614573)
+    at async YS.createSingleServer (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34178:616165) No Connect transport provider registered.
+2026-04-09 13:53:21.368 [error] No Connect transport provider registered.: Error: No Connect transport provider registered.
+    at Rfa.transport (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34178:614573)
+    at async YS.createSingleServer (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34178:616165) No Connect transport provider registered.
+2026-04-09 13:55:21.340 [warning] [CodebaseTelemetry] Trigger snapshot command failed (failure #1): command 'cursor.codebaseTelemetry.triggerSnapshot' not found
+2026-04-09 13:55:21.343 [info] [ComposerWakelockManager] Acquired wakelock id=0 reason="agent-loop" composerId=4112cf07-d589-4d75-9cb1-e540a4373002
+2026-04-09 13:55:39.804 [error] Error fetching user privacy mode: No Connect transport provider registered.
+2026-04-09 13:55:40.021 [error] No Connect transport provider registered.: Error: No Connect transport provider registered.
+    at Rfa.transport (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34178:614573)
+    at async YS.createSingleServer (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34178:616165) No Connect transport provider registered.
+2026-04-09 13:55:51.313 [warning] [agent-exec] Session acquisition timed out (attempt 1/3, timeout=30000ms), retrying
+2026-04-09 13:55:56.354 [warning] [agent-exec] Session acquisition timed out (attempt 2/3, timeout=5000ms), retrying
+2026-04-09 13:56:01.774 [warning] [CodebaseTelemetry] Trigger snapshot command failed (failure #2): command 'cursor.codebaseTelemetry.triggerSnapshot' not found
+2026-04-09 13:56:01.776 [info] [ComposerWakelockManager] Released wakelock id=0 reason="generation-ended" composerId=4112cf07-d589-4d75-9cb1-e540a4373002
+2026-04-09 13:56:21.023 [warning] [lifecycle] onWillShutdown is taking a long time, pending operations: join.closeStorage

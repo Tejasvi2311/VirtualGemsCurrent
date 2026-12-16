@@ -1,0 +1,37 @@
+2026-04-09 14:03:59.442 [error] Failed to check if file sync is enabled for user {}
+2026-04-09 14:03:59.442 [error] Failed to fetch fsConfig File sync is disabled
+2026-04-09 14:03:59.442 [error] Failed to fetch fsConfig File sync is disabled
+2026-04-09 14:03:59.560 [info] [registerEventListeners] Registering event listeners
+2026-04-09 14:04:00.217 [error] Failed to check if file sync is enabled for user {}
+2026-04-09 14:04:00.217 [error] Failed to fetch fsConfig File sync is disabled
+2026-04-09 14:04:00.218 [error] Failed to fetch fsConfig File sync is disabled
+2026-04-09 14:05:25.627 [info] [ENABLED STATUS] Filesync enabled from server.
+2026-04-09 14:05:25.627 [error] Failed to fetch fsConfig File sync is disabled
+2026-04-09 14:05:25.633 [error] Failed to fetch fsConfig File sync is disabled
+2026-04-09 14:06:15.192 [error] Failed to check if file sync is enabled for user {}
+2026-04-09 14:06:15.192 [error] Failed to fetch fsConfig File sync is disabled
+2026-04-09 14:06:15.192 [error] Failed to fetch fsConfig File sync is disabled
+2026-04-09 14:06:15.341 [info] [registerEventListeners] Registering event listeners
+2026-04-09 14:06:16.937 [info] [ENABLED STATUS] Filesync enabled from server.
+2026-04-09 14:06:16.938 [error] Failed to fetch fsConfig File sync is disabled
+2026-04-09 14:06:16.938 [error] Failed to fetch fsConfig File sync is disabled
+2026-04-09 14:06:20.188 [info] [ENABLED STATUS] Filesync enabled from server.
+2026-04-09 14:06:20.463 [info] Starting sync of visible tabs
+2026-04-09 14:06:20.463 [info] Synced all visible tabs in 0.23580000000038126ms
+2026-04-09 14:06:21.001 [info] [ENABLED STATUS] Filesync enabled from server.
+2026-04-09 14:06:21.003 [info] Fetched fsConfig in 814.2983000000004ms
+2026-04-09 14:06:21.003 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2026-04-09 14:06:21.003 [info] File sync enabled status: true
+2026-04-09 14:06:21.003 [info] Starting sync of visible tabs
+2026-04-09 14:06:21.003 [info] Synced all visible tabs in 0.07630000000062864ms
+2026-04-09 14:06:21.328 [info] Fetched fsConfig in 327.1723000000002ms
+2026-04-09 14:06:21.328 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2026-04-09 14:29:25.909 [info] Uploaded file frontend/src/pages/VirtualTryOn.js modelVersion=2 in 793.4191000000574ms
+2026-04-09 14:29:34.966 [info] Synced file frontend/src/pages/VirtualTryOn.js modelVersion=4 in 309.4358000000939ms
+2026-04-09 14:29:45.792 [info] Synced file frontend/src/pages/VirtualTryOn.js modelVersion=5 in 272.82810000004247ms
+2026-04-09 14:29:53.365 [info] Synced file frontend/src/pages/VirtualTryOn.js modelVersion=6 in 308.9813000001013ms
+2026-04-09 14:30:05.536 [info] Synced file frontend/src/pages/VirtualTryOn.js modelVersion=7 in 2519.684499999974ms
+2026-04-09 14:40:03.383 [info] Uploaded file frontend/src/pages/VirtualTryOn.js modelVersion=8 in 1211.810199999949ms
+2026-04-09 14:40:11.402 [info] Synced file frontend/src/pages/VirtualTryOn.js modelVersion=9 in 298.81199999991804ms
+2026-04-09 14:40:27.337 [info] Synced file frontend/src/pages/VirtualTryOn.js modelVersion=10 in 293.35330000007525ms
+2026-04-09 14:40:36.587 [info] Synced file frontend/src/pages/VirtualTryOn.js modelVersion=11 in 264.8389000000898ms

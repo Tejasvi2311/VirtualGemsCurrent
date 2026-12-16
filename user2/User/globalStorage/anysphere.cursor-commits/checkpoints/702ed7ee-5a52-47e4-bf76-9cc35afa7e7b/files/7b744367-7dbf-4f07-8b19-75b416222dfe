@@ -1,0 +1,480 @@
+import { useEffect, useMemo, useRef, useState } from "react";
+import { FilesetResolver, FaceLandmarker } from "@mediapipe/tasks-vision";
+import { apiPost, API_BASE } from "../services/api";
+import { fetchJewelryItems } from "../services/jewelryApi";
+import "./PageShell.css";
+import "./VirtualTryOn.css";
+
+const MODEL_URL =
+  "https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task";
+
+function clamp(n, lo, hi) {
+  return Math.max(lo, Math.min(hi, n));
+}
+
+function lerp(a, b, t) {
+  return a + (b - a) * t;
+}
+
+function lerpPoint(prev, next, t) {
+  if (!prev) return next;
+  if (!next) return prev;
+  return { x: lerp(prev.x, next.x, t), y: lerp(prev.y, next.y, t) };
+}
+
+function itemTitle(item) {
+  if (!item) return "";
+  return `${item.name || "Item"}${item.type ? ` • ${item.type}` : ""}${
+    item.style ? ` • ${item.style}` : ""
+  }`;
+}
+
+function isImageUrl(s) {
+  return (
+    typeof s === "string" &&
+    (/^https?:\/\//i.test(s) || s.startsWith("/") || s.startsWith("data:"))
+  );
+}
+
+function resolveAssetUrl(url) {
+  if (!url || typeof url !== "string") return "";
+  if (/^https?:\/\//i.test(url) || url.startsWith("data:")) return url;
+  if (url.startsWith("/")) return `${API_BASE}${url}`;
+  return url;
+}
+
+export default function VirtualTryOn() {
+  const videoRef = useRef(null);
+  const canvasRef = useRef(null);
+  const landmarkerRef = useRef(null);
+  const rafRef = useRef(0);
+  const lastVideoTimeRef = useRef(-1);
+  const lastBackendAtRef = useRef(0);
+  const lastRecsAtRef = useRef(0);
+  const anchorsRef = useRef(null);
+  const overlayImagesRef = useRef({ necklace: null });
+
+  const [cameraOn, setCameraOn] = useState(false);
+  const [status, setStatus] = useState("Idle");
+  const [error, setError] = useState("");
+  const [catalog, setCatalog] = useState([]);
+  const [recs, setRecs] = useState([]);
+  const [faceShape, setFaceShape] = useState("");
+  const [faceRatios, setFaceRatios] = useState(null);
+  const [selectedNecklace, setSelectedNecklace] = useState(null);
+
+  const canDraw = useMemo(() => cameraOn && !!landmarkerRef.current, [cameraOn]);
+
+  useEffect(() => {
+    let cancelled = false;
+
+    async function init() {
+      setStatus("Loading MediaPipe...");
+      setError("");
+      try {
+        const vision = await FilesetResolver.forVisionTasks(
+          "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@latest/wasm"
+        );
+        if (cancelled) return;
+        landmarkerRef.current = await FaceLandmarker.createFromOptions(vision, {
+          baseOptions: { modelAssetPath: MODEL_URL },
+          runningMode: "VIDEO",
+          numFaces: 1,
+          outputFaceBlendshapes: false,
+          outputFacialTransformationMatrixes: false,
+        });
+        if (cancelled) return;
+        setStatus("Ready");
+      } catch (e) {
+        if (cancelled) return;
+        setStatus("Failed");
+        setError(String(e?.message || e));
+      }
+    }
+
+    init();
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  useEffect(() => {
+    let cancelled = false;
+    async function loadCatalog() {
+      try {
+        const data = await fetchJewelryItems();
+        if (cancelled) return;
+        const nextCatalog = data.items || [];
+        setCatalog(nextCatalog);
+
+        // If Recommendations page set a "try-on" item, auto-select it.
+        const raw = localStorage.getItem("virtualgems_tryon_item");
+        if (raw) {
+          try {
+            const parsed = JSON.parse(raw);
+            const match =
+              nextCatalog.find((x) => String(x.id) === String(parsed?.id)) || parsed;
+            setAsNecklace(match);
+          } catch {
+            // ignore
+          } finally {
+            localStorage.removeItem("virtualgems_tryon_item");
+          }
+        }
+      } catch {
+        // Still allow try-on without DB
+      }
+    }
+    loadCatalog();
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  useEffect(() => {
+    return () => {
+      cancelAnimationFrame(rafRef.current);
+      const v = videoRef.current;
+      const stream = v?.srcObject;
+      if (stream && typeof stream.getTracks === "function") {
+        for (const t of stream.getTracks()) t.stop();
+      }
+    };
+  }, []);
+
+  async function startCamera() {
+    setError("");
+    setStatus("Starting camera...");
+    try {
+      const v = videoRef.current;
+      if (v?.srcObject && typeof v.srcObject.getTracks === "function") {
+        for (const t of v.srcObject.getTracks()) t.stop();
+        v.srcObject = null;
+      }
+      const stream = await navigator.mediaDevices.getUserMedia({
+        video: { facingMode: "user" },
+        audio: false,
+      });
+      if (!v) return;
+      v.srcObject = stream;
+      await v.play();
+      setCameraOn(true);
+      setStatus("Camera on");
+    } catch (e) {
+      setStatus("Camera error");
+      setError(String(e?.message || e));
+    }
+  }
+
+  function stopCamera() {
+    cancelAnimationFrame(rafRef.current);
+    const v = videoRef.current;
+    const stream = v?.srcObject;
+    if (stream && typeof stream.getTracks === "function") {
+      for (const t of stream.getTracks()) t.stop();
+    }
+    if (v) v.srcObject = null;
+    setCameraOn(false);
+    setStatus("Camera off");
+  }
+
+  function ensureCanvasSize() {
+    const v = videoRef.current;
+    const c = canvasRef.current;
+    if (!v || !c) return false;
+    const w = v.videoWidth || 0;
+    const h = v.videoHeight || 0;
+    if (!w || !h) return false;
+    if (c.width !== w) c.width = w;
+    if (c.height !== h) c.height = h;
+    return true;
+  }
+
+  async function maybeCallRecommendations(landmarks, w, h) {
+    const now = performance.now();
+    if (now - lastRecsAtRef.current < 1200) return;
+    lastRecsAtRef.current = now;
+    try {
+      const data = await apiPost("/api/ai/tryon/recommendations", {
+        imageWidth: w,
+        imageHeight: h,
+        landmarks,
+        limit: 8,
+      });
+      setRecs(data?.recommendations || []);
+      setFaceShape(data?.face_shape || "");
+      setFaceRatios(data?.ratios && Object.keys(data.ratios).length ? data.ratios : null);
+    } catch {
+      // backend may be offline
+    }
+  }
+
+  function loadNecklaceImage(url) {
+    if (!isImageUrl(url)) {
+      overlayImagesRef.current.necklace = null;
+      return;
+    }
+    const img = new Image();
+    const resolved = resolveAssetUrl(url);
+    try {
+      const imgUrl = new URL(resolved, window.location.href);
+      const sameAsApp = imgUrl.origin === window.location.origin;
+      const apiOrigin = new URL(API_BASE).origin;
+      const sameAsApi = imgUrl.origin === apiOrigin;
+      if (sameAsApp || sameAsApi) img.crossOrigin = "anonymous";
+    } catch {
+      // leave crossOrigin unset so external CDNs still load for canvas draw
+    }
+    img.onload = () => {
+      overlayImagesRef.current.necklace = img;
+    };
+    img.onerror = () => {
+      overlayImagesRef.current.necklace = null;
+    };
+    img.src = resolved;
+  }
+
+  function setAsNecklace(item) {
+    setSelectedNecklace(item);
+    loadNecklaceImage(item?.image);
+  }
+
+  async function maybeCallBackend(landmarks, w, h) {
+    const now = performance.now();
+    if (now - lastBackendAtRef.current < 150) return;
+    lastBackendAtRef.current = now;
+    try {
+      const data = await apiPost("/api/ai/tryon/anchors", {
+        imageWidth: w,
+        imageHeight: h,
+        landmarks,
+      });
+      const next = data?.anchors;
+      if (!next) return;
+      const prev = anchorsRef.current;
+      anchorsRef.current = {
+        leftEar: lerpPoint(prev?.leftEar, next.leftEar, 0.35),
+        rightEar: lerpPoint(prev?.rightEar, next.rightEar, 0.35),
+        neckCenter: lerpPoint(prev?.neckCenter, next.neckCenter, 0.35),
+        sizes: data?.sizes || prev?.sizes || null,
+      };
+    } catch {
+      // Keep last anchors; backend may be offline while developing.
+    }
+  }
+
+  function drawFrame(faceLandmarks) {
+    const c = canvasRef.current;
+    if (!c) return;
+    const ctx = c.getContext("2d");
+    if (!ctx) return;
+    ctx.clearRect(0, 0, c.width, c.height);
+
+    // (Hidden) face points: we keep landmarks for anchoring only.
+
+    // Jewelry overlay from backend anchors
+    const a = anchorsRef.current;
+    if (!a?.leftEar || !a?.rightEar || !a?.neckCenter) return;
+    const earDist =
+      ((a.rightEar.x - a.leftEar.x) ** 2 + (a.rightEar.y - a.leftEar.y) ** 2) **
+      0.5;
+    const scaleRef = clamp(a?.sizes?.earringRadius ?? 0.045 * earDist, 6, 40);
+    const necklaceR = clamp(
+      a?.sizes?.necklaceRadius ?? 0.6 * earDist,
+      40,
+      520
+    );
+
+    // Necklace only (no earrings)
+    const nc = a.neckCenter;
+    const necklaceImg = overlayImagesRef.current.necklace;
+    if (necklaceImg) {
+      const w = necklaceR * 1.8;
+      const h = necklaceR * 1.1;
+      ctx.drawImage(necklaceImg, nc.x - w / 2, nc.y - h * 0.2, w, h);
+    } else {
+      ctx.strokeStyle = "rgba(255, 205, 64, 0.95)";
+      ctx.lineWidth = clamp(necklaceR * 0.04, 2, 10);
+      ctx.beginPath();
+      ctx.arc(nc.x, nc.y, necklaceR, Math.PI * 0.15, Math.PI * 0.85, false);
+      ctx.stroke();
+
+      // Pendant
+      ctx.fillStyle = "rgba(255, 205, 64, 0.95)";
+      ctx.beginPath();
+      ctx.arc(
+        nc.x,
+        nc.y + necklaceR * 0.22,
+        clamp(scaleRef * 0.9, 6, 22),
+        0,
+        Math.PI * 2
+      );
+      ctx.fill();
+    }
+  }
+
+  function loop() {
+    rafRef.current = requestAnimationFrame(loop);
+    const v = videoRef.current;
+    const landmarker = landmarkerRef.current;
+    if (!v || !landmarker) return;
+    if (!ensureCanvasSize()) return;
+
+    const now = performance.now();
+    if (v.currentTime === lastVideoTimeRef.current) return;
+    lastVideoTimeRef.current = v.currentTime;
+
+    const result = landmarker.detectForVideo(v, now);
+    const face = result?.faceLandmarks?.[0] || null;
+    drawFrame(face);
+
+    if (face) {
+      maybeCallBackend(face, v.videoWidth, v.videoHeight);
+      maybeCallRecommendations(face, v.videoWidth, v.videoHeight);
+    }
+  }
+
+  useEffect(() => {
+    if (!canDraw) return;
+    cancelAnimationFrame(rafRef.current);
+    rafRef.current = requestAnimationFrame(loop);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [canDraw]);
+
+  return (
+    <section className="card page">
+      <h1>Virtual Try-On (Webcam)</h1>
+      <p className="hint">
+        Necklace try-on only. API: <span className="pill">{API_BASE}</span> — if upload fails
+        after login, use the same host in the browser as in{" "}
+        <span className="pill">REACT_APP_API_URL</span> (avoid mixing localhost vs 127.0.0.1).
+      </p>
+
+      <div className="row" style={{ marginBottom: 12 }}>
+        {!cameraOn ? (
+          <button className="btn" onClick={startCamera}>
+            Start Camera
+          </button>
+        ) : (
+          <button className="btn" onClick={stopCamera}>
+            Stop Camera
+          </button>
+        )}
+        <span className="pill">Status: {status}</span>
+        {faceShape ? <span className="pill">Face shape: {faceShape}</span> : null}
+        {faceRatios?.length_to_cheek_ratio != null ? (
+          <span className="pill hint" title="Debug ratios from backend">
+            L/cheek {Number(faceRatios.length_to_cheek_ratio).toFixed(2)}
+          </span>
+        ) : null}
+        {error ? <span className="pill tryonError">Error: {error}</span> : null}
+      </div>
+
+      <div className="grid two">
+        <div className="card page">
+          <h1 style={{ fontSize: 18 }}>Try-on</h1>
+          <div className="tryonStage card">
+            <video
+              ref={videoRef}
+              className="tryonVideo"
+              playsInline
+              muted
+              autoPlay
+            />
+            <canvas ref={canvasRef} className="tryonCanvas" />
+          </div>
+
+          <div className="tryonSelection">
+            <div className="tryonSelectionRow">
+              <span className="pill">Necklace</span>
+              {selectedNecklace?.image ? (
+                <img
+                  className="tryonThumb tryonThumb--selected"
+                  src={resolveAssetUrl(selectedNecklace.image)}
+                  alt=""
+                />
+              ) : null}
+              <span className="hint tryonSelectedText">
+                {selectedNecklace ? itemTitle(selectedNecklace) : "None selected"}
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div className="card page">
+          <h1 style={{ fontSize: 18 }}>Catalog</h1>
+          <p className="hint">Click Try on necklace to preview on the video.</p>
+          <div className="tryonList">
+            {catalog.length === 0 ? (
+              <p className="hint">
+                No DB items found (or backend not connected). Add via{" "}
+                <span className="pill">POST /api/jewelry/add</span>.
+              </p>
+            ) : null}
+            {catalog.slice(0, 12).map((item) => (
+              <article className="tryonItem card" key={`cat-${item.id}`}>
+                <div className="tryonItemMain">
+                  <div className="tryonItemTop">
+                    {item.image ? (
+                      <img
+                        className="tryonThumb"
+                        src={resolveAssetUrl(item.image)}
+                        alt=""
+                      />
+                    ) : (
+                      <div className="tryonThumb tryonThumb--placeholder">
+                        {item.name?.charAt(0) || "?"}
+                      </div>
+                    )}
+                    <div className="tryonItemTitle">{itemTitle(item)}</div>
+                  </div>
+                  <div className="tryonItemActions">
+                    <button className="btn" onClick={() => setAsNecklace(item)}>
+                      Try on necklace
+                    </button>
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+
+          <h1 style={{ fontSize: 18, marginTop: 14 }}>Recommended</h1>
+          <p className="hint">
+            Live recommendations from your face shape + DB keywords.
+          </p>
+          <div className="tryonList">
+            {recs.length === 0 ? (
+              <p className="hint">Waiting for a stable face...</p>
+            ) : null}
+            {recs.map((item) => (
+              <article className="tryonItem card" key={`rec-${item.id}`}>
+                <div className="tryonItemMain">
+                  <div className="tryonItemTop">
+                    {item.image ? (
+                      <img
+                        className="tryonThumb"
+                        src={resolveAssetUrl(item.image)}
+                        alt=""
+                      />
+                    ) : (
+                      <div className="tryonThumb tryonThumb--placeholder">
+                        {item.name?.charAt(0) || "?"}
+                      </div>
+                    )}
+                    <div className="tryonItemTitle">{itemTitle(item)}</div>
+                  </div>
+                  <div className="tryonItemActions">
+                    <button className="btn" onClick={() => setAsNecklace(item)}>
+                      Try on necklace
+                    </button>
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+

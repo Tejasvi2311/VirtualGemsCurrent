@@ -1,0 +1,140 @@
+[2026-04-09T08:36:07.607Z] Initializing Cursor Hooks Service...
+[2026-04-09T08:36:07.607Z] Claude user config path: c:\Users\nisha\.claude\settings.json
+[2026-04-09T08:36:07.608Z] Project config path: c:\Users\nisha\OneDrive\Desktop\VirtualGemsCur\.cursor\hooks.json
+[2026-04-09T08:36:07.608Z] Claude project config path: c:\Users\nisha\OneDrive\Desktop\VirtualGemsCur\.claude\settings.json
+[2026-04-09T08:36:07.608Z] Claude project local config path: c:\Users\nisha\OneDrive\Desktop\VirtualGemsCur\.claude\settings.local.json
+[2026-04-09T08:36:07.608Z] User config path: c:\Users\nisha\.cursor\hooks.json
+[2026-04-09T08:36:07.608Z] Enterprise config path: file:///c%3A/ProgramData/Cursor/hooks.json
+[2026-04-09T08:36:07.608Z] Reloading hooks configuration...
+[2026-04-09T08:36:07.633Z] No Claude user settings found
+[2026-04-09T08:36:14.186Z] Reloading hooks configuration...
+[2026-04-09T08:36:14.190Z] No Claude user settings found
+[2026-04-09T08:36:18.408Z] No enterprise hooks configuration found
+[2026-04-09T08:36:18.408Z] No enterprise hooks configuration found
+[2026-04-09T08:36:18.413Z] No user hooks configuration found
+[2026-04-09T08:36:18.414Z] No user hooks configuration found
+[2026-04-09T08:36:18.417Z] No project hooks configuration found
+[2026-04-09T08:36:18.418Z] No project hooks configuration found
+[2026-04-09T08:36:18.418Z] Refreshing team hooks...
+[2026-04-09T08:36:18.418Z] Cursor Hooks Service initialized successfully
+[2026-04-09T08:40:47.835Z] Reloading hooks configuration...
+[2026-04-09T08:40:47.838Z] No Claude user settings found
+[2026-04-09T08:40:50.937Z] No enterprise hooks configuration found
+[2026-04-09T08:40:50.940Z] No user hooks configuration found
+[2026-04-09T08:40:50.942Z] No project hooks configuration found
+[2026-04-09T08:42:17.250Z] Reloading hooks configuration...
+[2026-04-09T08:42:17.257Z] No Claude user settings found
+[2026-04-09T08:42:17.334Z] No enterprise hooks configuration found
+[2026-04-09T08:42:17.343Z] No user hooks configuration found
+[2026-04-09T08:42:17.352Z] No project hooks configuration found
+[2026-04-09T08:42:41.852Z] Reloading hooks configuration...
+[2026-04-09T08:42:41.856Z] No Claude user settings found
+[2026-04-09T08:42:41.890Z] No enterprise hooks configuration found
+[2026-04-09T08:42:41.896Z] No user hooks configuration found
+[2026-04-09T08:42:41.898Z] No project hooks configuration found
+[2026-04-09T08:42:48.556Z] Reloading hooks configuration...
+[2026-04-09T08:42:48.608Z] No Claude user settings found
+[2026-04-09T08:42:48.676Z] No enterprise hooks configuration found
+[2026-04-09T08:42:48.678Z] No user hooks configuration found
+[2026-04-09T08:42:48.690Z] No project hooks configuration found
+[2026-04-09T08:44:37.567Z] Reloading hooks configuration...
+[2026-04-09T08:44:37.571Z] No Claude user settings found
+[2026-04-09T08:44:40.483Z] No enterprise hooks configuration found
+[2026-04-09T08:44:40.486Z] No user hooks configuration found
+[2026-04-09T08:44:40.489Z] No project hooks configuration found
+[2026-04-09T08:45:47.663Z] Reloading hooks configuration...
+[2026-04-09T08:45:47.678Z] No Claude user settings found
+[2026-04-09T08:45:50.809Z] No enterprise hooks configuration found
+[2026-04-09T08:45:50.816Z] No user hooks configuration found
+[2026-04-09T08:45:50.825Z] No project hooks configuration found
+[2026-04-09T08:46:28.046Z] Reloading hooks configuration...
+[2026-04-09T08:46:28.064Z] No Claude user settings found
+[2026-04-09T08:46:31.200Z] No enterprise hooks configuration found
+[2026-04-09T08:46:31.215Z] No user hooks configuration found
+[2026-04-09T08:46:31.234Z] No project hooks configuration found
+[2026-04-09T08:47:37.225Z] Reloading hooks configuration...
+[2026-04-09T08:47:37.234Z] No Claude user settings found
+[2026-04-09T08:47:39.393Z] No enterprise hooks configuration found
+[2026-04-09T08:47:39.397Z] No user hooks configuration found
+[2026-04-09T08:47:39.407Z] No project hooks configuration found
+[2026-04-09T08:47:50.610Z] Reloading hooks configuration...
+[2026-04-09T08:47:50.620Z] No Claude user settings found
+[2026-04-09T08:47:52.046Z] No enterprise hooks configuration found
+[2026-04-09T08:47:52.059Z] No user hooks configuration found
+[2026-04-09T08:47:52.076Z] No project hooks configuration found
+[2026-04-09T08:50:53.349Z] Reloading hooks configuration...
+[2026-04-09T08:50:53.352Z] No Claude user settings found
+[2026-04-09T08:50:56.422Z] No enterprise hooks configuration found
+[2026-04-09T08:50:56.424Z] No user hooks configuration found
+[2026-04-09T08:50:56.427Z] No project hooks configuration found
+[2026-04-09T08:54:24.918Z] Reloading hooks configuration...
+[2026-04-09T08:54:24.923Z] No Claude user settings found
+[2026-04-09T08:54:27.046Z] No enterprise hooks configuration found
+[2026-04-09T08:54:27.049Z] No user hooks configuration found
+[2026-04-09T08:54:27.053Z] No project hooks configuration found
+[2026-04-09T08:58:36.604Z] Reloading hooks configuration...
+[2026-04-09T08:58:36.606Z] No Claude user settings found
+[2026-04-09T08:58:44.039Z] No enterprise hooks configuration found
+[2026-04-09T08:58:45.587Z] No user hooks configuration found
+[2026-04-09T08:58:45.658Z] No project hooks configuration found
+[2026-04-09T08:59:51.699Z] Reloading hooks configuration...
+[2026-04-09T08:59:51.707Z] No Claude user settings found
+[2026-04-09T08:59:53.906Z] No enterprise hooks configuration found
+[2026-04-09T08:59:53.917Z] No user hooks configuration found
+[2026-04-09T08:59:53.925Z] No project hooks configuration found
+[2026-04-09T09:00:12.249Z] Reloading hooks configuration...
+[2026-04-09T09:00:12.261Z] No Claude user settings found
+[2026-04-09T09:00:14.407Z] No enterprise hooks configuration found
+[2026-04-09T09:00:14.411Z] No user hooks configuration found
+[2026-04-09T09:00:14.414Z] No project hooks configuration found
+[2026-04-09T09:00:34.437Z] Reloading hooks configuration...
+[2026-04-09T09:00:34.444Z] No Claude user settings found
+[2026-04-09T09:00:37.520Z] No enterprise hooks configuration found
+[2026-04-09T09:00:37.548Z] No user hooks configuration found
+[2026-04-09T09:00:37.567Z] No project hooks configuration found
+[2026-04-09T09:03:39.980Z] Reloading hooks configuration...
+[2026-04-09T09:03:40.004Z] Reloading hooks configuration...
+[2026-04-09T09:03:40.006Z] No Claude user settings found
+[2026-04-09T09:03:40.010Z] No Claude user settings found
+[2026-04-09T09:03:50.644Z] Reloading hooks configuration...
+[2026-04-09T09:03:50.670Z] No Claude user settings found
+[2026-04-09T09:03:51.810Z] No enterprise hooks configuration found
+[2026-04-09T09:03:51.811Z] No enterprise hooks configuration found
+[2026-04-09T09:03:51.813Z] No enterprise hooks configuration found
+[2026-04-09T09:03:51.814Z] No user hooks configuration found
+[2026-04-09T09:03:51.814Z] No user hooks configuration found
+[2026-04-09T09:03:51.818Z] No user hooks configuration found
+[2026-04-09T09:03:51.818Z] No project hooks configuration found
+[2026-04-09T09:03:51.828Z] No project hooks configuration found
+[2026-04-09T09:03:51.830Z] No project hooks configuration found
+[2026-04-09T09:04:56.295Z] Reloading hooks configuration...
+[2026-04-09T09:04:56.297Z] No Claude user settings found
+[2026-04-09T09:04:59.468Z] No enterprise hooks configuration found
+[2026-04-09T09:04:59.471Z] No user hooks configuration found
+[2026-04-09T09:04:59.472Z] No project hooks configuration found
+[2026-04-09T09:06:18.419Z] Refreshing team hooks...
+[2026-04-09T09:09:44.072Z] Reloading hooks configuration...
+[2026-04-09T09:09:44.074Z] No Claude user settings found
+[2026-04-09T09:09:47.204Z] No enterprise hooks configuration found
+[2026-04-09T09:09:47.207Z] No user hooks configuration found
+[2026-04-09T09:09:47.209Z] No project hooks configuration found
+[2026-04-09T09:13:38.634Z] Reloading hooks configuration...
+[2026-04-09T09:13:38.638Z] No Claude user settings found
+[2026-04-09T09:13:41.565Z] No enterprise hooks configuration found
+[2026-04-09T09:13:41.569Z] No user hooks configuration found
+[2026-04-09T09:13:41.570Z] No project hooks configuration found
+[2026-04-09T09:17:12.738Z] Reloading hooks configuration...
+[2026-04-09T09:17:12.742Z] No Claude user settings found
+[2026-04-09T09:17:15.725Z] No enterprise hooks configuration found
+[2026-04-09T09:17:15.732Z] No user hooks configuration found
+[2026-04-09T09:17:15.750Z] No project hooks configuration found
+[2026-04-09T09:17:26.963Z] Reloading hooks configuration...
+[2026-04-09T09:17:26.967Z] No Claude user settings found
+[2026-04-09T09:17:29.920Z] No enterprise hooks configuration found
+[2026-04-09T09:17:29.923Z] No user hooks configuration found
+[2026-04-09T09:17:29.925Z] No project hooks configuration found
+[2026-04-09T09:17:41.368Z] Reloading hooks configuration...
+[2026-04-09T09:17:41.371Z] No Claude user settings found
+[2026-04-09T09:17:44.376Z] No enterprise hooks configuration found
+[2026-04-09T09:17:44.379Z] No user hooks configuration found
+[2026-04-09T09:17:44.382Z] No project hooks configuration found

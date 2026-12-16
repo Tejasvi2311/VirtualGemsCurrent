@@ -1,0 +1,44 @@
+2026-04-09 14:03:22.900 [warning] [CursorProclistService] Native module unavailable; disabling proclist metrics: Cannot find module './build/Release/cursor_proclist.node'
+Require stack:
+- C:\Users\nisha\AppData\Local\Programs\cursor\resources\app\node_modules\cursor-proclist\index.js
+- C:\Users\nisha\AppData\Local\Programs\cursor\resources\app\out\main.js
+2026-04-09 14:03:22.900 [error] Error: Error mutex already exists
+    at ug.installMutex (file:///C:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/main.js:265:21582)
+2026-04-09 14:03:22.913 [info] updateURL https://api2.cursor.sh/updates/api/update/win32-x64-user/cursor/2.6.22/456281c5b604790c7a22f3b5d40db7b6f2d7186a6a28c993357dbf229a33e520/stable
+2026-04-09 14:03:22.914 [info] update#setState idle
+2026-04-09 14:03:54.321 [info] update#setState checking for updates
+2026-04-09 14:03:55.241 [info] update#setState downloading
+2026-04-09 14:04:55.591 [info] update#setState downloaded
+2026-04-09 14:04:55.592 [info] update#setState updating
+2026-04-09 14:05:07.733 [info] update#setState ready
+2026-04-09 14:05:42.683 [info] update#setState idle
+2026-04-09 14:06:02.108 [info] Extension host with pid 20708 exited with code: 0, signal: unknown.
+2026-04-09 14:06:02.127 [info] Extension host with pid 20736 exited with code: 0, signal: unknown.
+2026-04-09 14:06:02.484 [info] Extension host with pid 7756 exited with code: 0, signal: unknown.
+2026-04-09 14:07:00.046 [info] [PowerMainService] Started wakelock id=0 owner=window:1 reason="agent-loop" activeCount=1
+2026-04-09 14:07:04.197 [info] [PowerMainService] Stopping wakelock id=0 owner=window:1 reason="agent-loop" heldForMs=4150
+2026-04-09 14:11:30.878 [info] [PowerMainService] Started wakelock id=1 owner=window:1 reason="agent-loop" activeCount=1
+2026-04-09 14:12:11.248 [info] TracingService: failed to send envelope undefined undefined
+2026-04-09 14:12:35.898 [info] [PowerMainService] Stopping wakelock id=1 owner=window:1 reason="agent-loop" heldForMs=65020
+2026-04-09 14:12:43.766 [info] [PowerMainService] Started wakelock id=2 owner=window:1 reason="agent-loop" activeCount=1
+2026-04-09 14:13:16.053 [info] [PowerMainService] Stopping wakelock id=2 owner=window:1 reason="agent-loop" heldForMs=32290
+2026-04-09 14:13:40.989 [info] [PowerMainService] Started wakelock id=3 owner=window:1 reason="agent-loop" activeCount=1
+2026-04-09 14:14:13.297 [info] [PowerMainService] Stopping wakelock id=3 owner=window:1 reason="agent-loop" heldForMs=32309
+2026-04-09 14:14:32.686 [info] [PowerMainService] Started wakelock id=4 owner=window:1 reason="agent-loop" activeCount=1
+2026-04-09 14:16:15.666 [info] [PowerMainService] Stopping wakelock id=4 owner=window:1 reason="agent-loop" heldForMs=102980
+2026-04-09 14:16:20.229 [info] [PowerMainService] Started wakelock id=5 owner=window:1 reason="agent-loop-resumed" activeCount=1
+2026-04-09 14:17:39.251 [info] [PowerMainService] Stopping wakelock id=5 owner=window:1 reason="agent-loop-resumed" heldForMs=79021
+2026-04-09 14:17:45.449 [info] [PowerMainService] Started wakelock id=6 owner=window:1 reason="agent-loop-resumed" activeCount=1
+2026-04-09 14:17:58.191 [info] [PowerMainService] Stopping wakelock id=6 owner=window:1 reason="agent-loop-resumed" heldForMs=12742
+2026-04-09 14:18:02.308 [info] [PowerMainService] Started wakelock id=7 owner=window:1 reason="agent-loop-resumed" activeCount=1
+2026-04-09 14:18:07.536 [info] [PowerMainService] Stopping wakelock id=7 owner=window:1 reason="agent-loop-resumed" heldForMs=5227
+2026-04-09 14:18:09.671 [info] [PowerMainService] Started wakelock id=8 owner=window:1 reason="agent-loop-resumed" activeCount=1
+2026-04-09 14:18:24.365 [info] [PowerMainService] Stopping wakelock id=8 owner=window:1 reason="agent-loop-resumed" heldForMs=14693
+2026-04-09 14:18:28.767 [info] [PowerMainService] Started wakelock id=9 owner=window:1 reason="agent-loop-resumed" activeCount=1
+2026-04-09 14:18:46.160 [info] [PowerMainService] Stopping wakelock id=9 owner=window:1 reason="agent-loop-resumed" heldForMs=17392
+2026-04-09 14:27:40.393 [info] [PowerMainService] Started wakelock id=10 owner=window:1 reason="agent-loop" activeCount=1
+2026-04-09 14:30:17.072 [info] [PowerMainService] Stopping wakelock id=10 owner=window:1 reason="agent-loop" heldForMs=156678
+2026-04-09 14:30:26.350 [info] [PowerMainService] Started wakelock id=11 owner=window:1 reason="agent-loop-resumed" activeCount=1
+2026-04-09 14:31:01.089 [info] [PowerMainService] Stopping wakelock id=11 owner=window:1 reason="agent-loop-resumed" heldForMs=34738
+2026-04-09 14:38:50.868 [info] [PowerMainService] Started wakelock id=12 owner=window:1 reason="agent-loop" activeCount=1
+2026-04-09 14:41:21.488 [info] [PowerMainService] Stopping wakelock id=12 owner=window:1 reason="agent-loop" heldForMs=150622

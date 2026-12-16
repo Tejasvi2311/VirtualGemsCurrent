@@ -1,0 +1,48 @@
+2026-04-13 12:36:24.679 [info] [2026-04-13T07:06:24.605Z] [info] marketplace listEnabledPlugins completed in 4.8ms (0 plugins)
+2026-04-13 12:36:24.679 [info] [2026-04-13T07:06:24.606Z] [info] loadFromMarketplaceSource completed in 5.3ms (0 plugins loaded, 0 failures)
+2026-04-13 12:36:24.679 [info] [2026-04-13T07:06:24.646Z] [info] loadAllEnabledPlugins: no installed plugins metadata found (47.9ms)
+2026-04-13 12:36:24.679 [info] [2026-04-13T07:06:24.647Z] [info] loadUserLocalPlugins completed in 45.8ms (0 plugins loaded)
+2026-04-13 12:36:30.044 [info] [2026-04-13T07:06:30.044Z] [info] marketplace listEnabledPlugins completed in 5444.3ms (0 plugins)
+2026-04-13 12:36:30.045 [info] [2026-04-13T07:06:30.044Z] [info] loadFromMarketplaceSource completed in 5444.3ms (0 plugins loaded, 0 failures)
+2026-04-13 12:36:30.045 [info] [2026-04-13T07:06:30.044Z] [info] loadAllPlugins completed in 5446.2ms (claude=true, userLocal=true, marketplace=2 sources, total=0 plugins, failures=0)
+2026-04-13 12:36:30.045 [info] [2026-04-13T07:06:30.044Z] [info] Plugins loaded in 5446.9ms
+2026-04-13 12:36:30.045 [info] [2026-04-13T07:06:30.045Z] [info] Plugins reload completed: 0 plugins loaded (0 extension), 0 failures
+2026-04-13 12:36:30.054 [info] [2026-04-13T07:06:30.053Z] [info] marketplace listEnabledPlugins completed in 1.0ms (0 plugins)
+2026-04-13 12:36:30.054 [info] [2026-04-13T07:06:30.053Z] [info] loadFromMarketplaceSource completed in 1.1ms (0 plugins loaded, 0 failures)
+2026-04-13 12:36:30.057 [info] [2026-04-13T07:06:30.056Z] [info] loadAllEnabledPlugins: no installed plugins metadata found (4.4ms)
+2026-04-13 12:36:30.057 [info] [2026-04-13T07:06:30.056Z] [info] loadUserLocalPlugins completed in 3.9ms (0 plugins loaded)
+2026-04-13 12:36:32.896 [info] [2026-04-13T07:06:32.895Z] [info] marketplace listEnabledPlugins completed in 2843.2ms (0 plugins)
+2026-04-13 12:36:32.896 [info] [2026-04-13T07:06:32.895Z] [info] loadFromMarketplaceSource completed in 2843.3ms (0 plugins loaded, 0 failures)
+2026-04-13 12:36:32.896 [info] [2026-04-13T07:06:32.895Z] [info] loadAllPlugins completed in 2843.7ms (claude=true, userLocal=true, marketplace=2 sources, total=0 plugins, failures=0)
+2026-04-13 12:36:32.896 [info] [2026-04-13T07:06:32.895Z] [info] Plugins loaded in 2843.8ms
+2026-04-13 12:36:32.896 [info] [2026-04-13T07:06:32.896Z] [info] Plugins reload completed: 0 plugins loaded (0 extension), 0 failures
+2026-04-13 12:40:05.186 [info] [2026-04-13T07:10:05.186Z] [info] marketplace listEnabledPlugins completed in 0.1ms (0 plugins)
+2026-04-13 12:40:05.186 [info] [2026-04-13T07:10:05.186Z] [info] loadFromMarketplaceSource completed in 0.2ms (0 plugins loaded, 0 failures)
+2026-04-13 12:40:05.187 [info] [2026-04-13T07:10:05.186Z] [info] loadAllEnabledPlugins: no installed plugins metadata found (1.1ms)
+2026-04-13 12:40:05.187 [info] [2026-04-13T07:10:05.187Z] [info] loadUserLocalPlugins completed in 0.9ms (0 plugins loaded)
+2026-04-13 12:40:09.546 [info] [2026-04-13T07:10:09.546Z] [info] marketplace listEnabledPlugins completed in 4360.6ms (0 plugins)
+2026-04-13 12:40:09.547 [info] [2026-04-13T07:10:09.546Z] [info] loadFromMarketplaceSource completed in 4360.6ms (0 plugins loaded, 0 failures)
+2026-04-13 12:40:09.547 [info] [2026-04-13T07:10:09.546Z] [info] loadAllPlugins completed in 4360.9ms (claude=true, userLocal=true, marketplace=2 sources, total=0 plugins, failures=0)
+2026-04-13 12:40:09.547 [info] [2026-04-13T07:10:09.546Z] [info] Plugins loaded in 4361.2ms
+2026-04-13 12:40:09.547 [info] [2026-04-13T07:10:09.546Z] [info] Plugins reload completed: 0 plugins loaded (0 extension), 0 failures
+2026-04-13 12:40:13.130 [info] [2026-04-13T07:10:13.130Z] [info] marketplace listEnabledPlugins completed in 0.2ms (0 plugins)
+2026-04-13 12:40:13.130 [info] [2026-04-13T07:10:13.130Z] [info] loadFromMarketplaceSource completed in 0.2ms (0 plugins loaded, 0 failures)
+2026-04-13 12:40:13.130 [info] [2026-04-13T07:10:13.130Z] [error] Failed to get effective user plugins
+2026-04-13 12:40:28.668 [info] [2026-04-13T07:10:28.624Z] [info] loadAllEnabledPlugins: no installed plugins metadata found (169.9ms)
+2026-04-13 12:40:28.668 [info] [2026-04-13T07:10:28.625Z] [info] marketplace listEnabledPlugins completed in 168.9ms (0 plugins)
+2026-04-13 12:40:28.668 [info] [2026-04-13T07:10:28.626Z] [info] loadFromMarketplaceSource completed in 169.2ms (0 plugins loaded, 0 failures)
+2026-04-13 12:40:28.668 [info] [2026-04-13T07:10:28.626Z] [info] loadUserLocalPlugins completed in 168.5ms (0 plugins loaded)
+2026-04-13 12:40:31.857 [info] [2026-04-13T07:10:31.856Z] [info] marketplace listEnabledPlugins completed in 3400.9ms (0 plugins)
+2026-04-13 12:40:31.857 [info] [2026-04-13T07:10:31.857Z] [info] loadFromMarketplaceSource completed in 3401.1ms (0 plugins loaded, 0 failures)
+2026-04-13 12:40:31.857 [info] [2026-04-13T07:10:31.857Z] [info] loadAllPlugins completed in 3402.7ms (claude=true, userLocal=true, marketplace=2 sources, total=0 plugins, failures=0)
+2026-04-13 12:40:31.857 [info] [2026-04-13T07:10:31.857Z] [info] Plugins loaded in 3403.6ms
+2026-04-13 12:40:31.858 [info] [2026-04-13T07:10:31.857Z] [info] Plugins reload completed: 0 plugins loaded (0 extension), 0 failures
+2026-04-13 12:40:31.876 [info] [2026-04-13T07:10:31.875Z] [info] loadAllEnabledPlugins: no installed plugins metadata found (9.3ms)
+2026-04-13 12:40:31.876 [info] [2026-04-13T07:10:31.876Z] [info] marketplace listEnabledPlugins completed in 9.3ms (0 plugins)
+2026-04-13 12:40:31.876 [info] [2026-04-13T07:10:31.876Z] [info] loadFromMarketplaceSource completed in 9.4ms (0 plugins loaded, 0 failures)
+2026-04-13 12:40:31.877 [info] [2026-04-13T07:10:31.876Z] [info] loadUserLocalPlugins completed in 9.5ms (0 plugins loaded)
+2026-04-13 12:40:35.221 [info] [2026-04-13T07:10:35.220Z] [info] marketplace listEnabledPlugins completed in 3353.9ms (0 plugins)
+2026-04-13 12:40:35.221 [info] [2026-04-13T07:10:35.220Z] [info] loadFromMarketplaceSource completed in 3354.1ms (0 plugins loaded, 0 failures)
+2026-04-13 12:40:35.221 [info] [2026-04-13T07:10:35.221Z] [info] loadAllPlugins completed in 3354.6ms (claude=true, userLocal=true, marketplace=2 sources, total=0 plugins, failures=0)
+2026-04-13 12:40:35.221 [info] [2026-04-13T07:10:35.221Z] [info] Plugins loaded in 3354.8ms
+2026-04-13 12:40:35.221 [info] [2026-04-13T07:10:35.221Z] [info] Plugins reload completed: 0 plugins loaded (0 extension), 0 failures

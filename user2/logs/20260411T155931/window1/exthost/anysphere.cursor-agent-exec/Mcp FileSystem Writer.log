@@ -1,0 +1,20 @@
+2026-04-11 16:00:54.804 [info] Constructor: scheduling initial write
+2026-04-11 16:00:54.804 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-11 16:00:56.846 [info] Lease change event received {"reason":"cursor_mcp_lease_settings"}
+2026-04-11 16:00:56.847 [info] Lease change event received {"reason":"cursor_mcp_lease_settings"}
+2026-04-11 16:00:56.960 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-11 16:01:02.647 [info] Lease change event received {"reason":"cursor_mcp_lease_settings"}
+2026-04-11 16:01:02.754 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-11 16:01:04.405 [info] Lease change event received {"reason":"cursor_mcp_lease_providers"}
+2026-04-11 16:01:04.421 [info] Lease change event received {"serverIdentifiers":["cursor-ide-browser"],"reason":"cursor_mcp_lease_server_status"}
+2026-04-11 16:01:04.558 [info] Lease change event received {"reason":"cursor_mcp_lease_settings"}
+2026-04-11 16:01:04.564 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-11 16:01:04.669 [info] fetchAndWrite: lease returned 0 tools across 0 clients
+2026-04-11 16:03:17.115 [info] MCP filesystem sync check {"mcpFileSystemMeta":{"synced":true,"expectedServers":0,"actualServers":0,"serversMissing":0,"serversStale":0,"toolMismatches":0,"source":"workbench_lease","configuredServers":0,"configuredServersBucket":"0"},"mcpFsStructuredLogOptIn":true}
+2026-04-11 16:18:42.465 [info] MCP filesystem sync check {"mcpFileSystemMeta":{"synced":true,"expectedServers":0,"actualServers":0,"serversMissing":0,"serversStale":0,"toolMismatches":0,"source":"workbench_lease","configuredServers":0,"configuredServersBucket":"0"},"mcpFsStructuredLogOptIn":true}
+2026-04-11 16:21:09.161 [info] MCP filesystem sync check {"mcpFileSystemMeta":{"synced":true,"expectedServers":0,"actualServers":0,"serversMissing":0,"serversStale":0,"toolMismatches":0,"source":"workbench_lease","configuredServers":0,"configuredServersBucket":"0"},"mcpFsStructuredLogOptIn":true}
+2026-04-11 16:31:22.218 [info] MCP filesystem sync check {"mcpFileSystemMeta":{"synced":true,"expectedServers":0,"actualServers":0,"serversMissing":0,"serversStale":0,"toolMismatches":0,"source":"workbench_lease","configuredServers":0,"configuredServersBucket":"0"},"mcpFsStructuredLogOptIn":true}
+2026-04-11 16:57:38.052 [info] MCP filesystem sync check {"mcpFileSystemMeta":{"synced":true,"expectedServers":0,"actualServers":0,"serversMissing":0,"serversStale":0,"toolMismatches":0,"source":"workbench_lease","configuredServers":0,"configuredServersBucket":"0"},"mcpFsStructuredLogOptIn":true}
+2026-04-11 17:00:34.397 [info] MCP filesystem sync check {"mcpFileSystemMeta":{"synced":true,"expectedServers":0,"actualServers":0,"serversMissing":0,"serversStale":0,"toolMismatches":0,"source":"workbench_lease","configuredServers":0,"configuredServersBucket":"0"},"mcpFsStructuredLogOptIn":true}
+2026-04-11 17:03:27.169 [info] MCP filesystem sync check {"mcpFileSystemMeta":{"synced":true,"expectedServers":0,"actualServers":0,"serversMissing":0,"serversStale":0,"toolMismatches":0,"source":"workbench_lease","configuredServers":0,"configuredServersBucket":"0"},"mcpFsStructuredLogOptIn":true}
+2026-04-11 17:10:49.138 [info] MCP filesystem sync check {"mcpFileSystemMeta":{"synced":true,"expectedServers":0,"actualServers":0,"serversMissing":0,"serversStale":0,"toolMismatches":0,"source":"workbench_lease","configuredServers":0,"configuredServersBucket":"0"},"mcpFsStructuredLogOptIn":true}

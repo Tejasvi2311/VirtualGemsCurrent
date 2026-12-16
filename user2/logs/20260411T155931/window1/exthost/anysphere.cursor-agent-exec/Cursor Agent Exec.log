@@ -1,0 +1,9 @@
+2026-04-11 16:00:54.796 [info] rg_diagnostics.startup {"rgPath":"c:\\Users\\nisha\\AppData\\Local\\Programs\\cursor\\resources\\app\\node_modules\\@vscode\\ripgrep\\bin\\rg.exe","rgPathExists":true,"rgParentDirExists":true,"platform":"win32","arch":"x64","nodeVersion":"v22.22.1","extensionPath":"c:\\Users\\nisha\\AppData\\Local\\Programs\\cursor\\resources\\app\\extensions\\cursor-agent-exec","execPath":"C:\\Users\\nisha\\AppData\\Local\\Programs\\cursor\\Cursor.exe","uiKind":"desktop","rgFileSize":4308608,"rgFileMode":"100666","rgIsFile":true,"parentDirContents":["rg.exe"],"grandparentDirExists":true,"grandparentDirContents":["bin","build","jsconfig.json","lib","LICENSE","node_modules","package.json"]}
+2026-04-11 16:00:54.796 [info] cursor_agent_exec.startup.workspace_paths {"workspacePathCount":1,"workspacePaths":["c:\\Users\\nisha\\OneDrive\\Desktop\\VirtualGemsCur"]}
+2026-04-11 16:00:54.796 [info] cursor_agent_exec.startup.activation_latency {"durationMs":176}
+2026-04-11 16:31:31.624 [warning] [watchdog, LocalReadExecutor] permissionsService.shouldBlockRead still not completed after 3000ms
+2026-04-11 16:31:31.635 [warning] [watchdog, LocalReadExecutor] permissionsService.shouldBlockRead still not completed after 3000ms
+2026-04-11 16:31:31.716 [warning] [watchdog, LocalReadExecutor] permissionsService.shouldBlockRead still not completed after 3000ms
+2026-04-11 16:58:20.022 [warning] [watchdog, LocalWriteExecutor] permissionsService.shouldBlockWrite still not completed after 3000ms
+2026-04-12 07:30:45.916 [warning] Failed to sync managed skills from dashboard {"error":"ConnectError: [aborted] read ECONNRESET"}
+2026-04-13 11:02:31.904 [warning] Failed to sync managed skills from dashboard {"error":"ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh"}

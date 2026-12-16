@@ -1,0 +1,36 @@
+import { NavLink } from "react-router-dom";
+import "./Navbar.css";
+
+export default function Navbar() {
+  return (
+    <header className="vg-nav">
+      <div className="container vg-nav__inner">
+        <NavLink className="vg-nav__brand" to="/">
+          <span className="vg-nav__brandMark" />
+          <span>VirtualGems</span>
+        </NavLink>
+
+        <nav className="vg-nav__links">
+          <NavLink to="/" end>
+            Home
+          </NavLink>
+          <NavLink to="/jewelry">Jewelry</NavLink>
+          <NavLink to="/recommendations">Recommendations</NavLink>
+          <NavLink to="/virtual-try-on">Virtual Try-On</NavLink>
+          <NavLink to="/cart">Cart</NavLink>
+          <NavLink to="/profile">Profile</NavLink>
+        </nav>
+
+        <div className="vg-nav__auth">
+          <NavLink className="btn secondary" to="/login">
+            Login
+          </NavLink>
+          <NavLink className="btn" to="/signup">
+            Signup
+          </NavLink>
+        </div>
+      </div>
+    </header>
+  );
+}
+

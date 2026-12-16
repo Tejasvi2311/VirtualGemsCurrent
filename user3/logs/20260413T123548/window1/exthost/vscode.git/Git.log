@@ -1,0 +1,18 @@
+2026-04-13 12:36:25.282 [info] [main] Log level: Info
+2026-04-13 12:36:25.283 [info] [main] Validating found git in: "C:\Program Files\Git\cmd\git.exe"
+2026-04-13 12:36:25.363 [info] [main] Using git "2.45.0.windows.1" from "C:\Program Files\Git\cmd\git.exe"
+2026-04-13 12:36:25.364 [info] [Model][doInitialScan] Initial repository scan started
+2026-04-13 12:36:25.369 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-04-13 12:36:35.422 [info] > git config --global user.name [66ms] 
+2026-04-13 12:36:35.481 [info] > git config --global user.email [53ms] 
+2026-04-13 12:36:35.481 [info] [main] Stored git author name in global state: Nishank Maheshwar <nishankrmaheshwar@gmail.com>
+2026-04-13 12:40:27.841 [info] [main] Log level: Info
+2026-04-13 12:40:27.843 [info] [main] Validating found git in: "C:\Program Files\Git\cmd\git.exe"
+2026-04-13 12:40:27.931 [info] [main] Using git "2.45.0.windows.1" from "C:\Program Files\Git\cmd\git.exe"
+2026-04-13 12:40:27.931 [info] [Model][doInitialScan] Initial repository scan started
+2026-04-13 12:40:29.197 [info] > git rev-parse --show-toplevel [1238ms] (getRepositoryRoot)
+2026-04-13 12:40:29.197 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-04-13 12:40:29.199 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-04-13 12:40:37.985 [info] > git config --global user.name [49ms] 
+2026-04-13 12:40:38.039 [info] > git config --global user.email [48ms] 
+2026-04-13 12:40:38.040 [info] [main] Stored git author name in global state: Nishank Maheshwar <nishankrmaheshwar@gmail.com>

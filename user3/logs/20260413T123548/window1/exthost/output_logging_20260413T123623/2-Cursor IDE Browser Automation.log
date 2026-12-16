@@ -1,0 +1,26 @@
+[2026-04-13T07:06:28.792Z] [INFO] [general] Cursor Browser Automation extension activated
+[2026-04-13T07:06:28.792Z] [INFO] [general] Using Browser MCP provider
+[2026-04-13T07:06:28.793Z] [INFO] [general] Browser Automation MCP Provider initialized with direct execution
+[2026-04-13T07:06:28.794Z] [INFO] [general] injectBrowserUIScript called
+[2026-04-13T07:06:28.830Z] [ERROR] [general] Failed to inject browser UI script:: No browser view available
+[2026-04-13T07:06:28.830Z] [ERROR] [general] Error: No browser view available
+    at Nmt (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:56377:87513)
+    at vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:56377:89065
+    at Czd.invokeFunction (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:56604:1028)
+    at vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:56150:3251
+    at GGh (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:62:56792)
+    at $we (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:62:56753)
+    at xyd._tryExecuteCommand (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:56150:3103)
+    at xyd.executeCommandImpl (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:56150:2286)
+    at xyd.executeCommand (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:56150:1937)
+    at Kuv.$executeCommand (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:53305:693)
+    at ZFt._doInvokeHandler (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:56169:25294)
+    at ZFt._invokeHandler (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:56169:25036)
+    at ZFt._receiveRequest (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:56169:23559)
+    at ZFt._receiveOneMessage (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:56169:22016)
+    at oqn.value (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:56169:19948)
+    at Ke._deliver (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:55:2962)
+    at Ke.fire (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:55:3283)
+    at Jxn.fire (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:53328:12180)
+    at MessagePort.<anonymous> (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:60811:19184)
+[2026-04-13T07:10:13.135Z] [INFO] [general] Browser Automation MCP Provider disposed

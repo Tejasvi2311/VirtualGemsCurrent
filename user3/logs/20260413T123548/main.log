@@ -1,0 +1,90 @@
+2026-04-13 12:35:51.488 [warning] [CursorProclistService] Native module unavailable; disabling proclist metrics: Cannot find module './build/Release/cursor_proclist.node'
+Require stack:
+- C:\Users\nisha\AppData\Local\Programs\cursor\resources\app\node_modules\cursor-proclist\index.js
+- C:\Users\nisha\AppData\Local\Programs\cursor\resources\app\out\main.js
+2026-04-13 12:35:51.910 [info] updateURL https://api2.cursor.sh/updates/api/update/win32-x64-user/cursor/3.0.16/456281c5b604790c7a22f3b5d40db7b6f2d7186a6a28c993357dbf229a33e520/stable
+2026-04-13 12:35:51.910 [info] update#setState idle
+2026-04-13 12:36:23.433 [info] update#setState checking for updates
+2026-04-13 12:36:24.357 [info] update#setState idle
+2026-04-13 12:40:13.134 [info] Extension host with pid 21512 exited with code: 0, signal: unknown.
+2026-04-13 12:40:13.136 [info] Extension host with pid 20876 exited with code: 0, signal: unknown.
+2026-04-13 12:40:13.149 [info] Extension host with pid 8148 exited with code: 0, signal: unknown.
+2026-04-13 12:40:13.161 [info] Extension host with pid 10852 exited with code: 0, signal: unknown.
+2026-04-13 12:40:38.219 [info] [PowerMainService] Started wakelock id=0 owner=window:1 reason="agent-loop" activeCount=1
+2026-04-13 12:40:42.825 [info] [PowerMainService] Stopping wakelock id=0 owner=window:1 reason="agent-loop" heldForMs=4607
+2026-04-13 12:45:21.116 [info] TracingService: failed to send envelope undefined undefined
+2026-04-13 14:46:08.839 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-13 14:46:10.045 [info] update#setState checking for updates
+2026-04-13 14:46:16.257 [error] #4: https://api2.cursor.sh/updates/api/update/win32-x64-user/cursor/3.0.16/456281c5b604790c7a22f3b5d40db7b6f2d7186a6a28c993357dbf229a33e520/stable - error undefined net::ERR_NETWORK_IO_SUSPENDED
+2026-04-13 14:46:16.679 [error] Error: net::ERR_NETWORK_IO_SUSPENDED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:130476)
+    at SimpleURLLoaderWrapper.emit (node:events:519:28)
+2026-04-13 14:46:16.866 [info] update#setState idle
+2026-04-14 07:00:43.529 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-14 07:00:43.530 [info] update#setState checking for updates
+2026-04-14 07:00:44.283 [error] #5: https://api2.cursor.sh/updates/api/update/win32-x64-user/cursor/3.0.16/456281c5b604790c7a22f3b5d40db7b6f2d7186a6a28c993357dbf229a33e520/stable - error undefined net::ERR_NETWORK_IO_SUSPENDED
+2026-04-14 07:00:44.980 [error] Error: net::ERR_NETWORK_IO_SUSPENDED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:130476)
+    at SimpleURLLoaderWrapper.emit (node:events:519:28)
+2026-04-14 07:00:44.980 [info] update#setState idle
+2026-04-14 17:03:18.599 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-14 17:03:18.601 [info] update#setState checking for updates
+2026-04-14 17:03:25.943 [error] #6: https://api2.cursor.sh/updates/api/update/win32-x64-user/cursor/3.0.16/456281c5b604790c7a22f3b5d40db7b6f2d7186a6a28c993357dbf229a33e520/stable - error undefined net::ERR_NETWORK_IO_SUSPENDED
+2026-04-14 17:03:25.943 [error] Error: net::ERR_NETWORK_IO_SUSPENDED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:130476)
+    at SimpleURLLoaderWrapper.emit (node:events:519:28)
+2026-04-14 17:03:25.943 [info] update#setState idle
+2026-04-18 10:46:23.575 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-18 10:46:23.575 [info] update#setState checking for updates
+2026-04-18 10:46:28.994 [error] #7: https://api2.cursor.sh/updates/api/update/win32-x64-user/cursor/3.0.16/456281c5b604790c7a22f3b5d40db7b6f2d7186a6a28c993357dbf229a33e520/stable - error undefined net::ERR_NAME_NOT_RESOLVED
+2026-04-18 10:46:29.106 [error] Error: net::ERR_NAME_NOT_RESOLVED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:130476)
+    at SimpleURLLoaderWrapper.emit (node:events:519:28)
+2026-04-18 10:46:29.106 [info] update#setState idle
+2026-04-18 10:46:43.844 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-18 11:08:11.900 [info] [PowerMainService] Started wakelock id=1 owner=window:1 reason="agent-loop" activeCount=1
+2026-04-18 11:16:49.836 [info] [PowerMainService] Stopping wakelock id=1 owner=window:1 reason="agent-loop" heldForMs=517997
+2026-04-18 11:17:32.819 [info] [PowerMainService] Started wakelock id=2 owner=window:1 reason="agent-loop-resumed" activeCount=1
+2026-04-18 11:17:39.062 [info] [PowerMainService] Stopping wakelock id=2 owner=window:1 reason="agent-loop-resumed" heldForMs=6242
+2026-04-18 11:17:47.890 [info] [PowerMainService] Started wakelock id=3 owner=window:1 reason="agent-loop-resumed" activeCount=1
+2026-04-18 11:19:55.623 [info] [PowerMainService] Stopping wakelock id=3 owner=window:1 reason="agent-loop-resumed" heldForMs=127731
+2026-04-18 11:19:59.083 [info] [PowerMainService] Started wakelock id=4 owner=window:1 reason="agent-loop-resumed" activeCount=1
+2026-04-18 11:21:04.952 [info] [PowerMainService] Stopping wakelock id=4 owner=window:1 reason="agent-loop-resumed" heldForMs=65871
+2026-04-18 18:44:41.772 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-18 18:44:44.374 [info] update#setState checking for updates
+2026-04-18 18:44:47.011 [error] #8: https://api2.cursor.sh/updates/api/update/win32-x64-user/cursor/3.0.16/456281c5b604790c7a22f3b5d40db7b6f2d7186a6a28c993357dbf229a33e520/stable - error undefined net::ERR_NETWORK_IO_SUSPENDED
+2026-04-18 18:44:47.023 [error] Error: net::ERR_NETWORK_IO_SUSPENDED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:130476)
+    at SimpleURLLoaderWrapper.emit (node:events:519:28)
+2026-04-18 18:44:47.027 [info] update#setState idle
+2026-04-18 18:44:57.708 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-18 18:49:39.252 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-18 19:13:34.013 [info] [PowerMainService] Started wakelock id=5 owner=window:1 reason="agent-loop" activeCount=1
+2026-04-18 19:15:20.448 [info] [PowerMainService] Stopping wakelock id=5 owner=window:1 reason="agent-loop" heldForMs=106446
+2026-04-18 19:15:54.327 [info] [PowerMainService] Started wakelock id=6 owner=window:1 reason="agent-loop-resumed" activeCount=1
+2026-04-18 19:16:19.371 [info] [PowerMainService] Stopping wakelock id=6 owner=window:1 reason="agent-loop-resumed" heldForMs=25046
+2026-04-18 19:16:21.644 [info] [PowerMainService] Started wakelock id=7 owner=window:1 reason="agent-loop-resumed" activeCount=1
+2026-04-18 19:17:04.307 [info] [PowerMainService] Stopping wakelock id=7 owner=window:1 reason="agent-loop-resumed" heldForMs=42662
+2026-04-18 19:17:11.266 [info] [PowerMainService] Started wakelock id=8 owner=window:1 reason="agent-loop-resumed" activeCount=1
+2026-04-18 19:22:26.563 [info] [PowerMainService] Stopping wakelock id=8 owner=window:1 reason="agent-loop-resumed" heldForMs=315297
+2026-04-18 19:22:46.432 [info] [PowerMainService] Started wakelock id=9 owner=window:1 reason="agent-loop-resumed" activeCount=1
+2026-04-18 19:24:31.647 [info] [PowerMainService] Stopping wakelock id=9 owner=window:1 reason="agent-loop-resumed" heldForMs=105215
+2026-04-18 19:36:52.204 [info] [PowerMainService] Started wakelock id=10 owner=window:1 reason="agent-loop" activeCount=1
+2026-04-18 19:39:06.680 [info] [PowerMainService] Stopping wakelock id=10 owner=window:1 reason="agent-loop" heldForMs=134477
+2026-04-18 19:39:36.654 [info] [PowerMainService] Started wakelock id=11 owner=window:1 reason="agent-loop-resumed" activeCount=1
+2026-04-18 19:41:11.411 [info] [PowerMainService] Stopping wakelock id=11 owner=window:1 reason="agent-loop-resumed" heldForMs=94756
+2026-04-18 19:44:08.716 [info] update#setState checking for updates
+2026-04-18 19:44:09.772 [info] update#setState downloading
+2026-04-18 19:45:03.807 [info] [PowerMainService] Started wakelock id=12 owner=window:1 reason="agent-loop" activeCount=1
+2026-04-18 19:45:13.620 [info] update#setState downloaded
+2026-04-18 19:45:13.622 [info] update#setState updating
+2026-04-18 19:45:22.641 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-18 19:45:23.865 [info] [PowerMainService] Stopping wakelock id=12 owner=window:1 reason="agent-loop" heldForMs=20058
+2026-04-18 19:48:47.577 [info] update#setState ready
+2026-04-18 19:49:14.855 [info] Extension host with pid 8756 exited with code: 0, signal: unknown.
+2026-04-18 19:49:15.398 [info] Extension host with pid 30464 exited with code: 0, signal: unknown.
+2026-04-18 19:49:15.857 [error] Extension host with pid 8756 still exists, forcefully killing it...
+2026-04-18 19:49:16.404 [error] Extension host with pid 30464 still exists, forcefully killing it...
+2026-04-18 19:49:17.546 [info] Extension host with pid 28688 exited with code: 0, signal: unknown.
+2026-04-18 19:49:18.553 [error] Extension host with pid 28688 still exists, forcefully killing it...
+2026-04-18 19:49:22.609 [info] Extension host with pid 33024 exited with code: 0, signal: unknown.

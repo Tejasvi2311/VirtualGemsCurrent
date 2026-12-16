@@ -1,0 +1,30 @@
+2026-04-13 12:36:02.675 [info] Getting extensions control
+2026-04-13 12:45:20.339 [info] Getting extensions control
+2026-04-13 12:45:20.505 [error] Error getting extensions control manifest net::ERR_NAME_NOT_RESOLVED
+2026-04-13 14:46:15.038 [info] Getting extensions control
+2026-04-13 14:46:15.502 [error] Error getting extensions control manifest net::ERR_NETWORK_IO_SUSPENDED
+2026-04-14 17:03:22.460 [info] Getting extensions control
+2026-04-14 17:03:25.935 [error] Error getting extensions control manifest net::ERR_NETWORK_IO_SUSPENDED
+2026-04-18 10:46:26.908 [info] Getting extensions control
+2026-04-18 10:46:27.212 [error] Error getting extensions control manifest net::ERR_NETWORK_IO_SUSPENDED
+2026-04-18 10:51:28.032 [info] Getting extensions control
+2026-04-18 10:56:29.489 [info] Getting extensions control
+2026-04-18 11:01:30.738 [info] Getting extensions control
+2026-04-18 11:06:33.049 [info] Getting extensions control
+2026-04-18 11:11:35.557 [info] Getting extensions control
+2026-04-18 11:16:38.201 [info] Getting extensions control
+2026-04-18 11:21:39.758 [info] Getting extensions control
+2026-04-18 18:44:47.005 [info] Getting extensions control
+2026-04-18 18:44:47.028 [error] Error getting extensions control manifest net::ERR_NETWORK_IO_SUSPENDED
+2026-04-18 18:49:49.487 [info] Getting extensions control
+2026-04-18 18:54:53.598 [info] Getting extensions control
+2026-04-18 18:59:54.566 [info] Getting extensions control
+2026-04-18 19:04:55.451 [info] Getting extensions control
+2026-04-18 19:09:56.416 [info] Getting extensions control
+2026-04-18 19:14:57.439 [info] Getting extensions control
+2026-04-18 19:19:58.691 [info] Getting extensions control
+2026-04-18 19:25:00.149 [info] Getting extensions control
+2026-04-18 19:30:01.212 [info] Getting extensions control
+2026-04-18 19:35:02.219 [info] Getting extensions control
+2026-04-18 19:40:03.426 [info] Getting extensions control
+2026-04-18 19:45:04.739 [info] Getting extensions control

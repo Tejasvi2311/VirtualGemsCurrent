@@ -1,0 +1,60 @@
+.vg-upload-card {
+  padding: 20px;
+  display: grid;
+  gap: 14px;
+}
+
+.vg-upload-card--compact {
+  padding: 16px;
+}
+
+.vg-upload-card__head {
+  display: grid;
+  gap: 6px;
+}
+
+.vg-upload-card__title {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 650;
+  color: var(--text);
+}
+
+.vg-upload-card__sub {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.vg-upload-card__body {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.vg-upload-card__file input {
+  display: none;
+}
+
+.vg-upload-card__name {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.vg-upload-card__preview {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  max-height: 220px;
+  background: var(--surface-2);
+}
+
+.vg-upload-card__preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  max-height: 220px;
+}

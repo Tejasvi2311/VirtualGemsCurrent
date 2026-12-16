@@ -1,0 +1,105 @@
+2026-04-09 13:34:46.768 [info] Extension host with pid 23408 started
+2026-04-09 13:34:46.769 [info] [ExtHostShellExec] Detecting sandbox support...
+2026-04-09 13:34:46.769 [info] [ExtHostShellExec] Platform: win32, Shell type: unknown
+2026-04-09 13:34:46.770 [info] [ExtHostShellExec] dirname: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\out\vs\workbench\api\node
+2026-04-09 13:34:46.770 [info] [ExtHostShellExec] Sandbox helper path: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\cursorsandbox.exe
+2026-04-09 13:34:46.770 [info] [ExtHostShellExec] process.resourcesPath: C:\Users\nisha\AppData\Local\Programs\cursor\resources
+2026-04-09 13:34:46.771 [info] [ExtHostShellExec] process.execPath: C:\Users\nisha\AppData\Local\Programs\cursor\Cursor.exe
+2026-04-09 13:34:46.779 [info] [shell-exec:sandbox] [isSandboxHelperSupported] Starting sandbox support check...
+2026-04-09 13:34:46.779 [info] [shell-exec:sandbox] [checkBinaryAvailable] Resolved binary path: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\cursorsandbox.exe
+2026-04-09 13:34:46.779 [info] [shell-exec:sandbox] [checkBinaryAvailable] Binary path exists: true
+2026-04-09 13:34:46.779 [info] [ExtHostShellExec] Sandbox support detected: false, platform: win32, kernelVersion: N/A
+2026-04-09 13:34:46.779 [info] [ExtHostShellExec] Initializing terminal executor with userTerminalHint: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2026-04-09 13:34:46.934 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: anysphere.cursor-agent-exec
+2026-04-09 13:34:47.109 [info] ExtensionService#_doActivateExtension anysphere.cursor-polyfills-remote, startup: true, activationEvent: '*'
+2026-04-09 13:34:47.473 [info] Extension activated success: vscode.git-base — 175ms (code loading: 174ms, activate call: 1ms, activate resolved: 0ms)
+2026-04-09 13:34:47.475 [info] Extension activated success: anysphere.cursor-polyfills-remote — 361ms (code loading: 361ms, activate call: 0ms, activate resolved: 0ms)
+2026-04-09 13:34:47.476 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*', root cause: anysphere.cursor-agent-exec
+2026-04-09 13:34:47.775 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-04-09 13:34:48.154 [info] Extension activated success: vscode.github — 282ms (code loading: 263ms, activate call: 5ms, activate resolved: 14ms)
+2026-04-09 13:34:49.028 [info] Extension activated success: vscode.git — 1270ms (code loading: 297ms, activate call: 12ms, activate resolved: 961ms)
+2026-04-09 13:34:49.061 [info] ExtensionService#_doActivateExtension anysphere.cursor-retrieval, startup: true, activationEvent: '*', root cause: anysphere.cursor-agent-exec
+2026-04-09 13:34:51.804 [info] Extension activated success: anysphere.cursor-retrieval — 2737ms (code loading: 2693ms, activate call: 4ms, activate resolved: 40ms)
+2026-04-09 13:34:51.821 [info] ExtensionService#_doActivateExtension anysphere.cursor-agent-exec, startup: true, activationEvent: '*'
+2026-04-09 13:34:53.575 [info] ExtensionService#_doActivateExtension anysphere.cursor-mcp, startup: false, activationEvent: 'api', root cause: anysphere.cursor-agent-exec
+2026-04-09 13:34:54.556 [info] Extension activated success: anysphere.cursor-mcp — 961ms (code loading: 883ms, activate call: 1ms, activate resolved: 77ms)
+2026-04-09 13:34:54.678 [info] Extension activated success: anysphere.cursor-agent-exec — 2788ms (code loading: 1464ms, activate call: 32ms, activate resolved: 1292ms)
+2026-04-09 13:34:54.679 [info] Eager extensions activated
+2026-04-09 13:34:54.738 [info] ExtensionService#_doActivateExtension anysphere.cursor-always-local, startup: false, activationEvent: 'onStartupFinished'
+2026-04-09 13:34:55.790 [info] ExtensionService#_doActivateExtension cursor.cursor-browser-automation, startup: false, activationEvent: 'onStartupFinished'
+2026-04-09 13:34:56.174 [info] ExtensionService#_doActivateExtension anysphere.cursor-deeplink, startup: false, activationEvent: 'onStartupFinished'
+2026-04-09 13:34:56.821 [info] ExtensionService#_doActivateExtension anysphere.cursor-resolver, startup: false, activationEvent: 'onStartupFinished'
+2026-04-09 13:34:57.423 [info] ExtensionService#_doActivateExtension anysphere.cursor-shadow-workspace, startup: false, activationEvent: 'onStartupFinished'
+2026-04-09 13:34:57.901 [info] ExtensionService#_doActivateExtension anysphere.cursor-socket, startup: false, activationEvent: 'onStartupFinished'
+2026-04-09 13:34:58.042 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-04-09 13:34:58.146 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-04-09 13:34:58.800 [info] Extension activated success: anysphere.cursor-always-local — 1075ms (code loading: 1050ms, activate call: 18ms, activate resolved: 7ms)
+2026-04-09 13:34:58.815 [info] Extension activated success: cursor.cursor-browser-automation — 390ms (code loading: 383ms, activate call: 2ms, activate resolved: 5ms)
+2026-04-09 13:34:58.817 [info] Extension activated success: anysphere.cursor-deeplink — 647ms (code loading: 646ms, activate call: 1ms, activate resolved: 0ms)
+2026-04-09 13:34:58.822 [info] Extension activated success: anysphere.cursor-resolver — 605ms (code loading: 601ms, activate call: 3ms, activate resolved: 1ms)
+2026-04-09 13:34:58.826 [info] Extension activated success: anysphere.cursor-shadow-workspace — 478ms (code loading: 477ms, activate call: 1ms, activate resolved: 0ms)
+2026-04-09 13:34:58.831 [info] Extension activated success: anysphere.cursor-socket — 143ms (code loading: 141ms, activate call: 2ms, activate resolved: 0ms)
+2026-04-09 13:34:58.833 [info] Extension activated success: vscode.debug-auto-launch — 104ms (code loading: 103ms, activate call: 1ms, activate resolved: 0ms)
+2026-04-09 13:34:58.904 [info] Extension activated success: vscode.merge-conflict — 567ms (code loading: 541ms, activate call: 9ms, activate resolved: 17ms)
+2026-04-09 13:39:08.761 [error] ConnectError: [aborted] read ECONNRESET
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:981068)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:376626)
+	at Promise.reject (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:388733)
+	at ClientHttp2Stream.<anonymous> (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:387265)
+	at ClientHttp2Stream.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-09 13:39:08.764 [error] ConnectError: [aborted] read ECONNRESET
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:981068)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:376626)
+	at Promise.reject (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:388733)
+	at ClientHttp2Stream.<anonymous> (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:387265)
+	at ClientHttp2Stream.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-09 13:39:30.016 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:981068)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:376626)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:385573)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-09 13:39:33.020 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:981068)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:376626)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:385573)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-09 13:44:12.115 [error] ConnectError: [aborted] read ECONNRESET
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:981068)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:376626)
+	at Promise.reject (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:388733)
+	at ClientHttp2Stream.<anonymous> (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:387265)
+	at ClientHttp2Stream.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-09 13:44:12.245 [error] ConnectError: [aborted] read ECONNRESET
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:981068)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:376626)
+	at Promise.reject (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:388733)
+	at ClientHttp2Stream.<anonymous> (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:387265)
+	at ClientHttp2Stream.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-09 13:44:12.246 [error] ConnectError: [aborted] read ECONNRESET
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:981068)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:376626)
+	at Promise.reject (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:388733)
+	at ClientHttp2Stream.<anonymous> (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:387265)
+	at ClientHttp2Stream.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-09 14:02:14.821 [info] Extension host terminating: renderer closed the MessagePort
+2026-04-09 14:02:26.691 [warning] [ExtHostCursor] Failed to notify background shell provider unregistered Canceled
+2026-04-09 14:02:27.394 [info] Extension host with pid 23408 exiting with code 0

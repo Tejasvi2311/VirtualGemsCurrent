@@ -1,0 +1,633 @@
+2026-04-11 16:00:50.675 [info] Extension host with pid 32852 started
+2026-04-11 16:00:50.675 [info] Skipping acquiring lock for c:\Users\nisha\OneDrive\Desktop\VirtualGemsCur\user2\User\workspaceStorage\af2ece1507cb769e719a3368209bc893.
+2026-04-11 16:00:50.676 [info] [ExtHostShellExec] Detecting sandbox support...
+2026-04-11 16:00:50.676 [info] [ExtHostShellExec] Platform: win32, Shell type: unknown
+2026-04-11 16:00:50.676 [info] [ExtHostShellExec] dirname: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\out\vs\workbench\api\node
+2026-04-11 16:00:50.676 [info] [ExtHostShellExec] Sandbox helper path: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\cursorsandbox.exe
+2026-04-11 16:00:50.676 [info] [ExtHostShellExec] process.resourcesPath: C:\Users\nisha\AppData\Local\Programs\cursor\resources
+2026-04-11 16:00:50.677 [info] [ExtHostShellExec] process.execPath: C:\Users\nisha\AppData\Local\Programs\cursor\Cursor.exe
+2026-04-11 16:00:50.677 [info] [shell-exec:sandbox] [isSandboxHelperSupported] Starting sandbox support check...
+2026-04-11 16:00:50.677 [info] [shell-exec:sandbox] [checkBinaryAvailable] Resolved binary path: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\cursorsandbox.exe
+2026-04-11 16:00:50.677 [info] [shell-exec:sandbox] [checkBinaryAvailable] Binary path exists: true
+2026-04-11 16:00:50.677 [info] [shell-exec:sandbox] [isSandboxHelperSupported] win32: returning false (proxy-only, no filesystem sandbox)
+2026-04-11 16:00:50.677 [info] [ExtHostShellExec] Sandbox support detected: false, platform: win32, kernelVersion: N/A
+2026-04-11 16:00:50.719 [info] Eager extensions activated
+2026-04-11 16:00:50.729 [info] Extension host with pid 32048 started
+2026-04-11 16:00:50.729 [info] Skipping acquiring lock for c:\Users\nisha\OneDrive\Desktop\VirtualGemsCur\user2\User\workspaceStorage\af2ece1507cb769e719a3368209bc893.
+2026-04-11 16:00:50.729 [info] [ExtHostShellExec] Detecting sandbox support...
+2026-04-11 16:00:50.729 [info] [ExtHostShellExec] Platform: win32, Shell type: unknown
+2026-04-11 16:00:50.729 [info] [ExtHostShellExec] dirname: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\out\vs\workbench\api\node
+2026-04-11 16:00:50.729 [info] [ExtHostShellExec] Sandbox helper path: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\cursorsandbox.exe
+2026-04-11 16:00:50.729 [info] [ExtHostShellExec] process.resourcesPath: C:\Users\nisha\AppData\Local\Programs\cursor\resources
+2026-04-11 16:00:50.729 [info] [ExtHostShellExec] process.execPath: C:\Users\nisha\AppData\Local\Programs\cursor\Cursor.exe
+2026-04-11 16:00:50.729 [info] [shell-exec:sandbox] [isSandboxHelperSupported] Starting sandbox support check...
+2026-04-11 16:00:50.729 [info] [shell-exec:sandbox] [checkBinaryAvailable] Resolved binary path: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\cursorsandbox.exe
+2026-04-11 16:00:50.729 [info] [shell-exec:sandbox] [checkBinaryAvailable] Binary path exists: true
+2026-04-11 16:00:50.729 [info] [shell-exec:sandbox] [isSandboxHelperSupported] win32: returning false (proxy-only, no filesystem sandbox)
+2026-04-11 16:00:50.729 [info] [ExtHostShellExec] Sandbox support detected: false, platform: win32, kernelVersion: N/A
+2026-04-11 16:00:50.817 [info] [ExtHostShellExec] Initializing terminal executor with userTerminalHint: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2026-04-11 16:00:50.819 [info] [ExtHostShellExec] Initializing terminal executor with userTerminalHint: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2026-04-11 16:00:50.821 [info] ExtHostSearch [cursorIgnore] internal fileSearch start reason=cursorIgnoreCheck roots=1 include=**/.cursorignore maxResults=0 numThreads=(default) folderQueries=[{"cwd":"c:\\Users\\nisha\\OneDrive\\Desktop\\VirtualGemsCur","disregardIgnoreFiles":false,"disregardParentIgnoreFiles":true,"disregardGlobalIgnoreFiles":true,"ignoreSymlinks":false,"rgNoIgnore":false,"rgNoIgnoreParent":true,"rgNoIgnoreGlobal":true,"rgFollow":true}]
+2026-04-11 16:00:50.858 [info] ExtensionService#_doActivateExtension anysphere.cursor-agent-exec, startup: true, activationEvent: '*'
+2026-04-11 16:00:51.081 [info] Extension host with pid 7532 started
+2026-04-11 16:00:51.081 [info] Skipping acquiring lock for c:\Users\nisha\OneDrive\Desktop\VirtualGemsCur\user2\User\workspaceStorage\af2ece1507cb769e719a3368209bc893.
+2026-04-11 16:00:51.081 [info] [ExtHostShellExec] Detecting sandbox support...
+2026-04-11 16:00:51.081 [info] [ExtHostShellExec] Platform: win32, Shell type: unknown
+2026-04-11 16:00:51.081 [info] [ExtHostShellExec] dirname: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\out\vs\workbench\api\node
+2026-04-11 16:00:51.081 [info] [ExtHostShellExec] Sandbox helper path: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\cursorsandbox.exe
+2026-04-11 16:00:51.082 [info] [ExtHostShellExec] process.resourcesPath: C:\Users\nisha\AppData\Local\Programs\cursor\resources
+2026-04-11 16:00:51.082 [info] [ExtHostShellExec] process.execPath: C:\Users\nisha\AppData\Local\Programs\cursor\Cursor.exe
+2026-04-11 16:00:51.082 [info] [shell-exec:sandbox] [isSandboxHelperSupported] Starting sandbox support check...
+2026-04-11 16:00:51.082 [info] [shell-exec:sandbox] [checkBinaryAvailable] Resolved binary path: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\cursorsandbox.exe
+2026-04-11 16:00:51.082 [info] [shell-exec:sandbox] [checkBinaryAvailable] Binary path exists: true
+2026-04-11 16:00:51.082 [info] [shell-exec:sandbox] [isSandboxHelperSupported] win32: returning false (proxy-only, no filesystem sandbox)
+2026-04-11 16:00:51.082 [info] [ExtHostShellExec] Sandbox support detected: false, platform: win32, kernelVersion: N/A
+2026-04-11 16:00:51.082 [info] [ExtHostShellExec] Initializing terminal executor with userTerminalHint: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2026-04-11 16:00:51.261 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-04-11 16:00:51.273 [info] Extension host with pid 27548 started
+2026-04-11 16:00:51.273 [info] Skipping acquiring lock for c:\Users\nisha\OneDrive\Desktop\VirtualGemsCur\user2\User\workspaceStorage\af2ece1507cb769e719a3368209bc893.
+2026-04-11 16:00:51.273 [info] [ExtHostShellExec] Detecting sandbox support...
+2026-04-11 16:00:51.273 [info] [ExtHostShellExec] Platform: win32, Shell type: unknown
+2026-04-11 16:00:51.273 [info] [ExtHostShellExec] dirname: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\out\vs\workbench\api\node
+2026-04-11 16:00:51.273 [info] [ExtHostShellExec] Sandbox helper path: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\cursorsandbox.exe
+2026-04-11 16:00:51.273 [info] [ExtHostShellExec] process.resourcesPath: C:\Users\nisha\AppData\Local\Programs\cursor\resources
+2026-04-11 16:00:51.273 [info] [ExtHostShellExec] process.execPath: C:\Users\nisha\AppData\Local\Programs\cursor\Cursor.exe
+2026-04-11 16:00:51.273 [info] [shell-exec:sandbox] [isSandboxHelperSupported] Starting sandbox support check...
+2026-04-11 16:00:51.273 [info] [shell-exec:sandbox] [checkBinaryAvailable] Resolved binary path: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\cursorsandbox.exe
+2026-04-11 16:00:51.273 [info] [shell-exec:sandbox] [checkBinaryAvailable] Binary path exists: true
+2026-04-11 16:00:51.273 [info] [shell-exec:sandbox] [isSandboxHelperSupported] win32: returning false (proxy-only, no filesystem sandbox)
+2026-04-11 16:00:51.273 [info] [ExtHostShellExec] Sandbox support detected: false, platform: win32, kernelVersion: N/A
+2026-04-11 16:00:51.273 [info] [ExtHostShellExec] Initializing terminal executor with userTerminalHint: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2026-04-11 16:00:51.305 [info] Eager extensions activated
+2026-04-11 16:00:51.350 [info] ExtensionService#_doActivateExtension anysphere.cursor-retrieval, startup: false, activationEvent: 'onStartupFinished'
+2026-04-11 16:00:51.594 [info] Extension activated success: vscode.emmet — 329ms (code loading: 300ms, activate call: 29ms, activate resolved: 0ms)
+2026-04-11 16:00:51.614 [info] ExtensionService#_doActivateExtension anysphere.cursor-agent, startup: true, activationEvent: '*'
+2026-04-11 16:00:52.774 [info] ExtHostSearch c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\node_modules\@vscode\ripgrep\bin\rg.exe --files --hidden --case-sensitive --no-require-git -g '**/.cursorignore' -g '!**/.git' -g '!**/.svn' -g '!**/.hg' -g '!**/.DS_Store' -g '!**/Thumbs.db' -g '!**/node_modules' -g '!**/bower_components' -g '!**/*.code-search' --no-ignore-parent --follow --no-config --no-ignore-global
+ - cwd: c:\Users\nisha\OneDrive\Desktop\VirtualGemsCur
+ - Sibling clauses: {}
+2026-04-11 16:00:52.879 [info] ExtensionService#_doActivateExtension anysphere.cursor-always-local, startup: false, activationEvent: 'onStartupFinished'
+2026-04-11 16:00:54.121 [info] ExtensionService#_doActivateExtension anysphere.cursor-polyfills-remote, startup: true, activationEvent: '*'
+2026-04-11 16:00:54.346 [info] ExtensionService#_doActivateExtension anysphere.cursor-checkout, startup: true, activationEvent: '*'
+2026-04-11 16:00:54.529 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-04-11 16:00:54.568 [info] Extension activated success: anysphere.cursor-checkout — 181ms (code loading: 180ms, activate call: 1ms, activate resolved: 0ms)
+2026-04-11 16:00:54.707 [info] Extension activated success: anysphere.cursor-agent-exec — 3557ms (code loading: 3378ms, activate call: 35ms, activate resolved: 144ms)
+2026-04-11 16:00:54.709 [info] Eager extensions activated
+2026-04-11 16:00:54.785 [info] Extension activated success: anysphere.cursor-agent — 2541ms (code loading: 2493ms, activate call: 16ms, activate resolved: 32ms)
+2026-04-11 16:00:54.789 [info] Extension activated success: anysphere.cursor-polyfills-remote — 407ms (code loading: 407ms, activate call: 0ms, activate resolved: 0ms)
+2026-04-11 16:00:54.792 [info] Extension activated success: vscode.git-base — 206ms (code loading: 205ms, activate call: 1ms, activate resolved: 0ms)
+2026-04-11 16:00:54.799 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-04-11 16:00:55.296 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-04-11 16:00:55.535 [info] ExtensionService#_doActivateExtension anysphere.cursor-socket, startup: false, activationEvent: 'onStartupFinished'
+2026-04-11 16:00:55.606 [info] Extension activated success: anysphere.cursor-retrieval — 4245ms (code loading: 4151ms, activate call: 13ms, activate resolved: 81ms)
+2026-04-11 16:00:55.760 [info] ExtHostSearch Search finished. Stats: {"cmdTime":4933,"fileWalkTime":4933,"directoriesWalked":0,"filesWalked":0,"cmdResultCount":0}
+2026-04-11 16:00:55.765 [info] ExtHostSearch [cursorIgnore] internal fileSearch done in 4944ms limitHit=false failed=false resultCount=0 cmdTime=4933 fileWalkTime=4933 providerTime=(unknown)
+2026-04-11 16:00:55.834 [info] Extension activated success: vscode.github — 401ms (code loading: 384ms, activate call: 5ms, activate resolved: 12ms)
+2026-04-11 16:00:56.052 [info] Extension activated success: anysphere.cursor-always-local — 2902ms (code loading: 2654ms, activate call: 21ms, activate resolved: 227ms)
+2026-04-11 16:00:56.067 [info] Extension activated success: anysphere.cursor-socket — 131ms (code loading: 127ms, activate call: 4ms, activate resolved: 0ms)
+2026-04-11 16:00:56.181 [info] Extension activated success: vscode.git — 990ms (code loading: 495ms, activate call: 12ms, activate resolved: 483ms)
+2026-04-11 16:00:56.189 [info] Eager extensions activated
+2026-04-11 16:00:56.275 [info] ExtensionService#_doActivateExtension cursor.cursor-browser-automation, startup: false, activationEvent: 'onStartupFinished'
+2026-04-11 16:00:59.146 [info] ExtensionService#_doActivateExtension anysphere.cursor-commits, startup: false, activationEvent: 'onStartupFinished'
+2026-04-11 16:01:00.169 [info] ExtensionService#_doActivateExtension anysphere.cursor-deeplink, startup: false, activationEvent: 'onStartupFinished'
+2026-04-11 16:01:00.804 [info] ExtensionService#_doActivateExtension anysphere.cursor-explorer, startup: false, activationEvent: 'onStartupFinished'
+2026-04-11 16:01:00.895 [info] ExtensionService#_doActivateExtension anysphere.cursor-mcp, startup: false, activationEvent: 'onStartupFinished'
+2026-04-11 16:01:01.740 [info] ExtensionService#_doActivateExtension anysphere.cursor-resolver-helper, startup: false, activationEvent: 'onStartupFinished'
+2026-04-11 16:01:03.276 [info] ExtensionService#_doActivateExtension anysphere.cursor-shadow-workspace, startup: false, activationEvent: 'onStartupFinished'
+2026-04-11 16:01:03.804 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-04-11 16:01:03.906 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-04-11 16:01:04.401 [info] Extension activated success: cursor.cursor-browser-automation — 2868ms (code loading: 2862ms, activate call: 3ms, activate resolved: 3ms)
+2026-04-11 16:01:04.422 [info] Extension activated success: anysphere.cursor-commits — 1025ms (code loading: 1021ms, activate call: 0ms, activate resolved: 4ms)
+2026-04-11 16:01:04.426 [info] Extension activated success: anysphere.cursor-deeplink — 636ms (code loading: 635ms, activate call: 1ms, activate resolved: 0ms)
+2026-04-11 16:01:04.427 [info] [ExtHostCursorExplorerProviderService] ExplorerProvider registered in ext host
+2026-04-11 16:01:04.428 [info] Extension activated success: anysphere.cursor-explorer — 90ms (code loading: 89ms, activate call: 1ms, activate resolved: 0ms)
+2026-04-11 16:01:04.435 [info] Extension activated success: anysphere.cursor-resolver-helper — 1537ms (code loading: 1534ms, activate call: 2ms, activate resolved: 1ms)
+2026-04-11 16:01:04.438 [info] Extension activated success: anysphere.cursor-shadow-workspace — 528ms (code loading: 527ms, activate call: 1ms, activate resolved: 0ms)
+2026-04-11 16:01:04.448 [info] Extension activated success: vscode.debug-auto-launch — 102ms (code loading: 101ms, activate call: 1ms, activate resolved: 0ms)
+2026-04-11 16:01:04.484 [info] Extension activated success: vscode.merge-conflict — 500ms (code loading: 486ms, activate call: 7ms, activate resolved: 7ms)
+2026-04-11 16:01:04.491 [info] [ExtHostCursorExplorerProviderService] Main thread provider registration acknowledged
+2026-04-11 16:01:04.519 [info] Extension activated success: anysphere.cursor-mcp — 936ms (code loading: 845ms, activate call: 2ms, activate resolved: 89ms)
+2026-04-11 16:06:25.717 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onTerminalQuickFixRequest:ms-vscode.npm-command'
+2026-04-11 16:06:27.077 [info] Extension activated success: vscode.npm — 1356ms (code loading: 785ms, activate call: 2ms, activate resolved: 569ms)
+2026-04-11 16:06:32.056 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-04-11 16:06:32.604 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-04-11 16:06:33.005 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:json'
+2026-04-11 16:06:33.506 [info] Extension activated success: vscode.configuration-editing — 549ms (code loading: 547ms, activate call: 2ms, activate resolved: 0ms)
+2026-04-11 16:06:33.510 [info] Extension activated success: vscode.extension-editing — 401ms (code loading: 400ms, activate call: 1ms, activate resolved: 0ms)
+2026-04-11 16:06:35.043 [info] Extension activated success: vscode.json-language-features — 2027ms (code loading: 497ms, activate call: 2ms, activate resolved: 1528ms)
+2026-04-11 16:09:44.071 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:javascript'
+2026-04-11 16:09:47.794 [info] Extension activated success: vscode.typescript-language-features — 3563ms (code loading: 682ms, activate call: 34ms, activate resolved: 2847ms)
+2026-04-11 16:10:13.941 [info] ExtensionService#_doActivateExtension vscode.css-language-features, startup: false, activationEvent: 'onLanguage:css'
+2026-04-11 16:10:15.853 [info] Extension activated success: vscode.css-language-features — 1907ms (code loading: 317ms, activate call: 20ms, activate resolved: 1570ms)
+2026-04-11 16:41:31.661 [info] ExtensionService#_doActivateExtension vscode.media-preview, startup: false, activationEvent: 'onCustomEditor:imagePreview.previewEditor'
+2026-04-11 16:41:32.564 [info] Extension activated success: vscode.media-preview — 848ms (code loading: 744ms, activate call: 104ms, activate resolved: 0ms)
+2026-04-11 16:50:01.037 [error] ConnectError: [aborted] read ECONNRESET
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at Promise.reject (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:392442)
+	at ClientHttp2Stream.<anonymous> (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:390974)
+	at ClientHttp2Stream.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-11 16:50:01.040 [error] ConnectError: [aborted] read ECONNRESET
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at Promise.reject (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:392442)
+	at ClientHttp2Stream.<anonymous> (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:390974)
+	at ClientHttp2Stream.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-11 16:50:01.041 [error] ConnectError: [aborted] read ECONNRESET
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at Promise.reject (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:392442)
+	at ClientHttp2Stream.<anonymous> (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:390974)
+	at ClientHttp2Stream.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-11 16:50:01.043 [error] ConnectError: [aborted] read ECONNRESET
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at Promise.reject (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:392442)
+	at ClientHttp2Stream.<anonymous> (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:390974)
+	at ClientHttp2Stream.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-11 16:50:01.044 [error] ConnectError: [aborted] read ECONNRESET
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at Promise.reject (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:392442)
+	at ClientHttp2Stream.<anonymous> (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:390974)
+	at ClientHttp2Stream.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-11 16:50:12.375 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-11 16:50:12.376 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-11 16:50:12.377 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-11 16:50:13.337 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-11 17:12:52.937 [error] ConnectError: [aborted] read ECONNRESET
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at Promise.reject (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:392442)
+	at ClientHttp2Stream.<anonymous> (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:390974)
+	at ClientHttp2Stream.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-12 07:30:44.349 [error] ConnectError: [unavailable]
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-12 07:30:44.366 [error] ConnectError: [unavailable]
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-12 07:30:45.935 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-13 11:02:29.654 [error] Error: read ECONNRESET
+	at TLSWrap.onStreamRead (node:internal/stream_base_commons:216:20)
+2026-04-13 11:02:29.679 [error] Error: read ECONNRESET
+	at TLSWrap.onStreamRead (node:internal/stream_base_commons:216:20)
+2026-04-13 11:02:32.685 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-13 12:28:49.938 [info] Extension host terminating: renderer closed the MessagePort
+2026-04-13 12:28:50.203 [info] Extension host terminating: renderer closed the MessagePort
+2026-04-13 12:28:50.555 [info] Extension host terminating: renderer closed the MessagePort
+2026-04-13 12:28:50.960 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.960 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.960 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.960 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.960 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.960 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.960 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.960 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.960 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.960 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.961 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.961 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.961 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.961 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.961 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.961 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.961 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.961 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.961 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.961 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.961 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.962 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.962 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.962 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.962 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.962 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.962 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.962 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.962 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.962 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.962 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.962 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.963 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.963 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:50.963 [error] Canceled: Canceled
+	at Bh (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:1529)
+	at file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121527
+	at Array.forEach (<anonymous>)
+	at uu.dispose (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:48:121368)
+	at qMs.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:146:12967)
+	at Zgt.terminate (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:148:1617)
+	at Rr (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:7947)
+	at MessagePortMain.<anonymous> (file:///c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:680:4377)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+2026-04-13 12:28:51.443 [info] Extension host with pid 32852 exiting with code 0
+2026-04-13 12:28:52.102 [warning] [ExtHostCursor] Failed to flush aggregating metric batch Canceled
+2026-04-13 12:28:52.102 [warning] [ExtHostCursor] Failed to flush aggregating metric batch Canceled
+2026-04-13 12:28:52.103 [info] Extension host with pid 27548 exiting with code 0
+2026-04-13 12:28:52.651 [info] Extension host terminating: renderer closed the MessagePort
+2026-04-13 12:29:01.035 [warning] [ExtHostCursor] Failed to flush aggregating metric batch Canceled
+2026-04-13 12:29:01.047 [warning] [ExtHostCursor] Failed to flush aggregating metric batch Canceled
+2026-04-13 12:29:02.190 [info] Extension host with pid 32048 exiting with code 0
+2026-04-13 12:29:02.419 [info] [ExtHostCursorExplorerProviderService] ExplorerProvider unregistered in ext host

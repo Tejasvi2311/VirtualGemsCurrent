@@ -1,0 +1,19 @@
+import "./PageShell.css";
+
+export default function Profile() {
+  return (
+    <section className="card page">
+      <h1>Profile</h1>
+      <p>View your account details and preferences.</p>
+
+      <div className="card page">
+        <h1 style={{ fontSize: 18 }}>JWT protected</h1>
+        <p className="hint">
+          Later connect to <span className="pill">GET /api/profile</span> with{" "}
+          <span className="pill">Authorization: Bearer &lt;token&gt;</span>.
+        </p>
+      </div>
+    </section>
+  );
+}
+

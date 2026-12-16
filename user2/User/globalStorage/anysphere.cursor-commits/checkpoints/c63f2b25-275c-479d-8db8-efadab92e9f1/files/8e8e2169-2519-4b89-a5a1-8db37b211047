@@ -1,0 +1,120 @@
+import mysql.connector
+from flask import Blueprint, current_app, jsonify, request
+from mysql.connector import Error
+
+jewelry_bp = Blueprint("jewelry", __name__, url_prefix="/api/jewelry")
+
+
+def get_db_connection():
+    return mysql.connector.connect(
+        host=current_app.config["MYSQL_HOST"],
+        user=current_app.config["MYSQL_USER"],
+        password=current_app.config["MYSQL_PASSWORD"],
+        database=current_app.config["MYSQL_DB"],
+    )
+
+
+def ensure_jewelry_table_exists():
+    conn = get_db_connection()
+    cursor = conn.cursor()
+    cursor.execute(
+        """
+        CREATE TABLE IF NOT EXISTS jewelry_items (
+            id INT AUTO_INCREMENT PRIMARY KEY,
+            name VARCHAR(200) NOT NULL,
+            type VARCHAR(100) NOT NULL,
+            style VARCHAR(100) NOT NULL,
+            image VARCHAR(500) NOT NULL DEFAULT '',
+            description TEXT,
+            created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+        )
+        """
+    )
+    conn.commit()
+    cursor.close()
+    conn.close()
+
+
+@jewelry_bp.route("/add", methods=["POST"])
+def add_jewelry():
+    payload = request.get_json(silent=True) or {}
+    name = (payload.get("name") or "").strip()
+    jewelry_type = (payload.get("type") or "").strip()
+    style = (payload.get("style") or "").strip()
+    image = (payload.get("image") or "").strip()
+    description = (payload.get("description") or "").strip()
+
+    if not name or not jewelry_type or not style:
+        return jsonify({"message": "name, type, and style are required"}), 400
+
+    try:
+        ensure_jewelry_table_exists()
+        conn = get_db_connection()
+        cursor = conn.cursor()
+        cursor.execute(
+            """
+            INSERT INTO jewelry_items (name, type, style, image, description)
+            VALUES (%s, %s, %s, %s, %s)
+            """,
+            (name, jewelry_type, style, image, description),
+        )
+        conn.commit()
+        new_id = cursor.lastrowid
+        cursor.close()
+        conn.close()
+
+        return (
+            jsonify(
+                {
+                    "message": "Jewelry item added successfully",
+                    "item": {
+                        "id": new_id,
+                        "name": name,
+                        "type": jewelry_type,
+                        "style": style,
+                        "image": image,
+                        "description": description,
+                    },
+                }
+            ),
+            201,
+        )
+    except Error as e:
+        return jsonify({"message": "Failed to add jewelry item", "error": str(e)}), 500
+
+
+@jewelry_bp.route("/all", methods=["GET"])
+def get_all_jewelry():
+    try:
+        ensure_jewelry_table_exists()
+        conn = get_db_connection()
+        cursor = conn.cursor(dictionary=True)
+        cursor.execute(
+            """
+            SELECT id, name, type, style, image, description, created_at
+            FROM jewelry_items
+            ORDER BY id DESC
+            """
+        )
+        rows = cursor.fetchall()
+        cursor.close()
+        conn.close()
+
+        items = []
+        for row in rows:
+            created = row.get("created_at")
+            items.append(
+                {
+                    "id": row["id"],
+                    "name": row["name"],
+                    "type": row["type"],
+                    "style": row["style"],
+                    "image": row["image"] or "",
+                    "description": row["description"] or "",
+                    "created_at": created.isoformat() if created else None,
+                }
+            )
+
+        return jsonify({"message": "OK", "items": items, "count": len(items)}), 200
+    except Error as e:
+        return jsonify({"message": "Failed to fetch jewelry items", "error": str(e)}), 500

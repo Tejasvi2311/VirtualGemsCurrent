@@ -1,0 +1,27 @@
+[2026-04-09T08:03:47.245Z] Initializing Cursor Hooks Service...
+[2026-04-09T08:03:47.245Z] Claude user config path: c:\Users\nisha\.claude\settings.json
+[2026-04-09T08:03:47.245Z] No workspace folder found, project hooks will not be available
+[2026-04-09T08:03:47.246Z] User config path: c:\Users\nisha\.cursor\hooks.json
+[2026-04-09T08:03:47.246Z] Enterprise config path: file:///c%3A/ProgramData/Cursor/hooks.json
+[2026-04-09T08:03:47.248Z] Reloading hooks configuration...
+[2026-04-09T08:03:48.738Z] No Claude user settings found
+[2026-04-09T08:03:49.250Z] No enterprise hooks configuration found
+[2026-04-09T08:03:49.356Z] No user hooks configuration found
+[2026-04-09T08:03:49.356Z] Project hooks disabled (experiment flag not enabled)
+[2026-04-09T08:03:49.357Z] Refreshing team hooks...
+[2026-04-09T08:03:49.358Z] Cursor Hooks Service initialized successfully
+[2026-04-09T08:04:53.519Z] Reloading hooks configuration...
+[2026-04-09T08:04:54.178Z] No Claude user settings found
+[2026-04-09T08:04:54.189Z] No enterprise hooks configuration found
+[2026-04-09T08:04:54.194Z] No user hooks configuration found
+[2026-04-09T08:04:54.194Z] Project hooks disabled (experiment flag not enabled)
+[2026-04-09T08:05:20.713Z] Reloading hooks configuration...
+[2026-04-09T08:05:20.743Z] No Claude user settings found
+[2026-04-09T08:05:20.751Z] No enterprise hooks configuration found
+[2026-04-09T08:05:20.756Z] No user hooks configuration found
+[2026-04-09T08:05:20.756Z] Project hooks disabled (experiment flag not enabled)
+[2026-04-09T08:31:41.822Z] Reloading hooks configuration...
+[2026-04-09T08:31:41.839Z] No Claude user settings found
+[2026-04-09T08:31:53.727Z] No enterprise hooks configuration found
+[2026-04-09T08:31:53.751Z] No user hooks configuration found
+[2026-04-09T08:31:53.751Z] Project hooks disabled (experiment flag not enabled)

@@ -1,0 +1,502 @@
+import os
+import uuid
+from math import dist
+
+import mysql.connector
+from flask import Blueprint, current_app, jsonify, request
+
+ai_bp = Blueprint("ai", __name__, url_prefix="/api/ai")
+
+ALLOWED_EXTENSIONS = {"png", "jpg", "jpeg", "webp"}
+
+FACE_SHAPE_RULES = {
+    # round faces: prefer vertical length and angular balance
+    "round": ["long", "drop", "dangle", "angular", "geometric", "v-shape"],
+    # oval faces: usually balanced, so most styles work
+    "oval": ["stud", "hoop", "drop", "chandelier", "minimal", "statement", "classic"],
+    # square faces: prefer softer curves
+    "square": ["round", "oval", "hoop", "curved", "drop", "soft"],
+    # heart faces: balance wider forehead with wider-bottom pieces
+    "heart": ["teardrop", "chandelier", "drop", "delicate", "pear", "wider-bottom"],
+    # diamond faces: usually flatter with soft or medium-width styles
+    "diamond": ["stud", "oval", "short", "drop", "curved", "classic"],
+    # rectangle/oblong faces: add width/softness
+    "rectangle": ["round", "hoop", "cluster", "choker", "short", "wide"],
+}
+
+
+def _allowed_file(filename):
+    if not filename or "." not in filename:
+        return False
+    ext = filename.rsplit(".", 1)[1].lower()
+    return ext in ALLOWED_EXTENSIONS
+
+
+def _get_db_connection():
+    return mysql.connector.connect(
+        host=current_app.config["MYSQL_HOST"],
+        user=current_app.config["MYSQL_USER"],
+        password=current_app.config["MYSQL_PASSWORD"],
+        database=current_app.config["MYSQL_DB"],
+    )
+
+
+def _normalize_shape(shape):
+    if not shape:
+        return ""
+    return str(shape).strip().lower()
+
+
+def _classify_face_shape(points):
+    """
+    Classify face shape from landmark-based ratios.
+    Returns one of: oval, round, square, heart, diamond, rectangle.
+    """
+    # MediaPipe face mesh reference points (approximate geometry anchors)
+    # forehead=10, chin=152, cheeks=234/454, jaw=172/397, temples=127/356
+    def p(idx):
+        return (points[idx]["x"], points[idx]["y"])
+
+    face_length = dist(p(10), p(152))
+    cheekbone_width = dist(p(234), p(454))
+    jaw_width = dist(p(172), p(397))
+    forehead_width = dist(p(127), p(356))
+
+    # Avoid divide-by-zero in unusual edge cases.
+    if cheekbone_width == 0:
+        return "oval", {}
+
+    length_to_cheek = face_length / cheekbone_width
+    jaw_to_cheek = jaw_width / cheekbone_width
+    forehead_to_cheek = forehead_width / cheekbone_width
+
+    # Rule-based classification (simple and beginner-friendly heuristics).
+    if length_to_cheek >= 1.45 and jaw_to_cheek >= 0.86 and forehead_to_cheek >= 0.86:
+        shape = "rectangle"
+    elif forehead_to_cheek > 1.02 and jaw_to_cheek < 0.82:
+        shape = "heart"
+    elif forehead_to_cheek < 0.95 and jaw_to_cheek < 0.85:
+        shape = "diamond"
+    elif 1.20 <= length_to_cheek <= 1.40 and jaw_to_cheek >= 0.88:
+        shape = "square"
+    elif length_to_cheek < 1.30 and jaw_to_cheek >= 0.84:
+        shape = "round"
+    else:
+        shape = "oval"
+
+    ratios = {
+        "face_length": round(face_length, 2),
+        "cheekbone_width": round(cheekbone_width, 2),
+        "jaw_width": round(jaw_width, 2),
+        "forehead_width": round(forehead_width, 2),
+        "length_to_cheek_ratio": round(length_to_cheek, 4),
+        "jaw_to_cheek_ratio": round(jaw_to_cheek, 4),
+        "forehead_to_cheek_ratio": round(forehead_to_cheek, 4),
+    }
+    return shape, ratios
+
+
+@ai_bp.route("/", methods=["GET"])
+def ai_home():
+    """Health/check route for AI module."""
+    return jsonify({"message": "AI route working"}), 200
+
+
+def _avg_xy(points, indices):
+    xs = []
+    ys = []
+    for idx in indices:
+        p = points.get(idx)
+        if not p:
+            continue
+        xs.append(p["x"])
+        ys.append(p["y"])
+    if not xs:
+        return None
+    return {"x": sum(xs) / len(xs), "y": sum(ys) / len(ys)}
+
+
+@ai_bp.route("/tryon/anchors", methods=["POST"])
+def tryon_anchors():
+    """
+    Compute stable jewelry anchors from face landmarks.
+
+    Expected JSON:
+      {
+        "imageWidth": 1280,
+        "imageHeight": 720,
+        "landmarks": [{"x": 0.12, "y": 0.34, "z": -0.01}, ...]
+      }
+
+    Returns:
+      {
+        "anchors": {
+          "leftEar": { "x": 123, "y": 210 },
+          "rightEar": { "x": 456, "y": 208 },
+          "neckCenter": { "x": 300, "y": 520 }
+        },
+        "sizes": { "earringRadius": 18, "necklaceRadius": 220 }
+      }
+    """
+    payload = request.get_json(silent=True) or {}
+    landmarks = payload.get("landmarks") or []
+    w = payload.get("imageWidth")
+    h = payload.get("imageHeight")
+
+    try:
+        w = int(w)
+        h = int(h)
+    except (TypeError, ValueError):
+        return jsonify({"message": "imageWidth and imageHeight must be integers"}), 400
+
+    if w <= 0 or h <= 0:
+        return jsonify({"message": "imageWidth and imageHeight must be positive"}), 400
+
+    if not isinstance(landmarks, list) or len(landmarks) < 200:
+        return jsonify({"message": "landmarks must be a list of face points"}), 400
+
+    # Build an index->point dict in pixel coordinates.
+    pts = {}
+    for i, lm in enumerate(landmarks):
+        if not isinstance(lm, dict):
+            continue
+        x = lm.get("x")
+        y = lm.get("y")
+        if x is None or y is None:
+            continue
+        try:
+            x = float(x)
+            y = float(y)
+        except (TypeError, ValueError):
+            continue
+        # Accept either normalized (0..1) or pixel.
+        if 0.0 <= x <= 1.0 and 0.0 <= y <= 1.0:
+            x_px = x * w
+            y_px = y * h
+        else:
+            x_px = x
+            y_px = y
+        pts[i] = {"x": float(x_px), "y": float(y_px)}
+
+    # FaceMesh reference indices (heuristic anchors).
+    # - Ear/cheek area: 234 (left cheekbone), 127 (left temple), 454 (right cheekbone), 356 (right temple)
+    # - Chin: 152
+    # These exist in both refined and non-refined face mesh.
+    left_ear = _avg_xy(pts, [234, 127])
+    right_ear = _avg_xy(pts, [454, 356])
+    chin = pts.get(152)
+
+    if not left_ear or not right_ear or not chin:
+        return jsonify({"message": "Missing required landmark indices for anchors"}), 400
+
+    ear_dx = right_ear["x"] - left_ear["x"]
+    ear_dy = right_ear["y"] - left_ear["y"]
+    ear_dist = (ear_dx * ear_dx + ear_dy * ear_dy) ** 0.5
+
+    # Neck center: start from chin and drop down by a fraction of face width.
+    neck_drop = max(18.0, 0.18 * ear_dist)
+    neck_center = {"x": chin["x"], "y": chin["y"] + neck_drop}
+
+    # Suggested sizes in pixels.
+    earring_radius = max(6.0, 0.045 * ear_dist)
+    necklace_radius = max(40.0, 0.60 * ear_dist)
+
+    return (
+        jsonify(
+            {
+                "anchors": {
+                    "leftEar": left_ear,
+                    "rightEar": right_ear,
+                    "neckCenter": neck_center,
+                },
+                "sizes": {
+                    "earringRadius": earring_radius,
+                    "necklaceRadius": necklace_radius,
+                },
+                "debug": {
+                    "earDistance": ear_dist,
+                    "imageWidth": w,
+                    "imageHeight": h,
+                },
+            }
+        ),
+        200,
+    )
+
+
+@ai_bp.route("/face-detect", methods=["POST"])
+def face_detect():
+    """Detect face landmarks with MediaPipe and return processed image URL."""
+    try:
+        import cv2
+        import mediapipe as mp
+        import numpy as np
+    except Exception as import_error:
+        return (
+            jsonify(
+                {
+                    "message": "AI dependencies failed to load",
+                    "error": str(import_error),
+                    "hint": "Check mediapipe/opencv/protobuf versions or use a clean virtual environment.",
+                }
+            ),
+            500,
+        )
+
+    if "file" not in request.files:
+        return jsonify({"message": "Missing file field 'file'"}), 400
+
+    file = request.files["file"]
+    if not file or not file.filename:
+        return jsonify({"message": "No file selected"}), 400
+    if not _allowed_file(file.filename):
+        return jsonify({"message": "Invalid image type. Use png/jpg/jpeg/webp"}), 400
+
+    file_bytes = np.frombuffer(file.read(), np.uint8)
+    image_bgr = cv2.imdecode(file_bytes, cv2.IMREAD_COLOR)
+    if image_bgr is None:
+        return jsonify({"message": "Could not read image"}), 400
+
+    image_rgb = cv2.cvtColor(image_bgr, cv2.COLOR_BGR2RGB)
+    img_h, img_w = image_bgr.shape[:2]
+
+    with mp.solutions.face_mesh.FaceMesh(
+        static_image_mode=True,
+        max_num_faces=1,
+        refine_landmarks=True,
+        min_detection_confidence=0.5,
+    ) as face_mesh:
+        results = face_mesh.process(image_rgb)
+
+    if not results.multi_face_landmarks:
+        return jsonify({"message": "No face detected"}), 404
+
+    face_landmarks = results.multi_face_landmarks[0]
+    points = []
+    for idx, lm in enumerate(face_landmarks.landmark):
+        x_px = int(lm.x * img_w)
+        y_px = int(lm.y * img_h)
+        points.append(
+            {
+                "id": idx,
+                "x": x_px,
+                "y": y_px,
+                "x_norm": round(float(lm.x), 6),
+                "y_norm": round(float(lm.y), 6),
+                "z_norm": round(float(lm.z), 6),
+            }
+        )
+        cv2.circle(image_bgr, (x_px, y_px), 1, (0, 255, 0), -1)
+
+    upload_dir = current_app.config["UPLOAD_FOLDER"]
+    os.makedirs(upload_dir, exist_ok=True)
+    saved_name = f"face_landmarks_{uuid.uuid4().hex}.jpg"
+    cv2.imwrite(os.path.join(upload_dir, saved_name), image_bgr)
+    processed_url = f"{request.host_url.rstrip('/')}/uploads/{saved_name}"
+
+    return (
+        jsonify(
+            {
+                "message": "Face landmarks detected successfully",
+                "landmark_count": len(points),
+                "landmarks": points,
+                "processed_image_url": processed_url,
+            }
+        ),
+        200,
+    )
+
+
+@ai_bp.route("/face-shape", methods=["POST"])
+def face_shape():
+    """Detect face landmarks and classify face shape using landmark ratios."""
+    try:
+        import cv2
+        import mediapipe as mp
+        import numpy as np
+    except Exception as import_error:
+        return (
+            jsonify(
+                {
+                    "message": "AI dependencies failed to load",
+                    "error": str(import_error),
+                    "hint": "Check mediapipe/opencv/protobuf versions or use a clean virtual environment.",
+                }
+            ),
+            500,
+        )
+
+    if "file" not in request.files:
+        return jsonify({"message": "Missing file field 'file'"}), 400
+
+    file = request.files["file"]
+    if not file or not file.filename:
+        return jsonify({"message": "No file selected"}), 400
+    if not _allowed_file(file.filename):
+        return jsonify({"message": "Invalid image type. Use png/jpg/jpeg/webp"}), 400
+
+    file_bytes = np.frombuffer(file.read(), np.uint8)
+    image_bgr = cv2.imdecode(file_bytes, cv2.IMREAD_COLOR)
+    if image_bgr is None:
+        return jsonify({"message": "Could not read image"}), 400
+
+    image_rgb = cv2.cvtColor(image_bgr, cv2.COLOR_BGR2RGB)
+    img_h, img_w = image_bgr.shape[:2]
+
+    with mp.solutions.face_mesh.FaceMesh(
+        static_image_mode=True,
+        max_num_faces=1,
+        refine_landmarks=True,
+        min_detection_confidence=0.5,
+    ) as face_mesh:
+        results = face_mesh.process(image_rgb)
+
+    if not results.multi_face_landmarks:
+        return jsonify({"message": "No face detected"}), 404
+
+    face_landmarks = results.multi_face_landmarks[0]
+    points = []
+    for idx, lm in enumerate(face_landmarks.landmark):
+        x_px = int(lm.x * img_w)
+        y_px = int(lm.y * img_h)
+        points.append({"id": idx, "x": x_px, "y": y_px})
+        cv2.circle(image_bgr, (x_px, y_px), 1, (0, 255, 0), -1)
+
+    predicted_shape, ratios = _classify_face_shape(points)
+
+    upload_dir = current_app.config["UPLOAD_FOLDER"]
+    os.makedirs(upload_dir, exist_ok=True)
+    saved_name = f"face_shape_{uuid.uuid4().hex}.jpg"
+    cv2.imwrite(os.path.join(upload_dir, saved_name), image_bgr)
+    processed_url = f"{request.host_url.rstrip('/')}/uploads/{saved_name}"
+
+    return (
+        jsonify(
+            {
+                "message": "Face shape predicted successfully",
+                "face_shape": predicted_shape,
+                "ratios": ratios,
+                "landmark_count": len(points),
+                "processed_image_url": processed_url,
+            }
+        ),
+        200,
+    )
+
+
+@ai_bp.route("/virtual-tryon", methods=["POST"])
+def virtual_tryon():
+    """Placeholder route for virtual try-on."""
+    payload = request.get_json(silent=True) or {}
+    return jsonify(
+        {
+            "message": "Virtual try-on placeholder",
+            "input": payload,
+            "result": {"preview_url": "https://example.com/preview.png"},
+        }
+    ), 200
+
+
+@ai_bp.route("/recommendations", methods=["POST"])
+def recommend_by_face_shape():
+    """
+    Recommend jewelry by face shape using simple keyword matching.
+    Request JSON:
+      {
+        "face_shape": "round",
+        "limit": 6
+      }
+    """
+    payload = request.get_json(silent=True) or {}
+    face_shape = _normalize_shape(payload.get("face_shape"))
+    limit = payload.get("limit", 6)
+
+    try:
+        limit = int(limit)
+    except (TypeError, ValueError):
+        limit = 6
+    limit = max(1, min(limit, 20))
+
+    if face_shape not in FACE_SHAPE_RULES:
+        return (
+            jsonify(
+                {
+                    "message": "Invalid or missing face_shape",
+                    "allowed_face_shapes": list(FACE_SHAPE_RULES.keys()),
+                }
+            ),
+            400,
+        )
+
+    keywords = FACE_SHAPE_RULES[face_shape]
+
+    try:
+        conn = _get_db_connection()
+        cursor = conn.cursor(dictionary=True)
+        cursor.execute(
+            """
+            SELECT id, name, type, style, image, description, created_at
+            FROM jewelry_items
+            ORDER BY id DESC
+            """
+        )
+        items = cursor.fetchall()
+        cursor.close()
+        conn.close()
+    except Exception as e:
+        return jsonify({"message": "Failed to fetch jewelry items", "error": str(e)}), 500
+
+    scored = []
+    for item in items:
+        blob = " ".join(
+            [
+                str(item.get("name") or "").lower(),
+                str(item.get("type") or "").lower(),
+                str(item.get("style") or "").lower(),
+                str(item.get("description") or "").lower(),
+            ]
+        )
+
+        score = 0
+        matched_keywords = []
+        for kw in keywords:
+            if kw in blob:
+                score += 1
+                matched_keywords.append(kw)
+
+        # Keep all items, but matching ones rank higher.
+        scored.append((score, item, matched_keywords))
+
+    # Sort by highest score, then newer items first.
+    scored.sort(key=lambda row: (row[0], row[1].get("id", 0)), reverse=True)
+    top_rows = scored[:limit]
+
+    recommendations = []
+    for score, item, matched in top_rows:
+        created = item.get("created_at")
+        recommendations.append(
+            {
+                "id": item["id"],
+                "name": item["name"],
+                "type": item["type"],
+                "style": item["style"],
+                "image": item.get("image") or "",
+                "description": item.get("description") or "",
+                "match_score": score,
+                "matched_keywords": matched,
+                "created_at": created.isoformat() if created else None,
+            }
+        )
+
+    return (
+        jsonify(
+            {
+                "message": "Recommendations generated",
+                "face_shape": face_shape,
+                "strategy_keywords": keywords,
+                "count": len(recommendations),
+                "recommendations": recommendations,
+            }
+        ),
+        200,
+    )

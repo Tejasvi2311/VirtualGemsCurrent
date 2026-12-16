@@ -1,0 +1,61 @@
+import { Link } from "react-router-dom";
+import "./PageShell.css";
+
+export default function Home() {
+  return (
+    <section className="card page">
+      <h1>Welcome to VirtualGems</h1>
+      <p>
+        Your AI-powered jewelry companion: personalized recommendations and a
+        virtual try-on experience.
+      </p>
+
+      <div className="grid two">
+        <div className="card page">
+          <h1 style={{ fontSize: 20 }}>Get started</h1>
+          <p>
+            Create an account and upload an image to get face-shape based
+            suggestions.
+          </p>
+          <div className="row">
+            <Link className="btn" to="/signup">
+              Signup
+            </Link>
+            <Link className="btn secondary" to="/login">
+              Login
+            </Link>
+          </div>
+        </div>
+
+        <div className="card page">
+          <h1 style={{ fontSize: 20 }}>Quick links</h1>
+          <p className="hint">
+            These pages are wired with React Router. We’ll connect them to the
+            Flask API next.
+          </p>
+          <div className="row">
+            <Link className="pill" to="/upload-image">
+              Upload Image
+            </Link>
+            <Link className="pill" to="/jewelry">
+              Jewelry
+            </Link>
+            <Link className="pill" to="/recommendations">
+              Recommendations
+            </Link>
+            <Link className="pill" to="/virtual-try-on">
+              Virtual Try-On
+            </Link>
+            <Link className="pill" to="/cart">
+              Cart
+            </Link>
+            <Link className="pill" to="/profile">
+              Profile
+            </Link>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+

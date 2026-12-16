@@ -1,0 +1,10 @@
+2026-04-09 13:36:27.135 [error] Failed to check if file sync is enabled for user {}
+2026-04-09 13:36:27.135 [error] Failed to fetch fsConfig File sync is disabled
+2026-04-09 13:36:27.136 [error] Failed to fetch fsConfig File sync is disabled
+2026-04-09 13:36:27.136 [info] [registerEventListeners] Registering event listeners
+2026-04-09 13:36:27.761 [error] Failed to check if file sync is enabled for user {}
+2026-04-09 13:36:27.761 [error] Failed to fetch fsConfig File sync is disabled
+2026-04-09 13:36:27.761 [error] Failed to fetch fsConfig File sync is disabled
+2026-04-09 13:42:37.873 [info] [ENABLED STATUS] Filesync enabled from server.
+2026-04-09 13:42:37.875 [error] Failed to fetch fsConfig File sync is disabled
+2026-04-09 13:42:37.876 [error] Failed to fetch fsConfig File sync is disabled

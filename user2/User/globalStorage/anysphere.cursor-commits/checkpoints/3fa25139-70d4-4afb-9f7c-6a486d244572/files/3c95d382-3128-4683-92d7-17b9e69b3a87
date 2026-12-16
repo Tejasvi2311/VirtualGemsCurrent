@@ -1,0 +1,16 @@
+-- Run in MySQL (Workbench, CLI, or phpMyAdmin) against your VirtualGems database.
+-- Replace database name if yours is not virtualgems.
+
+-- USE virtualgems;
+
+-- Delete one jewelry row by id
+DELETE FROM jewelry_items WHERE id = 1;
+
+-- Delete several ids
+-- DELETE FROM jewelry_items WHERE id IN (2, 3, 4);
+
+-- Remove every jewelry row (keeps table structure)
+-- DELETE FROM jewelry_items;
+
+-- Nuclear option: empty table and reset auto-increment (optional)
+-- TRUNCATE TABLE jewelry_items;

@@ -1,0 +1,4 @@
+2026-04-13 12:36:24.602 [info] CURSOR LOG: Finished creating provider!
+2026-04-13 12:40:27.608 [info] CURSOR LOG: Finished creating provider!
+2026-04-13 12:45:15.195 [error] Error Checking Connection: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+2026-04-13 12:45:21.174 [error] Error Checking Connection: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh

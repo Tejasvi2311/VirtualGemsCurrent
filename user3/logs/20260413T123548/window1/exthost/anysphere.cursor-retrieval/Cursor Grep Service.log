@@ -1,0 +1,15 @@
+2026-04-13 12:36:25.630 [info] 	crepectlPath: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\crepectl.exe
+2026-04-13 12:40:27.235 [info] 	crepectlPath: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\crepectl.exe
+2026-04-13 12:40:27.236 [info] Initializing GrepClient
+2026-04-13 12:40:27.250 [error] Failed to initialize GrepClient cannot index repository without Git
+2026-04-13 12:40:27.270 [info] using external crepectl binary at 'c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\crepectl.exe'
+2026-04-13 12:40:27.587 [info] FileSystemWatcherService [workspace]: Creating filesystem watcher...
+2026-04-13 12:40:27.587 [info] FileSystemWatcherService [workspace]: Filesystem watcher created
+2026-04-13 12:40:27.587 [info] FileSystemWatcherService [workspace]: Registered client (total: 1)
+2026-04-13 12:40:27.587 [info] FileSystemWatcherService [external:C:\Users\nisha\.cursor]: Creating filesystem watcher...
+2026-04-13 12:40:27.587 [info] FileSystemWatcherService [external:C:\Users\nisha\.cursor]: Filesystem watcher created
+2026-04-13 12:40:27.587 [info] FileSystemWatcherService [external:C:\Users\nisha\.cursor]: Registered client (total: 1)
+2026-04-18 19:49:15.196 [info] FileSystemWatcherService [workspace]: Disposing filesystem watcher...
+2026-04-18 19:49:15.196 [info] FileSystemWatcherService [workspace]: Filesystem watcher disposed
+2026-04-18 19:49:15.196 [info] FileSystemWatcherService [external:C:\Users\nisha\.cursor]: Disposing filesystem watcher...
+2026-04-18 19:49:15.196 [info] FileSystemWatcherService [external:C:\Users\nisha\.cursor]: Filesystem watcher disposed

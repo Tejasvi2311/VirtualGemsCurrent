@@ -1,0 +1,2364 @@
+user2\logs\20260409T133326\userDataSync.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-agent-exec\Cursor Agent Exec.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-socket\Cursor Socket.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-agent-exec\Mcp FileSystem Writer.log
+user2\logs\20260409T133326\window1\exthost\exthost.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-always-local\Cursor Always Local.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-always-local\Cursor Tab.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-always-local\Filesync.log
+user2\logs\20260409T133326\window1\exthost\extHostTelemetry.log
+user2\logs\20260409T133326\window1\exthost\output_logging_20260409T133446\1-Cursor Plugins.log
+user2\logs\20260409T133326\window1\exthost\output_logging_20260409T133446\2-Cursor IDE Browser Automation.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-mcp\MCP canonical-cache.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-mcp\MCP Logs.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-mcp\MCP snapshot-push.log
+user2\logs\20260409T133326\window1\exthost\output_logging_20260409T133446\3-Cursor Resolver.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-retrieval\Cursor Agent Review.log
+user2\logs\20260409T133326\window1\exthost\vscode.git\Git.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-retrieval\Cursor Git Graph.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-retrieval\Cursor Grep Service.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-retrieval\Cursor Indexing & Retrieval.log
+user2\logs\20260409T133326\window1\exthost\vscode.github\GitHub.log
+user2\Local Storage\leveldb\000003.log
+user2\Local Storage\leveldb\CURRENT
+user2\Local Storage\leveldb\LOCK
+user2\Local Storage\leveldb\LOG
+user2\logs\20260409T133326\window1\network.log
+user2\Local Storage\leveldb\LOG.old
+user2\logs\20260409T133326\window1\notebook.rendering.log
+user2\logs\20260409T133326\window1\output_20260409T133347\cursor.hooks.log
+user2\Local Storage\leveldb\MANIFEST-000001
+user2\logs\20260409T133326\window1\output_20260409T133347\cursorAuthDebug.log
+user2\logs\20260409T133326\window1\output_20260409T133347\tasks.log
+user2\logs\20260409T133326\window1\renderer.log
+user2\logs\20260409T133326\editSessions.log
+user2\logs\20260409T133326\main.log
+user2\logs\20260409T133326\network-shared.log
+user2\logs\20260409T133326\ptyhost.log
+user2\logs\20260409T133326\remoteTunnelService.log
+user2\logs\20260409T133326\window1\views.log
+user2\logs\20260409T133326\window1\workbench.mcp.allowlist.log
+user2\logs\20260409T133326\sharedprocess.log
+user2\logs\20260409T133326\telemetry.log
+user2\logs\20260409T133326\window1\workbench.mcp.files.log
+user2\logs\20260409T133326\window1\workbench.mcp.oauth.log
+user2\logs\20260409T133326\terminal.log
+user2\logs\20260409T140321\editSessions.log
+user2\logs\20260409T140321\main.log
+user1\Cache\Cache_Data\data_0
+user1\Cache\Cache_Data\data_1
+user1\Cache\Cache_Data\data_2
+user2\logs\20260409T140321\network-shared.log
+user2\logs\20260409T140321\ptyhost.log
+user2\logs\20260409T140321\remoteTunnelService.log
+user2\logs\20260409T140321\sharedprocess.log
+user2\logs\20260409T140321\telemetry.log
+user2\logs\20260409T140321\terminal.log
+user2\logs\20260409T140321\userDataSync.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-agent-exec\Cursor Agent Exec.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-agent-exec\Mcp FileSystem Writer.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-always-local\Cursor Always Local.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-always-local\Cursor Tab.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-always-local\Filesync.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-commits\Cursor Agent Review.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-mcp\MCP canonical-cache.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-mcp\MCP Logs.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-mcp\MCP snapshot-push.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-retrieval\Cursor Agent Review.log
+user1\Cache\Cache_Data\data_3
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-retrieval\Cursor Git Graph.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-retrieval\Cursor Grep Service.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-retrieval\Cursor Indexing & Retrieval.log
+user1\Cache\Cache_Data\index
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-socket\Cursor Socket.log
+user2\logs\20260409T140321\window1\exthost\exthost.log
+user1\Cache\No_Vary_Search\journal.baj
+user1\Cache\No_Vary_Search\snapshot.baf
+user2\logs\20260409T140321\window1\exthost\extHostTelemetry.log
+user2\logs\20260409T140321\window1\exthost\output_logging_20260409T140355\1-Cursor IDE Browser Automation.log
+user2\logs\20260409T140321\window1\exthost\output_logging_20260409T140355\1-Cursor Plugins.log
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\134a2e2656ba96c8_0
+user2\logs\20260409T140321\window1\exthost\output_logging_20260409T140355\1-Cursor Resolver.log
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\1d3db176bb496649_0
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\5cfe24457825e09a_0
+user2\logs\20260409T140321\window1\exthost\output_logging_20260409T140613\1-Cursor IDE Browser Automation.log
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\7824660dcea467ed_0
+user2\logs\20260409T140321\window1\exthost\output_logging_20260409T140613\1-Cursor Plugins.log
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\7b2cbd82ea184a5f_0
+user2\logs\20260409T140321\window1\exthost\output_logging_20260409T140613\1-Cursor Resolver.log
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\7f731815420c0fef_0
+user2\logs\20260409T140321\window1\exthost\vscode.css-language-features\CSS Language Server.log
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\86d9ea6152934847_0
+user2\logs\20260409T140321\window1\exthost\vscode.git\Git.log
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\d915681eaa3f97d1_0
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\index
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\index-dir\the-real-index
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\wasm\index
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\wasm\index-dir\the-real-index
+user1\CachedProfilesData\__default__profile__\extensions.builtin.cache
+user1\CachedProfilesData\__default__profile__\extensions.user.cache
+user1\Code Cache\js\index
+user1\Code Cache\js\index-dir\the-real-index
+user1\Code Cache\wasm\index
+user1\Code Cache\wasm\index-dir\the-real-index
+user1\Crashpad\settings.dat
+user1\DawnGraphiteCache\data_0
+user1\DawnGraphiteCache\data_1
+user1\DawnGraphiteCache\data_2
+user2\logs\20260409T140321\window1\exthost\vscode.github\GitHub.log
+user1\DawnGraphiteCache\data_3
+user2\logs\20260409T140321\window1\exthost\vscode.json-language-features\JSON Language Server.log
+user1\DawnGraphiteCache\index
+user2\logs\20260409T140321\window1\exthost\vscode.typescript-language-features\TypeScript.log
+user2\logs\20260409T140321\window1\network.log
+user2\logs\20260409T140321\window1\notebook.rendering.log
+user1\DawnWebGPUCache\data_0
+user2\logs\20260409T140321\window1\output_20260409T140328\cursor.hooks.log
+user2\logs\20260409T140321\window1\output_20260409T140328\cursorAuthDebug.log
+user2\logs\20260409T140321\window1\output_20260409T140328\tasks.log
+user1\DawnWebGPUCache\data_1
+user2\logs\20260409T140321\window1\output_20260409T140607\cursor.hooks.log
+user2\logs\20260409T140321\window1\output_20260409T140607\cursorAuthDebug.log
+user2\logs\20260409T140321\window1\output_20260409T140607\tasks.log
+user1\DawnWebGPUCache\data_2
+user2\logs\20260409T140321\window1\renderer.log
+user1\DawnWebGPUCache\data_3
+user1\DawnWebGPUCache\index
+user2\logs\20260409T140321\window1\views.log
+user2\logs\20260409T140321\window1\workbench.mcp.allowlist.log
+user2\logs\20260409T140321\window1\workbench.mcp.files.log
+user2\logs\20260409T140321\window1\workbench.mcp.oauth.log
+user2\logs\20260411T155931\editSessions.log
+user2\logs\20260411T155931\main.log
+user1\DIPS
+user2\logs\20260411T155931\network-shared.log
+user2\logs\20260411T155931\ptyhost.log
+user2\logs\20260411T155931\remoteTunnelService.log
+user1\GPUCache\data_0
+user2\logs\20260411T155931\sharedprocess.log
+user2\logs\20260411T155931\telemetry.log
+user2\logs\20260411T155931\terminal.log
+user2\logs\20260411T155931\userDataSync.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-agent-exec\Cursor Agent Exec.log
+user1\GPUCache\data_1
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-agent-exec\Cursor Plugins.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-agent-exec\Mcp FileSystem Writer.log
+user1\GPUCache\data_2
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-always-local\Cursor Always Local.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-always-local\Cursor Tab.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-always-local\Filesync.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-commits\Cursor Agent Review.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-mcp\MCP canonical-cache.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-mcp\MCP Logs.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-mcp\MCP snapshot-push.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-retrieval\Cursor Agent Review.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-retrieval\Cursor Git Graph.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-retrieval\Cursor Grep Service.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-retrieval\Cursor Indexing & Retrieval.log
+user1\GPUCache\data_3
+user1\GPUCache\index
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-socket\Cursor Socket.log
+user2\logs\20260411T155931\window1\exthost\exthost.log
+user2\logs\20260411T155931\window1\exthost\extHostTelemetry.log
+user2\logs\20260411T155931\window1\exthost\output_logging_20260411T160050\1-Cursor Agent.log
+user2\logs\20260411T155931\window1\exthost\output_logging_20260411T160050\2-Cursor IDE Browser Automation.log
+user1\languagepacks.json
+user1\Local State
+user2\logs\20260411T155931\window1\exthost\output_logging_20260411T160050\3-Cursor Resolver Helper.log
+user1\Local Storage\leveldb\000003.log
+user1\Local Storage\leveldb\CURRENT
+user2\logs\20260411T155931\window1\exthost\vscode.css-language-features\CSS Language Server.log
+user1\Local Storage\leveldb\LOCK
+user1\Local Storage\leveldb\LOG
+user1\Local Storage\leveldb\MANIFEST-000001
+user2\logs\20260411T155931\window1\exthost\vscode.git\Git.log
+user2\logs\20260411T155931\window1\exthost\vscode.github\GitHub.log
+user1\logs\20260409T133556\editSessions.log
+user1\logs\20260409T133556\main.log
+user2\logs\20260411T155931\window1\exthost\vscode.json-language-features\JSON Language Server.log
+user1\logs\20260409T133556\network-shared.log
+user2\logs\20260411T155931\window1\exthost\vscode.typescript-language-features\TypeScript.log
+user1\logs\20260409T133556\ptyhost.log
+user1\logs\20260409T133556\remoteTunnelService.log
+user1\logs\20260409T133556\sharedprocess.log
+user1\logs\20260409T133556\telemetry.log
+user1\logs\20260409T133556\terminal.log
+user1\logs\20260409T133556\userDataSync.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-agent-exec\Cursor Agent Exec.log
+user2\logs\20260411T155931\window1\network.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-agent-exec\Mcp FileSystem Writer.log
+user2\logs\20260411T155931\window1\notebook.rendering.log
+user2\logs\20260411T155931\window1\output_20260411T155954\cursor.hooks.workspaceId-af2ece1507cb769e719a3368209bc893.log
+user2\logs\20260411T155931\window1\output_20260411T155954\cursorAuthDebug.workspaceId-af2ece1507cb769e719a3368209bc893.log
+user2\logs\20260411T155931\window1\output_20260411T155954\tasks.workspaceId-af2ece1507cb769e719a3368209bc893.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-always-local\Cursor Always Local.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-always-local\Cursor Tab.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-always-local\Filesync.log
+user2\logs\20260411T155931\window1\renderer.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-mcp\MCP canonical-cache.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-mcp\MCP Logs.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-mcp\MCP snapshot-push.log
+user2\logs\20260411T155931\window1\views.log
+user2\logs\20260411T155931\window1\workbench.mcp.allowlist.log
+user2\logs\20260411T155931\window1\workbench.mcp.files.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-retrieval\Cursor Agent Review.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-retrieval\Cursor Git Graph.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-retrieval\Cursor Grep Service.log
+user2\logs\20260411T155931\window1\workbench.mcp.oauth.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-retrieval\Cursor Indexing & Retrieval.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-socket\Cursor Socket.log
+user2\machineid
+user1\logs\20260409T133556\window1\exthost\exthost.log
+user2\Network\Cookies
+user1\logs\20260409T133556\window1\exthost\extHostTelemetry.log
+user2\Network\Cookies-journal
+user1\logs\20260409T133556\window1\exthost\output_logging_20260409T133621\1-Cursor Plugins.log
+user2\Network\Network Persistent State
+user2\Network\NetworkDataMigrated
+user2\Network\TransportSecurity
+user2\Network\Trust Tokens
+user1\logs\20260409T133556\window1\exthost\output_logging_20260409T133621\2-Cursor IDE Browser Automation.log
+user1\logs\20260409T133556\window1\exthost\output_logging_20260409T133621\3-Cursor Resolver.log
+user2\Network\Trust Tokens-journal
+user1\logs\20260409T133556\window1\exthost\vscode.git\Git.log
+user2\Partitions\cursor-browser\Cache\Cache_Data\data_0
+user1\logs\20260409T133556\window1\exthost\vscode.github\GitHub.log
+user2\Partitions\cursor-browser\Cache\Cache_Data\data_1
+user1\logs\20260409T133556\window1\network.log
+user1\logs\20260409T133556\window1\notebook.rendering.log
+user1\logs\20260409T133556\window1\output_20260409T133611\cursor.hooks.log
+user1\logs\20260409T133556\window1\output_20260409T133611\cursorAuthDebug.log
+user1\logs\20260409T133556\window1\output_20260409T133611\tasks.log
+user1\logs\20260409T133556\window1\output_20260409T134616\cursor.hooks.log
+user2\Partitions\cursor-browser\Cache\Cache_Data\data_2
+user1\logs\20260409T133556\window1\output_20260409T134616\cursorAuthDebug.log
+user1\logs\20260409T133556\window1\output_20260409T134616\tasks.log
+user1\logs\20260409T133556\window1\renderer.log
+user1\logs\20260409T133556\window1\views.log
+user1\logs\20260409T133556\window1\workbench.mcp.allowlist.log
+user1\logs\20260409T133556\window1\workbench.mcp.files.log
+user1\logs\20260409T133556\window1\workbench.mcp.oauth.log
+user1\machineid
+user1\Network\Cookies
+user1\Network\Cookies-journal
+user1\Network\Network Persistent State
+user1\Network\NetworkDataMigrated
+user1\Network\Trust Tokens
+user2\Partitions\cursor-browser\Cache\Cache_Data\f_000001
+user1\Network\Trust Tokens-journal
+user1\Preferences
+user1\sentry\queue\queue-v2.json
+user1\sentry\scope_v3.json
+user1\Session Storage\000003.log
+user1\Session Storage\CURRENT
+user1\Session Storage\LOCK
+user1\Session Storage\LOG
+user1\Session Storage\MANIFEST-000001
+user1\Shared Dictionary\cache\index
+user1\Shared Dictionary\cache\index-dir\the-real-index
+user1\Shared Dictionary\db
+user1\Shared Dictionary\db-journal
+user1\SharedStorage
+user1\User\globalStorage\state.vscdb
+user1\User\globalStorage\state.vscdb.backup
+user2\Partitions\cursor-browser\Cache\Cache_Data\f_000002
+user2\Partitions\cursor-browser\Cache\Cache_Data\f_000003
+user1\User\globalStorage\state.vscdb.options.json
+user1\User\globalStorage\storage.json
+user1\User\workspaceStorage\1775721959356\state.vscdb
+user2\Partitions\cursor-browser\Cache\Cache_Data\index
+user1\User\workspaceStorage\1775721959356\state.vscdb.backup
+user1\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\state.vscdb
+user1\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\state.vscdb.backup
+user1\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\workspace.json
+user2\Partitions\cursor-browser\Cache\No_Vary_Search\journal.baj
+user2\Partitions\cursor-browser\Cache\No_Vary_Search\snapshot.baf
+user2\Partitions\cursor-browser\Code Cache\js\3800f602078d09b2_0
+user2\Partitions\cursor-browser\Code Cache\js\3e907d8c975efc82_0
+user2\Partitions\cursor-browser\Code Cache\js\5b7a72770de62b1d_0
+user2\Partitions\cursor-browser\Code Cache\js\638f48b9844ca3c3_0
+user2\Partitions\cursor-browser\Code Cache\js\8bcead2de3b64302_0
+user2\Partitions\cursor-browser\Code Cache\js\8f37bf8e206279c7_0
+user2\Partitions\cursor-browser\Code Cache\js\b4f8b94f728096a8_0
+user2\Partitions\cursor-browser\Code Cache\js\baaeb1687a6b4b13_0
+user2\Cache\Cache_Data\data_0
+user2\Partitions\cursor-browser\Code Cache\js\c588fd87c13c2d3e_0
+user2\Partitions\cursor-browser\Code Cache\js\cde517ea06d6e729_0
+user2\Partitions\cursor-browser\Code Cache\js\de17c1083fe3eead_0
+user2\Partitions\cursor-browser\Code Cache\js\index
+user2\Cache\Cache_Data\data_1
+user2\Partitions\cursor-browser\Code Cache\js\index-dir\the-real-index
+user2\Partitions\cursor-browser\Code Cache\wasm\index
+user2\Partitions\cursor-browser\Code Cache\wasm\index-dir\the-real-index
+user2\Cache\Cache_Data\data_2
+user2\Partitions\cursor-browser\DawnGraphiteCache\data_0
+user2\Partitions\cursor-browser\DawnGraphiteCache\data_1
+user2\Partitions\cursor-browser\DawnGraphiteCache\data_2
+user2\Partitions\cursor-browser\DawnGraphiteCache\data_3
+user2\Partitions\cursor-browser\DawnGraphiteCache\index
+user2\Cache\Cache_Data\f_000004
+user2\Partitions\cursor-browser\DawnWebGPUCache\data_0
+user2\Partitions\cursor-browser\DawnWebGPUCache\data_1
+user2\Partitions\cursor-browser\DawnWebGPUCache\data_2
+user2\Partitions\cursor-browser\DawnWebGPUCache\data_3
+user2\Partitions\cursor-browser\DawnWebGPUCache\index
+user2\Cache\Cache_Data\index
+user2\Partitions\cursor-browser\DIPS
+user2\Partitions\cursor-browser\GPUCache\data_0
+user2\Partitions\cursor-browser\GPUCache\data_1
+user2\Partitions\cursor-browser\GPUCache\data_2
+user2\Cache\No_Vary_Search\journal.baj
+user2\Partitions\cursor-browser\GPUCache\data_3
+user2\Cache\No_Vary_Search\snapshot.baf
+user2\Partitions\cursor-browser\GPUCache\index
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\01970928baf52e76_0
+user2\Partitions\cursor-browser\Local Storage\leveldb\000003.log
+user2\Partitions\cursor-browser\Local Storage\leveldb\CURRENT
+user2\Partitions\cursor-browser\Local Storage\leveldb\LOCK
+user2\Partitions\cursor-browser\Local Storage\leveldb\LOG
+user2\Partitions\cursor-browser\Local Storage\leveldb\LOG.old
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\081e26f633e137b8_0
+user2\Partitions\cursor-browser\Local Storage\leveldb\MANIFEST-000001
+user2\Partitions\cursor-browser\Network\Cookies
+user2\Partitions\cursor-browser\Network\Cookies-journal
+user2\Partitions\cursor-browser\Network\Network Persistent State
+user2\Partitions\cursor-browser\Network\NetworkDataMigrated
+user2\Partitions\cursor-browser\Network\Trust Tokens
+user2\Partitions\cursor-browser\Network\Trust Tokens-journal
+user2\Partitions\cursor-browser\Preferences
+user2\Partitions\cursor-browser\Session Storage\000003.log
+user2\Partitions\cursor-browser\Session Storage\CURRENT
+user2\Partitions\cursor-browser\Session Storage\LOCK
+user2\Partitions\cursor-browser\Session Storage\LOG
+user2\Partitions\cursor-browser\Session Storage\LOG.old
+user2\Partitions\cursor-browser\Session Storage\MANIFEST-000001
+user2\Partitions\cursor-browser\Shared Dictionary\cache\index
+user2\Partitions\cursor-browser\Shared Dictionary\cache\index-dir\the-real-index
+user2\Partitions\cursor-browser\Shared Dictionary\db
+user2\Partitions\cursor-browser\Shared Dictionary\db-journal
+user2\Partitions\cursor-browser\SharedStorage
+user2\Preferences
+user2\sentry\queue\queue-v2.json
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\134a2e2656ba96c8_0
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\1d3db176bb496649_0
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\25e742f77875a39e_0
+user2\sentry\scope_v3.json
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\5cfe24457825e09a_0
+user2\Service Worker\Database\000003.log
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\7824660dcea467ed_0
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\7f731815420c0fef_0
+user2\Service Worker\Database\CURRENT
+user2\Service Worker\Database\LOCK
+user2\Service Worker\Database\LOG
+user2\Service Worker\Database\MANIFEST-000001
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\822951575f4f6d64_0
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\86d9ea6152934847_0
+user2\Service Worker\ScriptCache\b6c28cea6ed9dfc1_0
+user2\Service Worker\ScriptCache\b6c28cea6ed9dfc1_1
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\95391d85065bd980_0
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\a7b7a65832e4f422_0
+user2\Service Worker\ScriptCache\index
+user2\Service Worker\ScriptCache\index-dir\temp-index
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\b4a306f37370d62f_0
+user2\Service Worker\ScriptCache\index-dir\the-real-index
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\cc973b56a074d46e_0
+user2\Session Storage\000003.log
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\index
+user2\Session Storage\CURRENT
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\index-dir\the-real-index
+user2\Session Storage\LOCK
+user2\Session Storage\LOG
+user2\Session Storage\LOG.old
+user2\Session Storage\MANIFEST-000001
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\wasm\index
+user2\Shared Dictionary\cache\index
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\wasm\index-dir\the-real-index
+user2\Shared Dictionary\cache\index-dir\the-real-index
+user2\Shared Dictionary\db
+user2\Shared Dictionary\db-journal
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\01970928baf52e76_0
+user2\SharedStorage
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\objects\pack\pack-37dae19235fc1bdc2b70d652a29fe8daa45ccaaf.idx
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\134a2e2656ba96c8_0
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\objects\pack\pack-37dae19235fc1bdc2b70d652a29fe8daa45ccaaf.pack
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\1d3db176bb496649_0
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\objects\pack\pack-c974aa409b8a245e60ed46a2a78eba91120f3613.idx
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\3a1430c69a0647d3_0
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\objects\pack\pack-c974aa409b8a245e60ed46a2a78eba91120f3613.pack
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\objects\pack\pack-db978a8cfe79604fa660024271de9ce064f83812.idx
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\5cfe24457825e09a_0
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\objects\pack\pack-db978a8cfe79604fa660024271de9ce064f83812.pack
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\objects\pack\pack-f2fce14a999e0e192e71fee391f1d74e2eec62ec.idx
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\7824660dcea467ed_0
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\7f731815420c0fef_0
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\objects\pack\pack-f2fce14a999e0e192e71fee391f1d74e2eec62ec.pack
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\822951575f4f6d64_0
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\86d9ea6152934847_0
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\95391d85065bd980_0
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\a7b7a65832e4f422_0
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\b664b55198985a95_0
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\refs\cursor\snapshots\head
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\refs\cursor\snapshots\last-registered
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\secondary-index
+user2\snapshots\roots\cursor-e1ae1857\baseline.marker
+user2\snapshots\roots\cursor-e1ae1857\objects\pack\pack-aacb0d079e7777cde9cc28d9e2f2c1965b23f042.idx
+user2\snapshots\roots\cursor-e1ae1857\objects\pack\pack-aacb0d079e7777cde9cc28d9e2f2c1965b23f042.pack
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\cc973b56a074d46e_0
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\d915681eaa3f97d1_0
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\index
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\index-dir\temp-index
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\index-dir\the-real-index
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\wasm\index
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\wasm\index-dir\the-real-index
+user2\CachedProfilesData\__default__profile__\extensions.builtin.cache
+user2\CachedProfilesData\__default__profile__\extensions.user.cache
+user2\Code Cache\js\index
+user2\Code Cache\js\index-dir\the-real-index
+user2\Code Cache\wasm\index
+user2\Code Cache\wasm\index-dir\the-real-index
+user2\Crashpad\settings.dat
+user2\DawnGraphiteCache\data_0
+user2\DawnGraphiteCache\data_1
+user2\DawnGraphiteCache\data_2
+user2\DawnGraphiteCache\data_3
+user2\DawnGraphiteCache\index
+user2\DawnWebGPUCache\data_0
+user2\DawnWebGPUCache\data_1
+user2\DawnWebGPUCache\data_2
+user2\DawnWebGPUCache\data_3
+user2\DawnWebGPUCache\index
+user2\DIPS
+user2\GPUCache\data_0
+user2\GPUCache\data_1
+user2\snapshots\roots\cursor-e1ae1857\objects\pack\pack-c4853cc728507db001f6bfd56fd7dc3e53246cab.idx
+user2\GPUCache\data_2
+user2\snapshots\roots\cursor-e1ae1857\objects\pack\pack-c4853cc728507db001f6bfd56fd7dc3e53246cab.pack
+user2\snapshots\roots\cursor-e1ae1857\secondary-index-baseline
+user2\GPUCache\index
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\37fc6105-d2b5-41ed-bff2-d40188a1388e\diffs\16fb4451-6b19-4eac-a86a-7d839d0619fb
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\37fc6105-d2b5-41ed-bff2-d40188a1388e\diffs\36bc5e19-f080-4efb-8540-a9d175478ac6
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\37fc6105-d2b5-41ed-bff2-d40188a1388e\files\16fb4451-6b19-4eac-a86a-7d839d0619fb
+user2\languagepacks.json
+user2\Local State
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\37fc6105-d2b5-41ed-bff2-d40188a1388e\files\36bc5e19-f080-4efb-8540-a9d175478ac6
+user3\logs\20260413T123548\editSessions.log
+user3\logs\20260413T123548\main.log
+user3\logs\20260413T123548\network-shared.log
+user3\logs\20260413T123548\ptyhost.log
+user3\logs\20260413T123548\remoteTunnelService.log
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\37fc6105-d2b5-41ed-bff2-d40188a1388e\metadata.json
+user3\logs\20260413T123548\sharedprocess.log
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\3fa25139-70d4-4afb-9f7c-6a486d244572\diffs\3c95d382-3128-4683-92d7-17b9e69b3a87
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\3fa25139-70d4-4afb-9f7c-6a486d244572\files\3c95d382-3128-4683-92d7-17b9e69b3a87
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\3fa25139-70d4-4afb-9f7c-6a486d244572\metadata.json
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\702ed7ee-5a52-47e4-bf76-9cc35afa7e7b\diffs\7b744367-7dbf-4f07-8b19-75b416222dfe
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\702ed7ee-5a52-47e4-bf76-9cc35afa7e7b\files\7b744367-7dbf-4f07-8b19-75b416222dfe
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\702ed7ee-5a52-47e4-bf76-9cc35afa7e7b\metadata.json
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\a1c2e07c-8bd1-4aff-be12-b23097008393\diffs\1f654ccd-c0c3-43be-8a89-a31f01d9263b
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\a1c2e07c-8bd1-4aff-be12-b23097008393\diffs\a8460986-5569-416a-8084-32c6cbf35fb1
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\a1c2e07c-8bd1-4aff-be12-b23097008393\files\a8460986-5569-416a-8084-32c6cbf35fb1
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\a1c2e07c-8bd1-4aff-be12-b23097008393\metadata.json
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\diffs\0f11bd4e-74ce-49ba-b086-a4dbeaf45ab5
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\diffs\2b2dcd4e-622f-418b-b9cf-dabda42b6744
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\diffs\6c1c8a0c-5266-41ee-a9ff-b542564a5fee
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\diffs\6d9fde03-6d2b-4dba-bc58-7cdd25c04223
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\diffs\8e8e2169-2519-4b89-a5a1-8db37b211047
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\diffs\a64b3f71-fde4-4f76-b01b-17e8cbe40a7d
+user3\logs\20260413T123548\telemetry.log
+user3\logs\20260413T123548\terminal.log
+user3\logs\20260413T123548\userDataSync.log
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\files\0f11bd4e-74ce-49ba-b086-a4dbeaf45ab5
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-agent-exec\Cursor Agent Exec.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-agent-exec\Cursor Plugins.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-agent-exec\Mcp FileSystem Writer.log
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\files\2b2dcd4e-622f-418b-b9cf-dabda42b6744
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\files\6c1c8a0c-5266-41ee-a9ff-b542564a5fee
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-always-local\Cursor Always Local.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-always-local\Cursor Tab.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-always-local\Filesync.log
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\files\6d9fde03-6d2b-4dba-bc58-7cdd25c04223
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-commits\Cursor Agent Review.log
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\files\8e8e2169-2519-4b89-a5a1-8db37b211047
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-mcp\MCP canonical-cache.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-mcp\MCP Logs.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-mcp\MCP snapshot-push.log
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\metadata.json
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-retrieval\Cursor Agent Review.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-retrieval\Cursor Git Graph.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-retrieval\Cursor Grep Service.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-retrieval\Cursor Indexing & Retrieval.log
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\ced85e82-bf62-4199-9aad-86a5f04da60f\diffs\101cb816-3967-4d0c-89df-436d7c8f1f82
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\ced85e82-bf62-4199-9aad-86a5f04da60f\diffs\87855a15-7042-426d-a88f-df937320d020
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\ced85e82-bf62-4199-9aad-86a5f04da60f\diffs\d7ac1de2-c853-4911-b029-5826d31d466a
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\ced85e82-bf62-4199-9aad-86a5f04da60f\files\101cb816-3967-4d0c-89df-436d7c8f1f82
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\ced85e82-bf62-4199-9aad-86a5f04da60f\files\d7ac1de2-c853-4911-b029-5826d31d466a
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\ced85e82-bf62-4199-9aad-86a5f04da60f\metadata.json
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\e20a9332-9713-4103-a2a0-88b4c675e7c9\diffs\0979e1b2-1552-47cc-b2c6-4fb979ecfaa7
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\e20a9332-9713-4103-a2a0-88b4c675e7c9\diffs\7462c99f-fcdf-49a5-96c1-4fdd3cb9b058
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\e20a9332-9713-4103-a2a0-88b4c675e7c9\diffs\909eeca4-bb55-494e-ac4d-b1ff242d91d3
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\e20a9332-9713-4103-a2a0-88b4c675e7c9\files\0979e1b2-1552-47cc-b2c6-4fb979ecfaa7
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\e20a9332-9713-4103-a2a0-88b4c675e7c9\files\7462c99f-fcdf-49a5-96c1-4fdd3cb9b058
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\e20a9332-9713-4103-a2a0-88b4c675e7c9\files\909eeca4-bb55-494e-ac4d-b1ff242d91d3
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\e20a9332-9713-4103-a2a0-88b4c675e7c9\metadata.json
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\eb8493f2-3a67-49f3-a495-398ad16b6888\diffs\367a3fab-1374-4091-87c6-a67c9dbf63d4
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\eb8493f2-3a67-49f3-a495-398ad16b6888\diffs\4c9e32ca-51b1-4853-abfa-39db96ee5b6d
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\eb8493f2-3a67-49f3-a495-398ad16b6888\diffs\77087a3d-4a2c-4e3d-902e-cc7bde4914b6
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\eb8493f2-3a67-49f3-a495-398ad16b6888\files\367a3fab-1374-4091-87c6-a67c9dbf63d4
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\eb8493f2-3a67-49f3-a495-398ad16b6888\files\77087a3d-4a2c-4e3d-902e-cc7bde4914b6
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\eb8493f2-3a67-49f3-a495-398ad16b6888\metadata.json
+user2\User\globalStorage\state.vscdb.options.json
+user2\User\globalStorage\storage.json
+user2\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\anysphere.cursor-retrieval\embeddable_files.txt
+user2\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\anysphere.cursor-retrieval\high_level_folder_description.txt
+user2\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\state.vscdb
+user2\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\state.vscdb.backup
+user2\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\workspace.json
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\1ca816b9ce16e371_0
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\3c6aec84e622f668_0
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\41b0f11c5f40a20b_0
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\5761116b4594ef88_0
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\a72560fffb961c54_0
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\f271e69955f07b36_0
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\f271e69955f07b36_1
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\fc06254a6f96af5e_0
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\index
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\index-dir\the-real-index
+user2\WebStorage\1\CacheStorage\index.txt
+user2\WebStorage\QuotaManager
+user2\WebStorage\QuotaManager-journal
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-socket\Cursor Socket.log
+user3\logs\20260413T123548\window1\exthost\exthost.log
+user3\logs\20260413T123548\window1\exthost\extHostTelemetry.log
+user3\logs\20260413T123548\window1\exthost\output_logging_20260413T123623\1-Cursor Agent.log
+user3\Cache\Cache_Data\data_0
+user3\logs\20260413T123548\window1\exthost\output_logging_20260413T123623\2-Cursor IDE Browser Automation.log
+user3\logs\20260413T123548\window1\exthost\output_logging_20260413T123623\3-Cursor Resolver Helper.log
+user3\logs\20260413T123548\window1\exthost\output_logging_20260413T124026\1-Cursor Agent.log
+user3\logs\20260413T123548\window1\exthost\output_logging_20260413T124026\2-Cursor IDE Browser Automation.log
+user3\logs\20260413T123548\window1\exthost\output_logging_20260413T124026\3-Cursor Resolver Helper.log
+user3\logs\20260413T123548\window1\exthost\vscode.css-language-features\CSS Language Server.log
+user3\logs\20260413T123548\window1\exthost\vscode.git\Git.log
+user3\logs\20260413T123548\window1\exthost\vscode.github\GitHub.log
+user3\logs\20260413T123548\window1\exthost\vscode.json-language-features\JSON Language Server.log
+user3\logs\20260413T123548\window1\exthost\vscode.typescript-language-features\TypeScript.log
+user3\logs\20260413T123548\window1\network.log
+user3\logs\20260413T123548\window1\notebook.rendering.log
+user3\logs\20260413T123548\window1\output_20260413T123558\cursor.hooks.workspaceId-1776063951715.log
+user3\logs\20260413T123548\window1\output_20260413T123558\cursorAuthDebug.workspaceId-1776063951715.log
+user3\logs\20260413T123548\window1\output_20260413T123558\tasks.workspaceId-1776063951715.log
+user3\logs\20260413T123548\window1\output_20260413T124019\cursor.hooks.workspaceId-af2ece1507cb769e719a3368209bc893.log
+user3\logs\20260413T123548\window1\output_20260413T124019\cursorAuthDebug.workspaceId-af2ece1507cb769e719a3368209bc893.log
+user3\logs\20260413T123548\window1\output_20260413T124019\tasks.workspaceId-af2ece1507cb769e719a3368209bc893.log
+user3\logs\20260413T123548\window1\renderer.log
+user3\logs\20260413T123548\window1\views.log
+user3\logs\20260413T123548\window1\workbench.mcp.allowlist.log
+user3\logs\20260413T123548\window1\workbench.mcp.files.log
+user3\logs\20260413T123548\window1\workbench.mcp.oauth.log
+user3\machineid
+user3\Cache\Cache_Data\data_1
+user3\Network\Network Persistent State
+user3\Network\NetworkDataMigrated
+user3\Network\TransportSecurity
+user3\Network\Trust Tokens
+user3\Network\Trust Tokens-journal
+user3\Preferences
+user3\sentry\queue\queue-v2.json
+user3\sentry\scope_v3.json
+user3\sentry\session.json
+user3\Shared Dictionary\cache\index
+user3\Shared Dictionary\cache\index-dir\the-real-index
+user3\Shared Dictionary\db
+user3\Shared Dictionary\db-journal
+user3\SharedStorage
+user3\SharedStorage-wal
+user3\snapshots\codebases\2fd87491-8471-4d85-9e65-4c027306a200\objects\pack\pack-27f44a79459a04c159a5497ca5df0d0c24c886c3.idx
+user3\snapshots\codebases\2fd87491-8471-4d85-9e65-4c027306a200\objects\pack\pack-27f44a79459a04c159a5497ca5df0d0c24c886c3.pack
+user3\snapshots\codebases\2fd87491-8471-4d85-9e65-4c027306a200\objects\pack\pack-62058f258ecc3ffc5c31b51b4e07fc2f067011a7.idx
+user3\snapshots\codebases\2fd87491-8471-4d85-9e65-4c027306a200\objects\pack\pack-62058f258ecc3ffc5c31b51b4e07fc2f067011a7.pack
+user3\snapshots\codebases\2fd87491-8471-4d85-9e65-4c027306a200\refs\cursor\snapshots\head
+user3\snapshots\codebases\2fd87491-8471-4d85-9e65-4c027306a200\refs\cursor\snapshots\last-registered
+user3\snapshots\codebases\2fd87491-8471-4d85-9e65-4c027306a200\secondary-index
+user3\Cache\Cache_Data\data_2
+user3\snapshots\roots\cursor-e1ae1857\baseline.marker
+user3\snapshots\roots\cursor-e1ae1857\objects\pack\pack-648f7480578dbe762139fb526d6f8fa089d91939.idx
+user3\snapshots\roots\cursor-e1ae1857\objects\pack\pack-648f7480578dbe762139fb526d6f8fa089d91939.pack
+user3\snapshots\roots\cursor-e1ae1857\objects\pack\pack-846b7254f8095e91a302d56aaa5e6baf573b2498.idx
+user3\snapshots\roots\cursor-e1ae1857\objects\pack\pack-846b7254f8095e91a302d56aaa5e6baf573b2498.pack
+user3\Cache\Cache_Data\f_000001
+user3\Cache\Cache_Data\index
+user3\Cache\No_Vary_Search\journal.baj
+user3\Cache\No_Vary_Search\snapshot.baf
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\01970928baf52e76_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\134a2e2656ba96c8_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\1d3db176bb496649_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\5cfe24457825e09a_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\7824660dcea467ed_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\7f731815420c0fef_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\7fa39e7748c37515_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\822951575f4f6d64_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\86d9ea6152934847_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\95391d85065bd980_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\983a2ee65c5ae4bb_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\a7b7a65832e4f422_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\c06da89f9ccd7d9b_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\cc973b56a074d46e_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\index
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\index-dir\the-real-index
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\wasm\index
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\wasm\index-dir\the-real-index
+user3\CachedProfilesData\__default__profile__\extensions.builtin.cache
+user3\snapshots\roots\cursor-e1ae1857\objects\pack\pack-a6858a138b6dea903279e78239b97fd286fa4f7a.idx
+user3\snapshots\roots\cursor-e1ae1857\objects\pack\pack-a6858a138b6dea903279e78239b97fd286fa4f7a.pack
+user3\snapshots\roots\cursor-e1ae1857\objects\pack\pack-fc50eac6aee7ddbcfdc9412cfd4205a4ffbe11b1.idx
+user3\snapshots\roots\cursor-e1ae1857\objects\pack\pack-fc50eac6aee7ddbcfdc9412cfd4205a4ffbe11b1.pack
+user3\CachedProfilesData\__default__profile__\extensions.user.cache
+user3\Code Cache\js\index
+user3\snapshots\roots\cursor-e1ae1857\secondary-index-baseline
+user3\Code Cache\js\index-dir\the-real-index
+user3\Code Cache\wasm\index
+user3\Code Cache\wasm\index-dir\the-real-index
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\0702e968-3063-4fd6-82dc-c4db9a39f634
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\09dd8ee6-552d-45c7-8c6c-c226590f4ec1
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\0efafd51-682d-4e92-8565-405e303205a2
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\13314be6-2635-4a03-a6bf-4ee3d40792b6
+user3\Crashpad\metadata
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\14d31c3e-3ad6-44c5-af5a-d9b5d2200ea4
+user3\Crashpad\settings.dat
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\1e2c992f-253a-46da-85fc-dfe0ca58c9f8
+user3\DawnGraphiteCache\data_0
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\1ee1e96f-8f55-4d01-8458-8278338111f4
+user3\DawnGraphiteCache\data_1
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\3673c533-dfe7-45d0-9cef-aa6bc9d8b2a1
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\42635e32-76c0-442e-8252-ee274f062988
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\55096341-72ec-4b3e-b444-5c9a72a079d5
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\714c216a-913e-4348-9695-7a1f1c1cefec
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\7456ce54-69a8-4fe8-95e3-d5c25fb83107
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\943a62bc-ac26-48ae-aacc-2314c73260dd
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\9f095612-e8fa-4979-ac56-bf4bf9ba6e4c
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\ad4d4fea-adab-4753-895b-97bfb772e703
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\c1d79528-09ec-4071-9e76-d4b82264888d
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\c8d26006-13d6-48d8-9761-54ec1b0a0ed0
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\cac698c3-4338-4f04-b789-5bfaff210e97
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\d67292db-f603-4fde-a119-dd70055c2a3a
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\da6fab44-8e5f-4143-8b11-f867304d26e9
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\dad4ac46-6490-403c-bcf3-0ae780d5446a
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\eb70dbc9-8111-4b1d-ac95-d298af37d378
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\ec621c0b-b68e-4f2c-9758-d5b01f325a3b
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\f25a199d-f061-48af-bde3-15abc25851c1
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\fc661d6f-11b8-4e42-9689-b6da4ca5763f
+user3\DawnGraphiteCache\data_2
+user3\DawnGraphiteCache\data_3
+user3\DawnGraphiteCache\index
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\0702e968-3063-4fd6-82dc-c4db9a39f634
+user3\DawnWebGPUCache\data_0
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\09dd8ee6-552d-45c7-8c6c-c226590f4ec1
+user3\DawnWebGPUCache\data_1
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\0efafd51-682d-4e92-8565-405e303205a2
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\13314be6-2635-4a03-a6bf-4ee3d40792b6
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\14d31c3e-3ad6-44c5-af5a-d9b5d2200ea4
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\42635e32-76c0-442e-8252-ee274f062988
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\55096341-72ec-4b3e-b444-5c9a72a079d5
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\7456ce54-69a8-4fe8-95e3-d5c25fb83107
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\943a62bc-ac26-48ae-aacc-2314c73260dd
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\ad4d4fea-adab-4753-895b-97bfb772e703
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\c1d79528-09ec-4071-9e76-d4b82264888d
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\c8d26006-13d6-48d8-9761-54ec1b0a0ed0
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\cac698c3-4338-4f04-b789-5bfaff210e97
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\da6fab44-8e5f-4143-8b11-f867304d26e9
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\dad4ac46-6490-403c-bcf3-0ae780d5446a
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\eb70dbc9-8111-4b1d-ac95-d298af37d378
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\f25a199d-f061-48af-bde3-15abc25851c1
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\metadata.json
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\1409bd1b-41c4-49a6-a938-7dfdc0880356
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\26492f5f-6650-4b4e-8620-823cc10040e9
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\36b76962-ba93-4105-a090-bd3d6ecacf36
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\40aa8c3e-810d-4466-83a2-b7e67d71c5eb
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\6835e285-56e0-419d-b726-3b9a10dc3f93
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\772acc7e-d39e-403a-963e-ce9903e5b726
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\7da03583-42ab-428b-a64b-bd0b99ddd46d
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\91fbbd8e-677f-4e30-8f8e-3c5f413dc238
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\92c572c3-a77f-45e0-a5b5-becfcec365d0
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\a67d1d00-4b1a-433c-9c9a-dc607653b0ce
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\e70962e8-cba3-41db-88f3-cdd18cf000d5
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\1409bd1b-41c4-49a6-a938-7dfdc0880356
+user3\DawnWebGPUCache\data_2
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\26492f5f-6650-4b4e-8620-823cc10040e9
+user3\DawnWebGPUCache\data_3
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\36b76962-ba93-4105-a090-bd3d6ecacf36
+user3\DawnWebGPUCache\index
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\40aa8c3e-810d-4466-83a2-b7e67d71c5eb
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\6835e285-56e0-419d-b726-3b9a10dc3f93
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\772acc7e-d39e-403a-963e-ce9903e5b726
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\7da03583-42ab-428b-a64b-bd0b99ddd46d
+user3\DIPS
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\91fbbd8e-677f-4e30-8f8e-3c5f413dc238
+user3\DIPS-wal
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\92c572c3-a77f-45e0-a5b5-becfcec365d0
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\a67d1d00-4b1a-433c-9c9a-dc607653b0ce
+user3\GPUCache\data_0
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\e70962e8-cba3-41db-88f3-cdd18cf000d5
+user3\GPUCache\data_1
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\metadata.json
+user3\User\globalStorage\state.vscdb-shm
+user3\User\globalStorage\storage.json
+user3\User\workspaceStorage\1776063951715\state.vscdb
+user3\User\workspaceStorage\1776063951715\state.vscdb-shm
+user3\User\workspaceStorage\1776063951715\state.vscdb-wal
+user3\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\anysphere.cursor-retrieval\embeddable_files.txt
+user3\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\anysphere.cursor-retrieval\high_level_folder_description.txt
+user3\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\state.vscdb
+user3\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\state.vscdb-shm
+user3\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\state.vscdb-wal
+user3\GPUCache\data_2
+user3\GPUCache\index
+user3\languagepacks.json
+user3\Local State
+user3\Local Storage\leveldb\000003.log
+user3\Local Storage\leveldb\CURRENT
+user3\Local Storage\leveldb\LOG
+user3\Local Storage\leveldb\MANIFEST-000001
+backend\app.py
+backend\config.py
+backend\requirements.txt
+backend\routes\ai.py
+backend\routes\auth.py
+backend\routes\cart.py
+backend\routes\jewelry.py
+backend\routes\upload.py
+backend\run_backend.bat
+backend\sql\jewelry_delete_examples.sql
+frontend\.gitignore
+frontend\package.json
+frontend\public\favicon.ico
+frontend\public\index.html
+frontend\public\manifest.json
+frontend\public\robots.txt
+frontend\README.md
+frontend\src\App.css
+frontend\src\App.js
+frontend\src\App.test.js
+frontend\src\components\FaceUploadCard.css
+frontend\src\components\FaceUploadCard.js
+frontend\src\components\Layout.css
+frontend\src\components\Layout.js
+frontend\src\components\Navbar.css
+frontend\src\components\Navbar.js
+frontend\src\context\AuthContext.js
+frontend\src\context\CartContext.js
+frontend\src\index.css
+frontend\src\index.js
+frontend\src\pages\Cart.css
+frontend\src\pages\Cart.js
+frontend\src\pages\Dashboard.js
+frontend\src\pages\Home.css
+frontend\src\pages\Home.js
+frontend\src\pages\Jewelry.css
+frontend\src\pages\Jewelry.js
+frontend\src\pages\Login.js
+frontend\src\pages\NotFound.js
+frontend\src\pages\PageShell.css
+frontend\src\pages\Profile.css
+frontend\src\pages\Profile.js
+frontend\src\pages\Recommendations.js
+frontend\src\pages\Signup.js
+frontend\src\pages\UploadImage.css
+frontend\src\pages\UploadImage.js
+frontend\src\pages\VirtualTryOn.css
+frontend\src\pages\VirtualTryOn.js
+frontend\src\reportWebVitals.js
+frontend\src\services\aiApi.js
+frontend\src\services\api.js
+frontend\src\services\auth.js
+frontend\src\services\cartStorage.js
+frontend\src\services\jewelryApi.js
+frontend\src\services\uploadApi.js
+frontend\src\setupTests.js
+frontend\src\styles\theme.css
+user3\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\workspace.json
+postman_jewelry_seed.json
+user1\Cache\No_Vary_Search\journal.baj
+user1\Cache\No_Vary_Search\snapshot.baf
+user1\logs\20260409T133556\editSessions.log
+user1\logs\20260409T133556\main.log
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\134a2e2656ba96c8_0
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\1d3db176bb496649_0
+user1\logs\20260409T133556\network-shared.log
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\5cfe24457825e09a_0
+user1\logs\20260409T133556\ptyhost.log
+user1\logs\20260409T133556\remoteTunnelService.log
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\7824660dcea467ed_0
+user1\logs\20260409T133556\sharedprocess.log
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\7b2cbd82ea184a5f_0
+user1\logs\20260409T133556\telemetry.log
+user1\logs\20260409T133556\terminal.log
+user1\logs\20260409T133556\userDataSync.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-agent-exec\Cursor Agent Exec.log
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\7f731815420c0fef_0
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-agent-exec\Mcp FileSystem Writer.log
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\86d9ea6152934847_0
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\d915681eaa3f97d1_0
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-always-local\Cursor Always Local.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-always-local\Cursor Tab.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-always-local\Filesync.log
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\index
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\index-dir\the-real-index
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-mcp\MCP canonical-cache.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-mcp\MCP Logs.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-mcp\MCP snapshot-push.log
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\wasm\index
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\wasm\index-dir\the-real-index
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-retrieval\Cursor Agent Review.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-retrieval\Cursor Git Graph.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-retrieval\Cursor Grep Service.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-retrieval\Cursor Indexing & Retrieval.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-socket\Cursor Socket.log
+user1\CachedProfilesData\__default__profile__\extensions.builtin.cache
+user1\logs\20260409T133556\window1\exthost\exthost.log
+user1\logs\20260409T133556\window1\exthost\extHostTelemetry.log
+user1\logs\20260409T133556\window1\exthost\output_logging_20260409T133621\1-Cursor Plugins.log
+user1\logs\20260409T133556\window1\exthost\output_logging_20260409T133621\2-Cursor IDE Browser Automation.log
+user1\logs\20260409T133556\window1\exthost\output_logging_20260409T133621\3-Cursor Resolver.log
+user1\CachedProfilesData\__default__profile__\extensions.user.cache
+user1\logs\20260409T133556\window1\exthost\vscode.git\Git.log
+user1\Code Cache\js\index
+user1\Code Cache\js\index-dir\the-real-index
+user1\Code Cache\wasm\index
+user1\logs\20260409T133556\window1\exthost\vscode.github\GitHub.log
+user1\Code Cache\wasm\index-dir\the-real-index
+user1\logs\20260409T133556\window1\network.log
+user1\logs\20260409T133556\window1\notebook.rendering.log
+user1\logs\20260409T133556\window1\output_20260409T133611\cursor.hooks.log
+user1\Crashpad\settings.dat
+user1\logs\20260409T133556\window1\output_20260409T133611\cursorAuthDebug.log
+user1\logs\20260409T133556\window1\output_20260409T133611\tasks.log
+user1\DawnGraphiteCache\data_0
+user1\logs\20260409T133556\window1\output_20260409T134616\cursor.hooks.log
+user1\DawnGraphiteCache\data_1
+user1\logs\20260409T133556\window1\output_20260409T134616\cursorAuthDebug.log
+user1\logs\20260409T133556\window1\output_20260409T134616\tasks.log
+user1\logs\20260409T133556\window1\renderer.log
+user1\DawnGraphiteCache\data_2
+user1\logs\20260409T133556\window1\views.log
+user1\logs\20260409T133556\window1\workbench.mcp.allowlist.log
+user1\logs\20260409T133556\window1\workbench.mcp.files.log
+user1\logs\20260409T133556\window1\workbench.mcp.oauth.log
+user1\DawnGraphiteCache\data_3
+user1\DawnGraphiteCache\index
+user1\machineid
+user1\Network\Cookies
+user1\Network\Cookies-journal
+user1\Network\Network Persistent State
+user1\DawnWebGPUCache\data_0
+user1\Network\NetworkDataMigrated
+user1\Network\Trust Tokens
+user1\DawnWebGPUCache\data_1
+user1\Network\Trust Tokens-journal
+user1\Preferences
+user1\sentry\queue\queue-v2.json
+user1\DawnWebGPUCache\data_2
+user1\DawnWebGPUCache\data_3
+user1\sentry\scope_v3.json
+user1\DawnWebGPUCache\index
+user1\Session Storage\000003.log
+user1\Session Storage\CURRENT
+user1\Session Storage\LOCK
+user1\Session Storage\LOG
+user1\Session Storage\MANIFEST-000001
+user1\DIPS
+user1\GPUCache\data_0
+user1\Shared Dictionary\cache\index
+user1\Shared Dictionary\cache\index-dir\the-real-index
+user1\GPUCache\data_1
+user1\Shared Dictionary\db
+user1\GPUCache\data_2
+user1\Shared Dictionary\db-journal
+user1\SharedStorage
+user1\User\globalStorage\state.vscdb
+user1\GPUCache\data_3
+user1\GPUCache\index
+user1\User\globalStorage\state.vscdb.backup
+user2\DIPS
+user2\GPUCache\data_0
+user2\GPUCache\data_1
+user1\User\globalStorage\state.vscdb.options.json
+user1\User\globalStorage\storage.json
+user2\GPUCache\data_2
+user1\User\workspaceStorage\1775721959356\state.vscdb
+user1\User\workspaceStorage\1775721959356\state.vscdb.backup
+user2\GPUCache\index
+user1\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\state.vscdb
+user1\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\state.vscdb.backup
+user1\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\workspace.json
+user2\languagepacks.json
+user2\Local State
+user2\Local Storage\leveldb\000003.log
+user2\Local Storage\leveldb\CURRENT
+user2\Local Storage\leveldb\LOCK
+user2\Local Storage\leveldb\LOG
+user2\Local Storage\leveldb\LOG.old
+user2\Local Storage\leveldb\MANIFEST-000001
+user2\Cache\Cache_Data\data_0
+user2\logs\20260409T133326\editSessions.log
+user2\logs\20260409T133326\main.log
+user2\Cache\Cache_Data\data_1
+user2\logs\20260409T133326\network-shared.log
+user2\logs\20260409T133326\ptyhost.log
+user2\logs\20260409T133326\remoteTunnelService.log
+user2\logs\20260409T133326\sharedprocess.log
+user2\logs\20260409T133326\telemetry.log
+user2\logs\20260409T133326\terminal.log
+user2\logs\20260409T133326\userDataSync.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-agent-exec\Cursor Agent Exec.log
+user2\Cache\Cache_Data\data_2
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-agent-exec\Mcp FileSystem Writer.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-always-local\Cursor Always Local.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-always-local\Cursor Tab.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-always-local\Filesync.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-mcp\MCP canonical-cache.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-mcp\MCP Logs.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-mcp\MCP snapshot-push.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-retrieval\Cursor Agent Review.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-retrieval\Cursor Git Graph.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-retrieval\Cursor Grep Service.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-retrieval\Cursor Indexing & Retrieval.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-socket\Cursor Socket.log
+user2\Cache\Cache_Data\f_000004
+user2\logs\20260409T133326\window1\exthost\exthost.log
+user2\logs\20260409T133326\window1\exthost\extHostTelemetry.log
+user2\logs\20260409T133326\window1\exthost\output_logging_20260409T133446\1-Cursor Plugins.log
+user2\logs\20260409T133326\window1\exthost\output_logging_20260409T133446\2-Cursor IDE Browser Automation.log
+user2\logs\20260409T133326\window1\exthost\output_logging_20260409T133446\3-Cursor Resolver.log
+user2\logs\20260409T133326\window1\exthost\vscode.git\Git.log
+user2\logs\20260409T133326\window1\exthost\vscode.github\GitHub.log
+user2\Cache\Cache_Data\index
+user2\logs\20260409T133326\window1\network.log
+user2\logs\20260409T133326\window1\notebook.rendering.log
+user2\logs\20260409T133326\window1\output_20260409T133347\cursor.hooks.log
+user2\logs\20260409T133326\window1\output_20260409T133347\cursorAuthDebug.log
+user2\logs\20260409T133326\window1\output_20260409T133347\tasks.log
+user2\logs\20260409T133326\window1\renderer.log
+user2\logs\20260409T133326\window1\views.log
+user2\Cache\No_Vary_Search\journal.baj
+user2\logs\20260409T133326\window1\workbench.mcp.allowlist.log
+user2\logs\20260409T133326\window1\workbench.mcp.files.log
+user2\Cache\No_Vary_Search\snapshot.baf
+user2\logs\20260409T133326\window1\workbench.mcp.oauth.log
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\01970928baf52e76_0
+user2\logs\20260409T140321\editSessions.log
+user2\logs\20260409T140321\main.log
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\081e26f633e137b8_0
+user2\logs\20260409T140321\network-shared.log
+user2\logs\20260409T140321\ptyhost.log
+user2\logs\20260409T140321\remoteTunnelService.log
+user2\logs\20260409T140321\sharedprocess.log
+user2\logs\20260409T140321\telemetry.log
+user2\logs\20260409T140321\terminal.log
+user2\logs\20260409T140321\userDataSync.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-agent-exec\Cursor Agent Exec.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-agent-exec\Mcp FileSystem Writer.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-always-local\Cursor Always Local.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-always-local\Cursor Tab.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-always-local\Filesync.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-commits\Cursor Agent Review.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-mcp\MCP canonical-cache.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-mcp\MCP Logs.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-mcp\MCP snapshot-push.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-retrieval\Cursor Agent Review.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-retrieval\Cursor Git Graph.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-retrieval\Cursor Grep Service.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-retrieval\Cursor Indexing & Retrieval.log
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\134a2e2656ba96c8_0
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-socket\Cursor Socket.log
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\1d3db176bb496649_0
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\25e742f77875a39e_0
+user2\logs\20260409T140321\window1\exthost\exthost.log
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\5cfe24457825e09a_0
+user2\logs\20260409T140321\window1\exthost\extHostTelemetry.log
+user2\logs\20260409T140321\window1\exthost\output_logging_20260409T140355\1-Cursor IDE Browser Automation.log
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\7824660dcea467ed_0
+user2\logs\20260409T140321\window1\exthost\output_logging_20260409T140355\1-Cursor Plugins.log
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\7f731815420c0fef_0
+user2\logs\20260409T140321\window1\exthost\output_logging_20260409T140355\1-Cursor Resolver.log
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\822951575f4f6d64_0
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\86d9ea6152934847_0
+user2\logs\20260409T140321\window1\exthost\output_logging_20260409T140613\1-Cursor IDE Browser Automation.log
+user2\logs\20260409T140321\window1\exthost\output_logging_20260409T140613\1-Cursor Plugins.log
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\95391d85065bd980_0
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\a7b7a65832e4f422_0
+user2\logs\20260409T140321\window1\exthost\output_logging_20260409T140613\1-Cursor Resolver.log
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\b4a306f37370d62f_0
+user2\logs\20260409T140321\window1\exthost\vscode.css-language-features\CSS Language Server.log
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\cc973b56a074d46e_0
+user2\logs\20260409T140321\window1\exthost\vscode.git\Git.log
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\index
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\index-dir\the-real-index
+user2\logs\20260409T140321\window1\exthost\vscode.github\GitHub.log
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\wasm\index
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\wasm\index-dir\the-real-index
+user2\logs\20260409T140321\window1\exthost\vscode.json-language-features\JSON Language Server.log
+user2\logs\20260409T140321\window1\exthost\vscode.typescript-language-features\TypeScript.log
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\01970928baf52e76_0
+user2\logs\20260409T140321\window1\network.log
+user2\logs\20260409T140321\window1\notebook.rendering.log
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\134a2e2656ba96c8_0
+user2\logs\20260409T140321\window1\output_20260409T140328\cursor.hooks.log
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\1d3db176bb496649_0
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\3a1430c69a0647d3_0
+user2\logs\20260409T140321\window1\output_20260409T140328\cursorAuthDebug.log
+user2\logs\20260409T140321\window1\output_20260409T140328\tasks.log
+user2\logs\20260409T140321\window1\output_20260409T140607\cursor.hooks.log
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\5cfe24457825e09a_0
+user2\logs\20260409T140321\window1\output_20260409T140607\cursorAuthDebug.log
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\7824660dcea467ed_0
+user2\logs\20260409T140321\window1\output_20260409T140607\tasks.log
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\7f731815420c0fef_0
+user2\logs\20260409T140321\window1\renderer.log
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\822951575f4f6d64_0
+user2\logs\20260409T140321\window1\views.log
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\86d9ea6152934847_0
+user2\logs\20260409T140321\window1\workbench.mcp.allowlist.log
+user2\logs\20260409T140321\window1\workbench.mcp.files.log
+user2\logs\20260409T140321\window1\workbench.mcp.oauth.log
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\95391d85065bd980_0
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\a7b7a65832e4f422_0
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\b664b55198985a95_0
+user2\logs\20260411T155931\editSessions.log
+user2\logs\20260411T155931\main.log
+user2\logs\20260411T155931\network-shared.log
+user2\logs\20260411T155931\ptyhost.log
+user2\logs\20260411T155931\remoteTunnelService.log
+user2\logs\20260411T155931\sharedprocess.log
+user2\logs\20260411T155931\telemetry.log
+user2\logs\20260411T155931\terminal.log
+user2\logs\20260411T155931\userDataSync.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-agent-exec\Cursor Agent Exec.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-agent-exec\Cursor Plugins.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-agent-exec\Mcp FileSystem Writer.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-always-local\Cursor Always Local.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-always-local\Cursor Tab.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-always-local\Filesync.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-commits\Cursor Agent Review.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-mcp\MCP canonical-cache.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-mcp\MCP Logs.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-mcp\MCP snapshot-push.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-retrieval\Cursor Agent Review.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-retrieval\Cursor Git Graph.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-retrieval\Cursor Grep Service.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-retrieval\Cursor Indexing & Retrieval.log
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\cc973b56a074d46e_0
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\d915681eaa3f97d1_0
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-socket\Cursor Socket.log
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\index
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\index-dir\temp-index
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\index-dir\the-real-index
+user2\logs\20260411T155931\window1\exthost\exthost.log
+user2\logs\20260411T155931\window1\exthost\extHostTelemetry.log
+user2\logs\20260411T155931\window1\exthost\output_logging_20260411T160050\1-Cursor Agent.log
+user2\logs\20260411T155931\window1\exthost\output_logging_20260411T160050\2-Cursor IDE Browser Automation.log
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\wasm\index
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\wasm\index-dir\the-real-index
+user2\logs\20260411T155931\window1\exthost\output_logging_20260411T160050\3-Cursor Resolver Helper.log
+user2\logs\20260411T155931\window1\exthost\vscode.css-language-features\CSS Language Server.log
+user2\logs\20260411T155931\window1\exthost\vscode.git\Git.log
+user2\CachedProfilesData\__default__profile__\extensions.builtin.cache
+user2\logs\20260411T155931\window1\exthost\vscode.github\GitHub.log
+user2\logs\20260411T155931\window1\exthost\vscode.json-language-features\JSON Language Server.log
+user2\logs\20260411T155931\window1\exthost\vscode.typescript-language-features\TypeScript.log
+user2\CachedProfilesData\__default__profile__\extensions.user.cache
+user2\logs\20260411T155931\window1\network.log
+user2\logs\20260411T155931\window1\notebook.rendering.log
+user2\logs\20260411T155931\window1\output_20260411T155954\cursor.hooks.workspaceId-af2ece1507cb769e719a3368209bc893.log
+user2\logs\20260411T155931\window1\output_20260411T155954\cursorAuthDebug.workspaceId-af2ece1507cb769e719a3368209bc893.log
+user2\logs\20260411T155931\window1\output_20260411T155954\tasks.workspaceId-af2ece1507cb769e719a3368209bc893.log
+user2\Code Cache\js\index
+user2\Code Cache\js\index-dir\the-real-index
+user2\logs\20260411T155931\window1\renderer.log
+user2\Code Cache\wasm\index
+user2\Code Cache\wasm\index-dir\the-real-index
+user2\logs\20260411T155931\window1\views.log
+user2\logs\20260411T155931\window1\workbench.mcp.allowlist.log
+user2\logs\20260411T155931\window1\workbench.mcp.files.log
+user2\logs\20260411T155931\window1\workbench.mcp.oauth.log
+user2\Crashpad\settings.dat
+user2\DawnGraphiteCache\data_0
+user2\DawnGraphiteCache\data_1
+user2\machineid
+user2\Network\Cookies
+user2\Network\Cookies-journal
+user2\Network\Network Persistent State
+user2\DawnGraphiteCache\data_2
+user2\Network\NetworkDataMigrated
+user2\Network\TransportSecurity
+user2\DawnGraphiteCache\data_3
+user2\Network\Trust Tokens
+user2\DawnGraphiteCache\index
+user2\Network\Trust Tokens-journal
+user2\DawnWebGPUCache\data_0
+user2\Partitions\cursor-browser\Cache\Cache_Data\data_0
+user2\DawnWebGPUCache\data_1
+user2\Partitions\cursor-browser\Cache\Cache_Data\data_1
+user2\DawnWebGPUCache\data_2
+user2\DawnWebGPUCache\data_3
+user2\Partitions\cursor-browser\Cache\Cache_Data\data_2
+user2\DawnWebGPUCache\index
+user3\Local State
+user3\Local Storage\leveldb\000003.log
+user3\Local Storage\leveldb\CURRENT
+user3\Local Storage\leveldb\LOCK
+user3\Local Storage\leveldb\LOG
+user2\Partitions\cursor-browser\Cache\Cache_Data\f_000001
+user3\Local Storage\leveldb\MANIFEST-000001
+user3\logs\20260413T123548\editSessions.log
+user3\logs\20260413T123548\main.log
+user2\Partitions\cursor-browser\Cache\Cache_Data\f_000002
+user2\Partitions\cursor-browser\Cache\Cache_Data\f_000003
+user2\Partitions\cursor-browser\Cache\Cache_Data\index
+user2\Partitions\cursor-browser\Cache\No_Vary_Search\journal.baj
+user2\Partitions\cursor-browser\Cache\No_Vary_Search\snapshot.baf
+user2\Partitions\cursor-browser\Code Cache\js\3800f602078d09b2_0
+user2\Partitions\cursor-browser\Code Cache\js\3e907d8c975efc82_0
+user2\Partitions\cursor-browser\Code Cache\js\5b7a72770de62b1d_0
+user2\Partitions\cursor-browser\Code Cache\js\638f48b9844ca3c3_0
+user2\Partitions\cursor-browser\Code Cache\js\8bcead2de3b64302_0
+user2\Partitions\cursor-browser\Code Cache\js\8f37bf8e206279c7_0
+user2\Partitions\cursor-browser\Code Cache\js\b4f8b94f728096a8_0
+user2\Partitions\cursor-browser\Code Cache\js\baaeb1687a6b4b13_0
+user2\Partitions\cursor-browser\Code Cache\js\c588fd87c13c2d3e_0
+user2\Partitions\cursor-browser\Code Cache\js\cde517ea06d6e729_0
+user2\Partitions\cursor-browser\Code Cache\js\de17c1083fe3eead_0
+user2\Partitions\cursor-browser\Code Cache\js\index
+user2\Partitions\cursor-browser\Code Cache\js\index-dir\the-real-index
+user2\Partitions\cursor-browser\Code Cache\wasm\index
+user2\Partitions\cursor-browser\Code Cache\wasm\index-dir\the-real-index
+user2\Partitions\cursor-browser\DawnGraphiteCache\data_0
+user3\logs\20260413T123548\network-shared.log
+user3\logs\20260413T123548\ptyhost.log
+user3\logs\20260413T123548\remoteTunnelService.log
+user3\logs\20260413T123548\sharedprocess.log
+user2\Partitions\cursor-browser\DawnGraphiteCache\data_1
+user2\Partitions\cursor-browser\DawnGraphiteCache\data_2
+user2\Partitions\cursor-browser\DawnGraphiteCache\data_3
+user2\Partitions\cursor-browser\DawnGraphiteCache\index
+user2\Partitions\cursor-browser\DawnWebGPUCache\data_0
+user2\Partitions\cursor-browser\DawnWebGPUCache\data_1
+user2\Partitions\cursor-browser\DawnWebGPUCache\data_2
+user2\Partitions\cursor-browser\DawnWebGPUCache\data_3
+user2\Partitions\cursor-browser\DawnWebGPUCache\index
+user2\Partitions\cursor-browser\DIPS
+user2\Partitions\cursor-browser\GPUCache\data_0
+user2\Partitions\cursor-browser\GPUCache\data_1
+user2\Partitions\cursor-browser\GPUCache\data_2
+user2\Partitions\cursor-browser\GPUCache\data_3
+user2\Partitions\cursor-browser\GPUCache\index
+user2\Partitions\cursor-browser\Local Storage\leveldb\000003.log
+user2\Partitions\cursor-browser\Local Storage\leveldb\CURRENT
+user2\Partitions\cursor-browser\Local Storage\leveldb\LOCK
+user2\Partitions\cursor-browser\Local Storage\leveldb\LOG
+user2\Partitions\cursor-browser\Local Storage\leveldb\LOG.old
+user2\Partitions\cursor-browser\Local Storage\leveldb\MANIFEST-000001
+user3\logs\20260413T123548\telemetry.log
+user3\logs\20260413T123548\terminal.log
+user3\logs\20260413T123548\userDataSync.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-agent-exec\Cursor Agent Exec.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-agent-exec\Cursor Plugins.log
+user2\Partitions\cursor-browser\Network\Cookies
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-agent-exec\Mcp FileSystem Writer.log
+user2\Partitions\cursor-browser\Network\Cookies-journal
+user2\Partitions\cursor-browser\Network\Network Persistent State
+user2\Partitions\cursor-browser\Network\NetworkDataMigrated
+user2\Partitions\cursor-browser\Network\Trust Tokens
+user2\Partitions\cursor-browser\Network\Trust Tokens-journal
+user2\Partitions\cursor-browser\Preferences
+user2\Partitions\cursor-browser\Session Storage\000003.log
+user2\Partitions\cursor-browser\Session Storage\CURRENT
+user2\Partitions\cursor-browser\Session Storage\LOCK
+user2\Partitions\cursor-browser\Session Storage\LOG
+user2\Partitions\cursor-browser\Session Storage\LOG.old
+user2\Partitions\cursor-browser\Session Storage\MANIFEST-000001
+user2\Partitions\cursor-browser\Shared Dictionary\cache\index
+user2\Partitions\cursor-browser\Shared Dictionary\cache\index-dir\the-real-index
+user2\Partitions\cursor-browser\Shared Dictionary\db
+user2\Partitions\cursor-browser\Shared Dictionary\db-journal
+user2\Partitions\cursor-browser\SharedStorage
+user2\Preferences
+user2\sentry\queue\queue-v2.json
+user2\sentry\scope_v3.json
+user2\Service Worker\Database\000003.log
+user2\Service Worker\Database\CURRENT
+user2\Service Worker\Database\LOCK
+user2\Service Worker\Database\LOG
+user2\Service Worker\Database\MANIFEST-000001
+user2\Service Worker\ScriptCache\b6c28cea6ed9dfc1_0
+user2\Service Worker\ScriptCache\b6c28cea6ed9dfc1_1
+user2\Service Worker\ScriptCache\index
+user2\Service Worker\ScriptCache\index-dir\temp-index
+user2\Service Worker\ScriptCache\index-dir\the-real-index
+user2\Session Storage\000003.log
+user2\Session Storage\CURRENT
+user2\Session Storage\LOCK
+user2\Session Storage\LOG
+user2\Session Storage\LOG.old
+user2\Session Storage\MANIFEST-000001
+user2\Shared Dictionary\cache\index
+user2\Shared Dictionary\cache\index-dir\the-real-index
+user2\Shared Dictionary\db
+user2\Shared Dictionary\db-journal
+user2\SharedStorage
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\objects\pack\pack-37dae19235fc1bdc2b70d652a29fe8daa45ccaaf.idx
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\objects\pack\pack-37dae19235fc1bdc2b70d652a29fe8daa45ccaaf.pack
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\objects\pack\pack-c974aa409b8a245e60ed46a2a78eba91120f3613.idx
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\objects\pack\pack-c974aa409b8a245e60ed46a2a78eba91120f3613.pack
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\objects\pack\pack-db978a8cfe79604fa660024271de9ce064f83812.idx
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\objects\pack\pack-db978a8cfe79604fa660024271de9ce064f83812.pack
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\objects\pack\pack-f2fce14a999e0e192e71fee391f1d74e2eec62ec.idx
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\objects\pack\pack-f2fce14a999e0e192e71fee391f1d74e2eec62ec.pack
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\refs\cursor\snapshots\head
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\refs\cursor\snapshots\last-registered
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-always-local\Cursor Always Local.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-always-local\Cursor Tab.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-always-local\Filesync.log
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\secondary-index
+user2\snapshots\roots\cursor-e1ae1857\baseline.marker
+user2\snapshots\roots\cursor-e1ae1857\objects\pack\pack-aacb0d079e7777cde9cc28d9e2f2c1965b23f042.idx
+user2\snapshots\roots\cursor-e1ae1857\objects\pack\pack-aacb0d079e7777cde9cc28d9e2f2c1965b23f042.pack
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-commits\Cursor Agent Review.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-mcp\MCP canonical-cache.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-mcp\MCP Logs.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-mcp\MCP snapshot-push.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-retrieval\Cursor Agent Review.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-retrieval\Cursor Git Graph.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-retrieval\Cursor Grep Service.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-retrieval\Cursor Indexing & Retrieval.log
+user2\snapshots\roots\cursor-e1ae1857\objects\pack\pack-c4853cc728507db001f6bfd56fd7dc3e53246cab.idx
+user2\snapshots\roots\cursor-e1ae1857\objects\pack\pack-c4853cc728507db001f6bfd56fd7dc3e53246cab.pack
+user2\snapshots\roots\cursor-e1ae1857\secondary-index-baseline
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\37fc6105-d2b5-41ed-bff2-d40188a1388e\diffs\16fb4451-6b19-4eac-a86a-7d839d0619fb
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-socket\Cursor Socket.log
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\37fc6105-d2b5-41ed-bff2-d40188a1388e\diffs\36bc5e19-f080-4efb-8540-a9d175478ac6
+user3\logs\20260413T123548\window1\exthost\exthost.log
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\37fc6105-d2b5-41ed-bff2-d40188a1388e\files\16fb4451-6b19-4eac-a86a-7d839d0619fb
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\37fc6105-d2b5-41ed-bff2-d40188a1388e\files\36bc5e19-f080-4efb-8540-a9d175478ac6
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\37fc6105-d2b5-41ed-bff2-d40188a1388e\metadata.json
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\3fa25139-70d4-4afb-9f7c-6a486d244572\diffs\3c95d382-3128-4683-92d7-17b9e69b3a87
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\3fa25139-70d4-4afb-9f7c-6a486d244572\files\3c95d382-3128-4683-92d7-17b9e69b3a87
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\3fa25139-70d4-4afb-9f7c-6a486d244572\metadata.json
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\702ed7ee-5a52-47e4-bf76-9cc35afa7e7b\diffs\7b744367-7dbf-4f07-8b19-75b416222dfe
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\702ed7ee-5a52-47e4-bf76-9cc35afa7e7b\files\7b744367-7dbf-4f07-8b19-75b416222dfe
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\702ed7ee-5a52-47e4-bf76-9cc35afa7e7b\metadata.json
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\a1c2e07c-8bd1-4aff-be12-b23097008393\diffs\1f654ccd-c0c3-43be-8a89-a31f01d9263b
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\a1c2e07c-8bd1-4aff-be12-b23097008393\diffs\a8460986-5569-416a-8084-32c6cbf35fb1
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\a1c2e07c-8bd1-4aff-be12-b23097008393\files\a8460986-5569-416a-8084-32c6cbf35fb1
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\a1c2e07c-8bd1-4aff-be12-b23097008393\metadata.json
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\diffs\0f11bd4e-74ce-49ba-b086-a4dbeaf45ab5
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\diffs\2b2dcd4e-622f-418b-b9cf-dabda42b6744
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\diffs\6c1c8a0c-5266-41ee-a9ff-b542564a5fee
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\diffs\6d9fde03-6d2b-4dba-bc58-7cdd25c04223
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\diffs\8e8e2169-2519-4b89-a5a1-8db37b211047
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\diffs\a64b3f71-fde4-4f76-b01b-17e8cbe40a7d
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\files\0f11bd4e-74ce-49ba-b086-a4dbeaf45ab5
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\files\2b2dcd4e-622f-418b-b9cf-dabda42b6744
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\files\6c1c8a0c-5266-41ee-a9ff-b542564a5fee
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\files\6d9fde03-6d2b-4dba-bc58-7cdd25c04223
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\files\8e8e2169-2519-4b89-a5a1-8db37b211047
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\metadata.json
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\ced85e82-bf62-4199-9aad-86a5f04da60f\diffs\101cb816-3967-4d0c-89df-436d7c8f1f82
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\ced85e82-bf62-4199-9aad-86a5f04da60f\diffs\87855a15-7042-426d-a88f-df937320d020
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\ced85e82-bf62-4199-9aad-86a5f04da60f\diffs\d7ac1de2-c853-4911-b029-5826d31d466a
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\ced85e82-bf62-4199-9aad-86a5f04da60f\files\101cb816-3967-4d0c-89df-436d7c8f1f82
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\ced85e82-bf62-4199-9aad-86a5f04da60f\files\d7ac1de2-c853-4911-b029-5826d31d466a
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\ced85e82-bf62-4199-9aad-86a5f04da60f\metadata.json
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\e20a9332-9713-4103-a2a0-88b4c675e7c9\diffs\0979e1b2-1552-47cc-b2c6-4fb979ecfaa7
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\e20a9332-9713-4103-a2a0-88b4c675e7c9\diffs\7462c99f-fcdf-49a5-96c1-4fdd3cb9b058
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\e20a9332-9713-4103-a2a0-88b4c675e7c9\diffs\909eeca4-bb55-494e-ac4d-b1ff242d91d3
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\e20a9332-9713-4103-a2a0-88b4c675e7c9\files\0979e1b2-1552-47cc-b2c6-4fb979ecfaa7
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\e20a9332-9713-4103-a2a0-88b4c675e7c9\files\7462c99f-fcdf-49a5-96c1-4fdd3cb9b058
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\e20a9332-9713-4103-a2a0-88b4c675e7c9\files\909eeca4-bb55-494e-ac4d-b1ff242d91d3
+user3\logs\20260413T123548\window1\exthost\extHostTelemetry.log
+user3\logs\20260413T123548\window1\exthost\output_logging_20260413T123623\1-Cursor Agent.log
+user3\logs\20260413T123548\window1\exthost\output_logging_20260413T123623\2-Cursor IDE Browser Automation.log
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\e20a9332-9713-4103-a2a0-88b4c675e7c9\metadata.json
+user3\logs\20260413T123548\window1\exthost\output_logging_20260413T123623\3-Cursor Resolver Helper.log
+user3\logs\20260413T123548\window1\exthost\output_logging_20260413T124026\1-Cursor Agent.log
+user3\logs\20260413T123548\window1\exthost\output_logging_20260413T124026\2-Cursor IDE Browser Automation.log
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\eb8493f2-3a67-49f3-a495-398ad16b6888\diffs\367a3fab-1374-4091-87c6-a67c9dbf63d4
+user3\logs\20260413T123548\window1\exthost\output_logging_20260413T124026\3-Cursor Resolver Helper.log
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\eb8493f2-3a67-49f3-a495-398ad16b6888\diffs\4c9e32ca-51b1-4853-abfa-39db96ee5b6d
+user3\logs\20260413T123548\window1\exthost\vscode.css-language-features\CSS Language Server.log
+user3\logs\20260413T123548\window1\exthost\vscode.git\Git.log
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\eb8493f2-3a67-49f3-a495-398ad16b6888\diffs\77087a3d-4a2c-4e3d-902e-cc7bde4914b6
+user3\logs\20260413T123548\window1\exthost\vscode.github\GitHub.log
+user3\logs\20260413T123548\window1\exthost\vscode.json-language-features\JSON Language Server.log
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\eb8493f2-3a67-49f3-a495-398ad16b6888\files\367a3fab-1374-4091-87c6-a67c9dbf63d4
+user3\logs\20260413T123548\window1\exthost\vscode.typescript-language-features\TypeScript.log
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\eb8493f2-3a67-49f3-a495-398ad16b6888\files\77087a3d-4a2c-4e3d-902e-cc7bde4914b6
+user3\logs\20260413T123548\window1\network.log
+user3\logs\20260413T123548\window1\notebook.rendering.log
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\eb8493f2-3a67-49f3-a495-398ad16b6888\metadata.json
+user3\logs\20260413T123548\window1\output_20260413T123558\cursor.hooks.workspaceId-1776063951715.log
+user3\logs\20260413T123548\window1\output_20260413T123558\cursorAuthDebug.workspaceId-1776063951715.log
+user3\logs\20260413T123548\window1\output_20260413T123558\tasks.workspaceId-1776063951715.log
+user3\logs\20260413T123548\window1\output_20260413T124019\cursor.hooks.workspaceId-af2ece1507cb769e719a3368209bc893.log
+user3\logs\20260413T123548\window1\output_20260413T124019\cursorAuthDebug.workspaceId-af2ece1507cb769e719a3368209bc893.log
+user3\logs\20260413T123548\window1\output_20260413T124019\tasks.workspaceId-af2ece1507cb769e719a3368209bc893.log
+user2\User\globalStorage\state.vscdb.options.json
+user2\User\globalStorage\storage.json
+user3\logs\20260413T123548\window1\renderer.log
+user2\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\anysphere.cursor-retrieval\embeddable_files.txt
+user2\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\anysphere.cursor-retrieval\high_level_folder_description.txt
+user2\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\state.vscdb
+user2\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\state.vscdb.backup
+user2\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\workspace.json
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\1ca816b9ce16e371_0
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\3c6aec84e622f668_0
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\41b0f11c5f40a20b_0
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\5761116b4594ef88_0
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\a72560fffb961c54_0
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\f271e69955f07b36_0
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\f271e69955f07b36_1
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\fc06254a6f96af5e_0
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\index
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\index-dir\the-real-index
+user2\WebStorage\1\CacheStorage\index.txt
+user2\WebStorage\QuotaManager
+user2\WebStorage\QuotaManager-journal
+user3\Cache\Cache_Data\data_0
+user3\logs\20260413T123548\window1\views.log
+user3\logs\20260413T123548\window1\workbench.mcp.allowlist.log
+user3\logs\20260413T123548\window1\workbench.mcp.files.log
+user3\logs\20260413T123548\window1\workbench.mcp.oauth.log
+user3\machineid
+user3\Network\Cookies
+user3\Network\Cookies-journal
+user3\Network\Network Persistent State
+user3\Network\NetworkDataMigrated
+user3\Network\TransportSecurity
+user3\Network\Trust Tokens
+user3\Network\Trust Tokens-journal
+user3\Preferences
+user3\sentry\queue\queue-v2.json
+user3\sentry\scope_v3.json
+user3\Cache\Cache_Data\data_1
+user3\sentry\session.json
+user3\Shared Dictionary\cache\index
+user3\Shared Dictionary\cache\index-dir\the-real-index
+user3\Shared Dictionary\db
+user3\Shared Dictionary\db-journal
+user3\SharedStorage
+user3\SharedStorage-wal
+user3\snapshots\codebases\2fd87491-8471-4d85-9e65-4c027306a200\objects\pack\pack-0eac5d2daaa9d879353a01cabb74f8041d8c1adf.idx
+user3\snapshots\codebases\2fd87491-8471-4d85-9e65-4c027306a200\objects\pack\pack-0eac5d2daaa9d879353a01cabb74f8041d8c1adf.pack
+user3\snapshots\codebases\2fd87491-8471-4d85-9e65-4c027306a200\objects\pack\pack-27f44a79459a04c159a5497ca5df0d0c24c886c3.idx
+user3\snapshots\codebases\2fd87491-8471-4d85-9e65-4c027306a200\objects\pack\pack-27f44a79459a04c159a5497ca5df0d0c24c886c3.pack
+user3\snapshots\codebases\2fd87491-8471-4d85-9e65-4c027306a200\objects\pack\pack-3c64dc31679f788caaa557e556980e2611811b24.idx
+user3\snapshots\codebases\2fd87491-8471-4d85-9e65-4c027306a200\objects\pack\pack-3c64dc31679f788caaa557e556980e2611811b24.pack
+user3\snapshots\codebases\2fd87491-8471-4d85-9e65-4c027306a200\objects\pack\pack-62058f258ecc3ffc5c31b51b4e07fc2f067011a7.idx
+user3\snapshots\codebases\2fd87491-8471-4d85-9e65-4c027306a200\objects\pack\pack-62058f258ecc3ffc5c31b51b4e07fc2f067011a7.pack
+user3\snapshots\codebases\2fd87491-8471-4d85-9e65-4c027306a200\refs\cursor\snapshots\head
+user3\snapshots\codebases\2fd87491-8471-4d85-9e65-4c027306a200\refs\cursor\snapshots\last-registered
+user3\snapshots\codebases\2fd87491-8471-4d85-9e65-4c027306a200\secondary-index
+user3\snapshots\roots\cursor-e1ae1857\baseline.marker
+user3\snapshots\roots\cursor-e1ae1857\objects\pack\pack-0452233dd07c6b8b1a3f8338b52cfece5e8d3e23.idx
+user3\snapshots\roots\cursor-e1ae1857\objects\pack\pack-0452233dd07c6b8b1a3f8338b52cfece5e8d3e23.pack
+user3\Cache\Cache_Data\data_2
+user3\snapshots\roots\cursor-e1ae1857\objects\pack\pack-648f7480578dbe762139fb526d6f8fa089d91939.idx
+user3\snapshots\roots\cursor-e1ae1857\objects\pack\pack-648f7480578dbe762139fb526d6f8fa089d91939.pack
+user3\snapshots\roots\cursor-e1ae1857\objects\pack\pack-846b7254f8095e91a302d56aaa5e6baf573b2498.idx
+user3\snapshots\roots\cursor-e1ae1857\objects\pack\pack-846b7254f8095e91a302d56aaa5e6baf573b2498.pack
+user3\Cache\Cache_Data\f_000001
+user3\Cache\Cache_Data\index
+user3\Cache\No_Vary_Search\journal.baj
+user3\Cache\No_Vary_Search\snapshot.baf
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\01970928baf52e76_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\134a2e2656ba96c8_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\1d3db176bb496649_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\5cfe24457825e09a_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\7824660dcea467ed_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\7f731815420c0fef_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\7fa39e7748c37515_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\822951575f4f6d64_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\86d9ea6152934847_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\95391d85065bd980_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\983a2ee65c5ae4bb_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\a7b7a65832e4f422_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\c06da89f9ccd7d9b_0
+user3\snapshots\roots\cursor-e1ae1857\objects\pack\pack-a6858a138b6dea903279e78239b97fd286fa4f7a.idx
+user3\snapshots\roots\cursor-e1ae1857\objects\pack\pack-a6858a138b6dea903279e78239b97fd286fa4f7a.pack
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\cc973b56a074d46e_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\index
+user3\snapshots\roots\cursor-e1ae1857\objects\pack\pack-b278b7614452022769b251fa76dd6f9e47acec65.idx
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\index-dir\temp-index
+user3\snapshots\roots\cursor-e1ae1857\objects\pack\pack-b278b7614452022769b251fa76dd6f9e47acec65.pack
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\index-dir\the-real-index
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\wasm\index
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\wasm\index-dir\the-real-index
+user3\snapshots\roots\cursor-e1ae1857\objects\pack\pack-fc50eac6aee7ddbcfdc9412cfd4205a4ffbe11b1.idx
+user3\snapshots\roots\cursor-e1ae1857\objects\pack\pack-fc50eac6aee7ddbcfdc9412cfd4205a4ffbe11b1.pack
+user3\CachedProfilesData\__default__profile__\extensions.builtin.cache
+user3\snapshots\roots\cursor-e1ae1857\secondary-index-baseline
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\0702e968-3063-4fd6-82dc-c4db9a39f634
+user3\CachedProfilesData\__default__profile__\extensions.user.cache
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\09dd8ee6-552d-45c7-8c6c-c226590f4ec1
+user3\Code Cache\js\index
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\0efafd51-682d-4e92-8565-405e303205a2
+user3\Code Cache\js\index-dir\the-real-index
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\13314be6-2635-4a03-a6bf-4ee3d40792b6
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\14d31c3e-3ad6-44c5-af5a-d9b5d2200ea4
+user3\Code Cache\wasm\index
+user3\Code Cache\wasm\index-dir\the-real-index
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\1e2c992f-253a-46da-85fc-dfe0ca58c9f8
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\1ee1e96f-8f55-4d01-8458-8278338111f4
+user3\Crashpad\metadata
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\3673c533-dfe7-45d0-9cef-aa6bc9d8b2a1
+user3\Crashpad\settings.dat
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\42635e32-76c0-442e-8252-ee274f062988
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\55096341-72ec-4b3e-b444-5c9a72a079d5
+user3\DawnGraphiteCache\data_0
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\714c216a-913e-4348-9695-7a1f1c1cefec
+user3\DawnGraphiteCache\data_1
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\7456ce54-69a8-4fe8-95e3-d5c25fb83107
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\943a62bc-ac26-48ae-aacc-2314c73260dd
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\9f095612-e8fa-4979-ac56-bf4bf9ba6e4c
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\ad4d4fea-adab-4753-895b-97bfb772e703
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\c1d79528-09ec-4071-9e76-d4b82264888d
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\c8d26006-13d6-48d8-9761-54ec1b0a0ed0
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\cac698c3-4338-4f04-b789-5bfaff210e97
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\d67292db-f603-4fde-a119-dd70055c2a3a
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\da6fab44-8e5f-4143-8b11-f867304d26e9
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\dad4ac46-6490-403c-bcf3-0ae780d5446a
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\eb70dbc9-8111-4b1d-ac95-d298af37d378
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\ec621c0b-b68e-4f2c-9758-d5b01f325a3b
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\f25a199d-f061-48af-bde3-15abc25851c1
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\fc661d6f-11b8-4e42-9689-b6da4ca5763f
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\0702e968-3063-4fd6-82dc-c4db9a39f634
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\09dd8ee6-552d-45c7-8c6c-c226590f4ec1
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\0efafd51-682d-4e92-8565-405e303205a2
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\13314be6-2635-4a03-a6bf-4ee3d40792b6
+user3\DawnGraphiteCache\data_2
+user3\DawnGraphiteCache\data_3
+user3\DawnGraphiteCache\index
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\14d31c3e-3ad6-44c5-af5a-d9b5d2200ea4
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\42635e32-76c0-442e-8252-ee274f062988
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\55096341-72ec-4b3e-b444-5c9a72a079d5
+user3\DawnWebGPUCache\data_0
+user3\DawnWebGPUCache\data_1
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\7456ce54-69a8-4fe8-95e3-d5c25fb83107
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\943a62bc-ac26-48ae-aacc-2314c73260dd
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\ad4d4fea-adab-4753-895b-97bfb772e703
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\c1d79528-09ec-4071-9e76-d4b82264888d
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\c8d26006-13d6-48d8-9761-54ec1b0a0ed0
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\cac698c3-4338-4f04-b789-5bfaff210e97
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\da6fab44-8e5f-4143-8b11-f867304d26e9
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\dad4ac46-6490-403c-bcf3-0ae780d5446a
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\eb70dbc9-8111-4b1d-ac95-d298af37d378
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\f25a199d-f061-48af-bde3-15abc25851c1
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\metadata.json
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\92df14eb-922e-4a2d-bb2d-8d4e9b6c63d7\diffs\50b22d08-11fc-4b3d-a6f6-4274d9cd0e59
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\92df14eb-922e-4a2d-bb2d-8d4e9b6c63d7\diffs\565065a4-cea7-4cb2-87e5-37b1c176384b
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\92df14eb-922e-4a2d-bb2d-8d4e9b6c63d7\diffs\6a948b30-3c86-457e-a634-681c76836260
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\92df14eb-922e-4a2d-bb2d-8d4e9b6c63d7\diffs\8d3a3194-2e3a-4680-98ca-083c9837c0a6
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\92df14eb-922e-4a2d-bb2d-8d4e9b6c63d7\files\50b22d08-11fc-4b3d-a6f6-4274d9cd0e59
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\92df14eb-922e-4a2d-bb2d-8d4e9b6c63d7\files\565065a4-cea7-4cb2-87e5-37b1c176384b
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\92df14eb-922e-4a2d-bb2d-8d4e9b6c63d7\files\6a948b30-3c86-457e-a634-681c76836260
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\92df14eb-922e-4a2d-bb2d-8d4e9b6c63d7\files\8d3a3194-2e3a-4680-98ca-083c9837c0a6
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\92df14eb-922e-4a2d-bb2d-8d4e9b6c63d7\metadata.json
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\1409bd1b-41c4-49a6-a938-7dfdc0880356
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\26492f5f-6650-4b4e-8620-823cc10040e9
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\36b76962-ba93-4105-a090-bd3d6ecacf36
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\40aa8c3e-810d-4466-83a2-b7e67d71c5eb
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\6835e285-56e0-419d-b726-3b9a10dc3f93
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\772acc7e-d39e-403a-963e-ce9903e5b726
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\7da03583-42ab-428b-a64b-bd0b99ddd46d
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\91fbbd8e-677f-4e30-8f8e-3c5f413dc238
+user3\DawnWebGPUCache\data_2
+user3\DawnWebGPUCache\data_3
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\92c572c3-a77f-45e0-a5b5-becfcec365d0
+user3\DawnWebGPUCache\index
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\a67d1d00-4b1a-433c-9c9a-dc607653b0ce
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\e70962e8-cba3-41db-88f3-cdd18cf000d5
+user3\DIPS
+user3\DIPS-wal
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\1409bd1b-41c4-49a6-a938-7dfdc0880356
+user3\GPUCache\data_0
+user3\GPUCache\data_1
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\26492f5f-6650-4b4e-8620-823cc10040e9
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\36b76962-ba93-4105-a090-bd3d6ecacf36
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\40aa8c3e-810d-4466-83a2-b7e67d71c5eb
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\6835e285-56e0-419d-b726-3b9a10dc3f93
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\772acc7e-d39e-403a-963e-ce9903e5b726
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\7da03583-42ab-428b-a64b-bd0b99ddd46d
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\91fbbd8e-677f-4e30-8f8e-3c5f413dc238
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\92c572c3-a77f-45e0-a5b5-becfcec365d0
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\a67d1d00-4b1a-433c-9c9a-dc607653b0ce
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\e70962e8-cba3-41db-88f3-cdd18cf000d5
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\metadata.json
+user3\User\globalStorage\state.vscdb-shm
+user3\GPUCache\data_2
+user3\User\globalStorage\storage.json
+user3\User\workspaceStorage\1776063951715\state.vscdb
+user3\User\workspaceStorage\1776063951715\state.vscdb-shm
+user3\GPUCache\index
+user3\User\workspaceStorage\1776063951715\state.vscdb-wal
+user3\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\anysphere.cursor-retrieval\embeddable_files.txt
+user3\languagepacks.json
+backend\app.py
+backend\config.py
+user3\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\anysphere.cursor-retrieval\high_level_folder_description.txt
+backend\requirements.txt
+backend\routes\ai.py
+user3\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\state.vscdb
+backend\routes\auth.py
+user3\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\state.vscdb-shm
+backend\routes\cart.py
+backend\routes\jewelry.py
+user3\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\state.vscdb-wal
+backend\routes\upload.py
+backend\run_backend.bat
+backend\sql\jewelry_delete_examples.sql
+frontend\.gitignore
+frontend\package.json
+frontend\public\favicon.ico
+frontend\public\index.html
+frontend\public\manifest.json
+frontend\public\robots.txt
+frontend\README.md
+frontend\src\App.css
+frontend\src\App.js
+frontend\src\App.test.js
+frontend\src\components\FaceUploadCard.css
+frontend\src\components\FaceUploadCard.js
+frontend\src\components\Layout.css
+frontend\src\components\Layout.js
+frontend\src\components\Navbar.css
+frontend\src\components\Navbar.js
+frontend\src\context\AuthContext.js
+frontend\src\context\CartContext.js
+frontend\src\index.css
+frontend\src\index.js
+frontend\src\pages\Cart.css
+frontend\src\pages\Cart.js
+frontend\src\pages\Dashboard.js
+frontend\src\pages\Home.css
+frontend\src\pages\Home.js
+frontend\src\pages\Jewelry.css
+frontend\src\pages\Jewelry.js
+frontend\src\pages\Login.js
+frontend\src\pages\NotFound.js
+frontend\src\pages\PageShell.css
+frontend\src\pages\Profile.css
+frontend\src\pages\Profile.js
+frontend\src\pages\Recommendations.js
+frontend\src\pages\Signup.js
+frontend\src\pages\UploadImage.css
+frontend\src\pages\UploadImage.js
+frontend\src\pages\VirtualTryOn.css
+frontend\src\pages\VirtualTryOn.js
+frontend\src\reportWebVitals.js
+frontend\src\services\aiApi.js
+frontend\src\services\api.js
+frontend\src\services\auth.js
+frontend\src\services\cartStorage.js
+frontend\src\services\jewelryApi.js
+frontend\src\services\uploadApi.js
+frontend\src\setupTests.js
+frontend\src\styles\theme.css
+user3\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\workspace.json
+user1\Local Storage\leveldb\MANIFEST-000001
+user1\Local Storage\leveldb\LOG
+user1\Local Storage\leveldb\LOCK
+user1\Local Storage\leveldb\CURRENT
+user1\Local Storage\leveldb\000003.log
+user1\Local State
+user1\languagepacks.json
+user1\Cache\Cache_Data\data_0
+user1\Cache\Cache_Data\index
+user1\Cache\Cache_Data\data_3
+postman_jewelry_seed.json
+user1\Cache\Cache_Data\data_1
+user1\Cache\Cache_Data\data_2
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-agent-exec\Cursor Agent Exec.log
+user1\logs\20260409T133556\userDataSync.log
+user1\logs\20260409T133556\sharedprocess.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-agent-exec\Mcp FileSystem Writer.log
+user1\logs\20260409T133556\telemetry.log
+user1\logs\20260409T133556\terminal.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-mcp\MCP canonical-cache.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-mcp\MCP Logs.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-mcp\MCP snapshot-push.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-always-local\Cursor Always Local.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-always-local\Cursor Tab.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-always-local\Filesync.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-retrieval\Cursor Agent Review.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-retrieval\Cursor Git Graph.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-retrieval\Cursor Grep Service.log
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-retrieval\Cursor Indexing & Retrieval.log
+user1\languagepacks.json
+user1\Local State
+user1\Local Storage\leveldb\000003.log
+user1\Local Storage\leveldb\CURRENT
+user1\Local Storage\leveldb\LOCK
+user1\Local Storage\leveldb\LOG
+user1\Local Storage\leveldb\MANIFEST-000001
+user1\logs\20260409T133556\editSessions.log
+user1\logs\20260409T133556\main.log
+user1\logs\20260409T133556\network-shared.log
+user1\logs\20260409T133556\ptyhost.log
+user1\logs\20260409T133556\remoteTunnelService.log
+user1\Cache\Cache_Data\data_0
+user1\Cache\Cache_Data\data_1
+user1\Cache\Cache_Data\data_2
+user1\Cache\Cache_Data\data_3
+user1\Cache\Cache_Data\index
+user1\Cache\No_Vary_Search\journal.baj
+user1\Cache\No_Vary_Search\snapshot.baf
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\134a2e2656ba96c8_0
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\1d3db176bb496649_0
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\5cfe24457825e09a_0
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\7824660dcea467ed_0
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\7b2cbd82ea184a5f_0
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\7f731815420c0fef_0
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\86d9ea6152934847_0
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\d915681eaa3f97d1_0
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\index
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\index-dir\the-real-index
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\wasm\index
+user1\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\wasm\index-dir\the-real-index
+user1\CachedProfilesData\__default__profile__\extensions.builtin.cache
+user1\CachedProfilesData\__default__profile__\extensions.user.cache
+user1\Code Cache\js\index
+user1\Code Cache\js\index-dir\the-real-index
+user1\Code Cache\wasm\index
+user1\Code Cache\wasm\index-dir\the-real-index
+user1\logs\20260409T133556\window1\exthost\anysphere.cursor-socket\Cursor Socket.log
+user1\logs\20260409T133556\window1\exthost\exthost.log
+user1\logs\20260409T133556\window1\exthost\extHostTelemetry.log
+user1\logs\20260409T133556\window1\exthost\output_logging_20260409T133621\1-Cursor Plugins.log
+user1\Crashpad\settings.dat
+user1\logs\20260409T133556\window1\exthost\output_logging_20260409T133621\2-Cursor IDE Browser Automation.log
+user1\DawnGraphiteCache\data_0
+user1\logs\20260409T133556\window1\exthost\output_logging_20260409T133621\3-Cursor Resolver.log
+user1\DawnGraphiteCache\data_1
+user1\logs\20260409T133556\window1\exthost\vscode.git\Git.log
+user1\logs\20260409T133556\window1\exthost\vscode.github\GitHub.log
+user1\DawnGraphiteCache\data_2
+user1\DawnGraphiteCache\data_3
+user1\logs\20260409T133556\window1\network.log
+user1\logs\20260409T133556\window1\notebook.rendering.log
+user1\DawnGraphiteCache\index
+user1\logs\20260409T133556\window1\output_20260409T133611\cursor.hooks.log
+user1\logs\20260409T133556\window1\output_20260409T133611\cursorAuthDebug.log
+user1\logs\20260409T133556\window1\output_20260409T133611\tasks.log
+user1\logs\20260409T133556\window1\output_20260409T134616\cursor.hooks.log
+user1\DawnWebGPUCache\data_0
+user1\logs\20260409T133556\window1\output_20260409T134616\cursorAuthDebug.log
+user1\logs\20260409T133556\window1\output_20260409T134616\tasks.log
+user1\DawnWebGPUCache\data_1
+user1\logs\20260409T133556\window1\renderer.log
+user1\logs\20260409T133556\window1\views.log
+user1\DawnWebGPUCache\data_2
+user1\logs\20260409T133556\window1\workbench.mcp.allowlist.log
+user1\logs\20260409T133556\window1\workbench.mcp.files.log
+user1\logs\20260409T133556\window1\workbench.mcp.oauth.log
+user1\DawnWebGPUCache\data_3
+user1\DawnWebGPUCache\index
+user1\machineid
+user1\Network\Cookies
+user1\DIPS
+user1\Network\Cookies-journal
+user1\Network\Network Persistent State
+user1\GPUCache\data_0
+user1\Network\NetworkDataMigrated
+user1\Network\Trust Tokens
+user1\GPUCache\data_1
+user1\Network\Trust Tokens-journal
+user1\Preferences
+user1\sentry\queue\queue-v2.json
+user1\GPUCache\data_2
+user1\sentry\scope_v3.json
+user1\Session Storage\000003.log
+user1\Session Storage\CURRENT
+user1\Session Storage\LOCK
+user1\Session Storage\LOG
+user1\Session Storage\MANIFEST-000001
+user1\Shared Dictionary\cache\index
+user1\Shared Dictionary\cache\index-dir\the-real-index
+user1\GPUCache\data_3
+user1\GPUCache\index
+user1\Shared Dictionary\db
+user1\Shared Dictionary\db-journal
+user1\SharedStorage
+backend\app.py
+user1\User\globalStorage\state.vscdb
+backend\config.py
+backend\requirements.txt
+backend\routes\ai.py
+backend\routes\auth.py
+backend\routes\cart.py
+backend\routes\jewelry.py
+backend\routes\upload.py
+user1\User\globalStorage\state.vscdb.backup
+backend\run_backend.bat
+backend\sql\jewelry_delete_examples.sql
+user1\User\globalStorage\state.vscdb.options.json
+frontend\.gitignore
+user1\User\globalStorage\storage.json
+frontend\package.json
+frontend\public\favicon.ico
+frontend\public\index.html
+frontend\public\manifest.json
+user1\User\workspaceStorage\1775721959356\state.vscdb
+frontend\public\robots.txt
+user1\User\workspaceStorage\1775721959356\state.vscdb.backup
+frontend\README.md
+frontend\src\App.css
+frontend\src\App.js
+frontend\src\App.test.js
+frontend\src\components\FaceUploadCard.css
+user1\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\state.vscdb
+frontend\src\components\FaceUploadCard.js
+frontend\src\components\Layout.css
+user1\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\state.vscdb.backup
+frontend\src\components\Layout.js
+frontend\src\components\Navbar.css
+user1\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\workspace.json
+frontend\src\components\Navbar.js
+frontend\src\context\AuthContext.js
+frontend\src\context\CartContext.js
+frontend\src\index.css
+frontend\src\index.js
+frontend\src\pages\Cart.css
+frontend\src\pages\Cart.js
+user2\Cache\Cache_Data\data_0
+frontend\src\pages\Dashboard.js
+user2\Cache\Cache_Data\data_1
+frontend\src\pages\Home.css
+frontend\src\pages\Home.js
+frontend\src\pages\Jewelry.css
+user2\Cache\Cache_Data\data_2
+frontend\src\pages\Jewelry.js
+frontend\src\pages\Login.js
+frontend\src\pages\NotFound.js
+frontend\src\pages\PageShell.css
+frontend\src\pages\Profile.css
+frontend\src\pages\Profile.js
+frontend\src\pages\Recommendations.js
+frontend\src\pages\Signup.js
+frontend\src\pages\UploadImage.css
+frontend\src\pages\UploadImage.js
+user2\Cache\Cache_Data\f_000004
+frontend\src\pages\VirtualTryOn.css
+frontend\src\pages\VirtualTryOn.js
+frontend\src\reportWebVitals.js
+frontend\src\services\aiApi.js
+frontend\src\services\api.js
+frontend\src\services\auth.js
+frontend\src\services\cartStorage.js
+frontend\src\services\jewelryApi.js
+frontend\src\services\uploadApi.js
+user2\Cache\Cache_Data\index
+frontend\src\setupTests.js
+frontend\src\styles\theme.css
+user2\Cache\No_Vary_Search\journal.baj
+user2\Cache\No_Vary_Search\snapshot.baf
+postman_jewelry_seed.json
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\01970928baf52e76_0
+user3\GPUCache\data_0
+user3\GPUCache\data_1
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\081e26f633e137b8_0
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\134a2e2656ba96c8_0
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\1d3db176bb496649_0
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\25e742f77875a39e_0
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\5cfe24457825e09a_0
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\7824660dcea467ed_0
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\7f731815420c0fef_0
+user3\GPUCache\data_2
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\822951575f4f6d64_0
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\86d9ea6152934847_0
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\95391d85065bd980_0
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\a7b7a65832e4f422_0
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\b4a306f37370d62f_0
+user3\GPUCache\index
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\cc973b56a074d46e_0
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\index
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\js\index-dir\the-real-index
+user3\languagepacks.json
+user3\Local State
+user3\Local Storage\leveldb\000003.log
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\wasm\index
+user2\CachedData\a80ff7dfcaa45d7750f6e30be457261379c29b00\chrome\wasm\index-dir\the-real-index
+user3\Local Storage\leveldb\CURRENT
+user3\Local Storage\leveldb\LOCK
+user3\Local Storage\leveldb\LOG
+user3\Local Storage\leveldb\MANIFEST-000001
+user3\logs\20260413T123548\editSessions.log
+user3\logs\20260413T123548\main.log
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\01970928baf52e76_0
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\134a2e2656ba96c8_0
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\1d3db176bb496649_0
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\3a1430c69a0647d3_0
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\5cfe24457825e09a_0
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\7824660dcea467ed_0
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\7f731815420c0fef_0
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\822951575f4f6d64_0
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\86d9ea6152934847_0
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\95391d85065bd980_0
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\a7b7a65832e4f422_0
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\b664b55198985a95_0
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\cc973b56a074d46e_0
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\d915681eaa3f97d1_0
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\index
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\index-dir\temp-index
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\js\index-dir\the-real-index
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\wasm\index
+user2\CachedData\c6285feaba0ad62603f7c22e72f0a170dc8415a0\chrome\wasm\index-dir\the-real-index
+user3\logs\20260413T123548\network-shared.log
+user3\logs\20260413T123548\ptyhost.log
+user3\logs\20260413T123548\remoteTunnelService.log
+user3\logs\20260413T123548\sharedprocess.log
+user2\CachedProfilesData\__default__profile__\extensions.builtin.cache
+user2\CachedProfilesData\__default__profile__\extensions.user.cache
+user2\Code Cache\js\index
+user2\Code Cache\js\index-dir\the-real-index
+user2\Code Cache\wasm\index
+user2\Code Cache\wasm\index-dir\the-real-index
+user2\Crashpad\settings.dat
+user2\DawnGraphiteCache\data_0
+user2\DawnGraphiteCache\data_1
+user2\DawnGraphiteCache\data_2
+user3\logs\20260413T123548\telemetry.log
+user3\logs\20260413T123548\terminal.log
+user3\logs\20260413T123548\userDataSync.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-agent-exec\Cursor Agent Exec.log
+user2\DawnGraphiteCache\data_3
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-agent-exec\Cursor Plugins.log
+user2\DawnGraphiteCache\index
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-agent-exec\Mcp FileSystem Writer.log
+user2\DawnWebGPUCache\data_0
+user2\DawnWebGPUCache\data_1
+user2\DawnWebGPUCache\data_2
+user2\DawnWebGPUCache\data_3
+user2\DawnWebGPUCache\index
+user2\DIPS
+user2\GPUCache\data_0
+user2\GPUCache\data_1
+user2\GPUCache\data_2
+user2\GPUCache\index
+user2\languagepacks.json
+user2\Local State
+user2\Local Storage\leveldb\000003.log
+user2\Local Storage\leveldb\CURRENT
+user2\Local Storage\leveldb\LOCK
+user2\Local Storage\leveldb\LOG
+user2\Local Storage\leveldb\LOG.old
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-always-local\Cursor Always Local.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-always-local\Cursor Tab.log
+user2\Local Storage\leveldb\MANIFEST-000001
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-always-local\Filesync.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-commits\Cursor Agent Review.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-mcp\MCP canonical-cache.log
+user2\logs\20260409T133326\editSessions.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-mcp\MCP Logs.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-mcp\MCP snapshot-push.log
+user2\logs\20260409T133326\main.log
+user2\logs\20260409T133326\network-shared.log
+user2\logs\20260409T133326\ptyhost.log
+user2\logs\20260409T133326\remoteTunnelService.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-retrieval\Cursor Agent Review.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-retrieval\Cursor Git Graph.log
+user2\logs\20260409T133326\sharedprocess.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-retrieval\Cursor Grep Service.log
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-retrieval\Cursor Indexing & Retrieval.log
+user2\logs\20260409T133326\telemetry.log
+user2\logs\20260409T133326\terminal.log
+user2\logs\20260409T133326\userDataSync.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-agent-exec\Cursor Agent Exec.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-agent-exec\Mcp FileSystem Writer.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-always-local\Cursor Always Local.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-always-local\Cursor Tab.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-always-local\Filesync.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-mcp\MCP canonical-cache.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-mcp\MCP Logs.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-mcp\MCP snapshot-push.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-retrieval\Cursor Agent Review.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-retrieval\Cursor Git Graph.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-retrieval\Cursor Grep Service.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-retrieval\Cursor Indexing & Retrieval.log
+user2\logs\20260409T133326\window1\exthost\anysphere.cursor-socket\Cursor Socket.log
+user2\logs\20260409T133326\window1\exthost\exthost.log
+user2\logs\20260409T133326\window1\exthost\extHostTelemetry.log
+user2\logs\20260409T133326\window1\exthost\output_logging_20260409T133446\1-Cursor Plugins.log
+user2\logs\20260409T133326\window1\exthost\output_logging_20260409T133446\2-Cursor IDE Browser Automation.log
+user2\logs\20260409T133326\window1\exthost\output_logging_20260409T133446\3-Cursor Resolver.log
+user2\logs\20260409T133326\window1\exthost\vscode.git\Git.log
+user2\logs\20260409T133326\window1\exthost\vscode.github\GitHub.log
+user2\logs\20260409T133326\window1\network.log
+user2\logs\20260409T133326\window1\notebook.rendering.log
+user2\logs\20260409T133326\window1\output_20260409T133347\cursor.hooks.log
+user2\logs\20260409T133326\window1\output_20260409T133347\cursorAuthDebug.log
+user2\logs\20260409T133326\window1\output_20260409T133347\tasks.log
+user2\logs\20260409T133326\window1\renderer.log
+user2\logs\20260409T133326\window1\views.log
+user2\logs\20260409T133326\window1\workbench.mcp.allowlist.log
+user2\logs\20260409T133326\window1\workbench.mcp.files.log
+user2\logs\20260409T133326\window1\workbench.mcp.oauth.log
+user2\logs\20260409T140321\editSessions.log
+user2\logs\20260409T140321\main.log
+user2\logs\20260409T140321\network-shared.log
+user2\logs\20260409T140321\ptyhost.log
+user2\logs\20260409T140321\remoteTunnelService.log
+user2\logs\20260409T140321\sharedprocess.log
+user2\logs\20260409T140321\telemetry.log
+user2\logs\20260409T140321\terminal.log
+user2\logs\20260409T140321\userDataSync.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-agent-exec\Cursor Agent Exec.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-agent-exec\Mcp FileSystem Writer.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-always-local\Cursor Always Local.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-always-local\Cursor Tab.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-always-local\Filesync.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-commits\Cursor Agent Review.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-mcp\MCP canonical-cache.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-mcp\MCP Logs.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-mcp\MCP snapshot-push.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-retrieval\Cursor Agent Review.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-retrieval\Cursor Git Graph.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-retrieval\Cursor Grep Service.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-retrieval\Cursor Indexing & Retrieval.log
+user2\logs\20260409T140321\window1\exthost\anysphere.cursor-socket\Cursor Socket.log
+user2\logs\20260409T140321\window1\exthost\exthost.log
+user2\logs\20260409T140321\window1\exthost\extHostTelemetry.log
+user2\logs\20260409T140321\window1\exthost\output_logging_20260409T140355\1-Cursor IDE Browser Automation.log
+user2\logs\20260409T140321\window1\exthost\output_logging_20260409T140355\1-Cursor Plugins.log
+user2\logs\20260409T140321\window1\exthost\output_logging_20260409T140355\1-Cursor Resolver.log
+user2\logs\20260409T140321\window1\exthost\output_logging_20260409T140613\1-Cursor IDE Browser Automation.log
+user2\logs\20260409T140321\window1\exthost\output_logging_20260409T140613\1-Cursor Plugins.log
+user2\logs\20260409T140321\window1\exthost\output_logging_20260409T140613\1-Cursor Resolver.log
+user2\logs\20260409T140321\window1\exthost\vscode.css-language-features\CSS Language Server.log
+user2\logs\20260409T140321\window1\exthost\vscode.git\Git.log
+user2\logs\20260409T140321\window1\exthost\vscode.github\GitHub.log
+user2\logs\20260409T140321\window1\exthost\vscode.json-language-features\JSON Language Server.log
+user2\logs\20260409T140321\window1\exthost\vscode.typescript-language-features\TypeScript.log
+user2\logs\20260409T140321\window1\network.log
+user2\logs\20260409T140321\window1\notebook.rendering.log
+user2\logs\20260409T140321\window1\output_20260409T140328\cursor.hooks.log
+user2\logs\20260409T140321\window1\output_20260409T140328\cursorAuthDebug.log
+user2\logs\20260409T140321\window1\output_20260409T140328\tasks.log
+user2\logs\20260409T140321\window1\output_20260409T140607\cursor.hooks.log
+user2\logs\20260409T140321\window1\output_20260409T140607\cursorAuthDebug.log
+user2\logs\20260409T140321\window1\output_20260409T140607\tasks.log
+user2\logs\20260409T140321\window1\renderer.log
+user2\logs\20260409T140321\window1\views.log
+user2\logs\20260409T140321\window1\workbench.mcp.allowlist.log
+user2\logs\20260409T140321\window1\workbench.mcp.files.log
+user2\logs\20260409T140321\window1\workbench.mcp.oauth.log
+user2\logs\20260411T155931\editSessions.log
+user2\logs\20260411T155931\main.log
+user2\logs\20260411T155931\network-shared.log
+user2\logs\20260411T155931\ptyhost.log
+user2\logs\20260411T155931\remoteTunnelService.log
+user2\logs\20260411T155931\sharedprocess.log
+user2\logs\20260411T155931\telemetry.log
+user2\logs\20260411T155931\terminal.log
+user2\logs\20260411T155931\userDataSync.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-agent-exec\Cursor Agent Exec.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-agent-exec\Cursor Plugins.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-agent-exec\Mcp FileSystem Writer.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-always-local\Cursor Always Local.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-always-local\Cursor Tab.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-always-local\Filesync.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-commits\Cursor Agent Review.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-mcp\MCP canonical-cache.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-mcp\MCP Logs.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-mcp\MCP snapshot-push.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-retrieval\Cursor Agent Review.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-retrieval\Cursor Git Graph.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-retrieval\Cursor Grep Service.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-retrieval\Cursor Indexing & Retrieval.log
+user2\logs\20260411T155931\window1\exthost\anysphere.cursor-socket\Cursor Socket.log
+user2\logs\20260411T155931\window1\exthost\exthost.log
+user2\logs\20260411T155931\window1\exthost\extHostTelemetry.log
+user2\logs\20260411T155931\window1\exthost\output_logging_20260411T160050\1-Cursor Agent.log
+user2\logs\20260411T155931\window1\exthost\output_logging_20260411T160050\2-Cursor IDE Browser Automation.log
+user2\logs\20260411T155931\window1\exthost\output_logging_20260411T160050\3-Cursor Resolver Helper.log
+user2\logs\20260411T155931\window1\exthost\vscode.css-language-features\CSS Language Server.log
+user2\logs\20260411T155931\window1\exthost\vscode.git\Git.log
+user2\logs\20260411T155931\window1\exthost\vscode.github\GitHub.log
+user2\logs\20260411T155931\window1\exthost\vscode.json-language-features\JSON Language Server.log
+user2\logs\20260411T155931\window1\exthost\vscode.typescript-language-features\TypeScript.log
+user2\logs\20260411T155931\window1\network.log
+user2\logs\20260411T155931\window1\notebook.rendering.log
+user2\logs\20260411T155931\window1\output_20260411T155954\cursor.hooks.workspaceId-af2ece1507cb769e719a3368209bc893.log
+user2\logs\20260411T155931\window1\output_20260411T155954\cursorAuthDebug.workspaceId-af2ece1507cb769e719a3368209bc893.log
+user2\logs\20260411T155931\window1\output_20260411T155954\tasks.workspaceId-af2ece1507cb769e719a3368209bc893.log
+user2\logs\20260411T155931\window1\renderer.log
+user2\logs\20260411T155931\window1\views.log
+user2\logs\20260411T155931\window1\workbench.mcp.allowlist.log
+user2\logs\20260411T155931\window1\workbench.mcp.files.log
+user2\logs\20260411T155931\window1\workbench.mcp.oauth.log
+user2\machineid
+user2\Network\Cookies
+user2\Network\Cookies-journal
+user2\Network\Network Persistent State
+user2\Network\NetworkDataMigrated
+user2\Network\TransportSecurity
+user2\Network\Trust Tokens
+user2\Network\Trust Tokens-journal
+user2\Partitions\cursor-browser\Cache\Cache_Data\data_0
+user2\Partitions\cursor-browser\Cache\Cache_Data\data_1
+user2\Partitions\cursor-browser\Cache\Cache_Data\data_2
+user2\Partitions\cursor-browser\Cache\Cache_Data\f_000001
+user2\Partitions\cursor-browser\Cache\Cache_Data\f_000002
+user2\Partitions\cursor-browser\Cache\Cache_Data\f_000003
+user2\Partitions\cursor-browser\Cache\Cache_Data\index
+user2\Partitions\cursor-browser\Cache\No_Vary_Search\journal.baj
+user2\Partitions\cursor-browser\Cache\No_Vary_Search\snapshot.baf
+user2\Partitions\cursor-browser\Code Cache\js\3800f602078d09b2_0
+user2\Partitions\cursor-browser\Code Cache\js\3e907d8c975efc82_0
+user2\Partitions\cursor-browser\Code Cache\js\5b7a72770de62b1d_0
+user2\Partitions\cursor-browser\Code Cache\js\638f48b9844ca3c3_0
+user2\Partitions\cursor-browser\Code Cache\js\8bcead2de3b64302_0
+user2\Partitions\cursor-browser\Code Cache\js\8f37bf8e206279c7_0
+user2\Partitions\cursor-browser\Code Cache\js\b4f8b94f728096a8_0
+user2\Partitions\cursor-browser\Code Cache\js\baaeb1687a6b4b13_0
+user2\Partitions\cursor-browser\Code Cache\js\c588fd87c13c2d3e_0
+user2\Partitions\cursor-browser\Code Cache\js\cde517ea06d6e729_0
+user2\Partitions\cursor-browser\Code Cache\js\de17c1083fe3eead_0
+user2\Partitions\cursor-browser\Code Cache\js\index
+user2\Partitions\cursor-browser\Code Cache\js\index-dir\the-real-index
+user2\Partitions\cursor-browser\Code Cache\wasm\index
+user2\Partitions\cursor-browser\Code Cache\wasm\index-dir\the-real-index
+user2\Partitions\cursor-browser\DawnGraphiteCache\data_0
+user2\Partitions\cursor-browser\DawnGraphiteCache\data_1
+user2\Partitions\cursor-browser\DawnGraphiteCache\data_2
+user2\Partitions\cursor-browser\DawnGraphiteCache\data_3
+user2\Partitions\cursor-browser\DawnGraphiteCache\index
+user2\Partitions\cursor-browser\DawnWebGPUCache\data_0
+user2\Partitions\cursor-browser\DawnWebGPUCache\data_1
+user2\Partitions\cursor-browser\DawnWebGPUCache\data_2
+user2\Partitions\cursor-browser\DawnWebGPUCache\data_3
+user2\Partitions\cursor-browser\DawnWebGPUCache\index
+user2\Partitions\cursor-browser\DIPS
+user2\Partitions\cursor-browser\GPUCache\data_0
+user2\Partitions\cursor-browser\GPUCache\data_1
+user2\Partitions\cursor-browser\GPUCache\data_2
+user2\Partitions\cursor-browser\GPUCache\data_3
+user2\Partitions\cursor-browser\GPUCache\index
+user2\Partitions\cursor-browser\Local Storage\leveldb\000003.log
+user2\Partitions\cursor-browser\Local Storage\leveldb\CURRENT
+user2\Partitions\cursor-browser\Local Storage\leveldb\LOCK
+user2\Partitions\cursor-browser\Local Storage\leveldb\LOG
+user2\Partitions\cursor-browser\Local Storage\leveldb\LOG.old
+user2\Partitions\cursor-browser\Local Storage\leveldb\MANIFEST-000001
+user2\Partitions\cursor-browser\Network\Cookies
+user2\Partitions\cursor-browser\Network\Cookies-journal
+user2\Partitions\cursor-browser\Network\Network Persistent State
+user2\Partitions\cursor-browser\Network\NetworkDataMigrated
+user2\Partitions\cursor-browser\Network\Trust Tokens
+user2\Partitions\cursor-browser\Network\Trust Tokens-journal
+user2\Partitions\cursor-browser\Preferences
+user2\Partitions\cursor-browser\Session Storage\000003.log
+user2\Partitions\cursor-browser\Session Storage\CURRENT
+user2\Partitions\cursor-browser\Session Storage\LOCK
+user2\Partitions\cursor-browser\Session Storage\LOG
+user2\Partitions\cursor-browser\Session Storage\LOG.old
+user2\Partitions\cursor-browser\Session Storage\MANIFEST-000001
+user2\Partitions\cursor-browser\Shared Dictionary\cache\index
+user2\Partitions\cursor-browser\Shared Dictionary\cache\index-dir\the-real-index
+user2\Partitions\cursor-browser\Shared Dictionary\db
+user2\Partitions\cursor-browser\Shared Dictionary\db-journal
+user2\Partitions\cursor-browser\SharedStorage
+user2\Preferences
+user2\sentry\queue\queue-v2.json
+user2\sentry\scope_v3.json
+user2\Service Worker\Database\000003.log
+user2\Service Worker\Database\CURRENT
+user2\Service Worker\Database\LOCK
+user2\Service Worker\Database\LOG
+user2\Service Worker\Database\MANIFEST-000001
+user2\Service Worker\ScriptCache\b6c28cea6ed9dfc1_0
+user2\Service Worker\ScriptCache\b6c28cea6ed9dfc1_1
+user2\Service Worker\ScriptCache\index
+user2\Service Worker\ScriptCache\index-dir\temp-index
+user2\Service Worker\ScriptCache\index-dir\the-real-index
+user2\Session Storage\000003.log
+user2\Session Storage\CURRENT
+user2\Session Storage\LOCK
+user2\Session Storage\LOG
+user2\Session Storage\LOG.old
+user2\Session Storage\MANIFEST-000001
+user2\Shared Dictionary\cache\index
+user2\Shared Dictionary\cache\index-dir\the-real-index
+user2\Shared Dictionary\db
+user2\Shared Dictionary\db-journal
+user2\SharedStorage
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\objects\pack\pack-37dae19235fc1bdc2b70d652a29fe8daa45ccaaf.idx
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\objects\pack\pack-37dae19235fc1bdc2b70d652a29fe8daa45ccaaf.pack
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\objects\pack\pack-c974aa409b8a245e60ed46a2a78eba91120f3613.idx
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\objects\pack\pack-c974aa409b8a245e60ed46a2a78eba91120f3613.pack
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\objects\pack\pack-db978a8cfe79604fa660024271de9ce064f83812.idx
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\objects\pack\pack-db978a8cfe79604fa660024271de9ce064f83812.pack
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\objects\pack\pack-f2fce14a999e0e192e71fee391f1d74e2eec62ec.idx
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\objects\pack\pack-f2fce14a999e0e192e71fee391f1d74e2eec62ec.pack
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\refs\cursor\snapshots\head
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\refs\cursor\snapshots\last-registered
+user2\snapshots\codebases\bd0543d4-4e5f-48ab-938d-df847bf1963b\secondary-index
+user2\snapshots\roots\cursor-e1ae1857\baseline.marker
+user2\snapshots\roots\cursor-e1ae1857\objects\pack\pack-aacb0d079e7777cde9cc28d9e2f2c1965b23f042.idx
+user2\snapshots\roots\cursor-e1ae1857\objects\pack\pack-aacb0d079e7777cde9cc28d9e2f2c1965b23f042.pack
+user3\logs\20260413T123548\window1\exthost\anysphere.cursor-socket\Cursor Socket.log
+user3\logs\20260413T123548\window1\exthost\exthost.log
+user3\logs\20260413T123548\window1\exthost\extHostTelemetry.log
+user3\logs\20260413T123548\window1\exthost\output_logging_20260413T123623\1-Cursor Agent.log
+user3\logs\20260413T123548\window1\exthost\output_logging_20260413T123623\2-Cursor IDE Browser Automation.log
+user3\logs\20260413T123548\window1\exthost\output_logging_20260413T123623\3-Cursor Resolver Helper.log
+user3\logs\20260413T123548\window1\exthost\output_logging_20260413T124026\1-Cursor Agent.log
+user3\logs\20260413T123548\window1\exthost\output_logging_20260413T124026\2-Cursor IDE Browser Automation.log
+user3\logs\20260413T123548\window1\exthost\output_logging_20260413T124026\3-Cursor Resolver Helper.log
+user3\logs\20260413T123548\window1\exthost\vscode.css-language-features\CSS Language Server.log
+user3\logs\20260413T123548\window1\exthost\vscode.git\Git.log
+user3\logs\20260413T123548\window1\exthost\vscode.github\GitHub.log
+user3\logs\20260413T123548\window1\exthost\vscode.json-language-features\JSON Language Server.log
+user3\logs\20260413T123548\window1\exthost\vscode.typescript-language-features\TypeScript.log
+user3\logs\20260413T123548\window1\network.log
+user3\logs\20260413T123548\window1\notebook.rendering.log
+user3\logs\20260413T123548\window1\output_20260413T123558\cursor.hooks.workspaceId-1776063951715.log
+user3\logs\20260413T123548\window1\output_20260413T123558\cursorAuthDebug.workspaceId-1776063951715.log
+user3\logs\20260413T123548\window1\output_20260413T123558\tasks.workspaceId-1776063951715.log
+user3\logs\20260413T123548\window1\output_20260413T124019\cursor.hooks.workspaceId-af2ece1507cb769e719a3368209bc893.log
+user2\snapshots\roots\cursor-e1ae1857\objects\pack\pack-c4853cc728507db001f6bfd56fd7dc3e53246cab.idx
+user2\snapshots\roots\cursor-e1ae1857\objects\pack\pack-c4853cc728507db001f6bfd56fd7dc3e53246cab.pack
+user2\snapshots\roots\cursor-e1ae1857\secondary-index-baseline
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\37fc6105-d2b5-41ed-bff2-d40188a1388e\diffs\16fb4451-6b19-4eac-a86a-7d839d0619fb
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\37fc6105-d2b5-41ed-bff2-d40188a1388e\diffs\36bc5e19-f080-4efb-8540-a9d175478ac6
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\37fc6105-d2b5-41ed-bff2-d40188a1388e\files\16fb4451-6b19-4eac-a86a-7d839d0619fb
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\37fc6105-d2b5-41ed-bff2-d40188a1388e\files\36bc5e19-f080-4efb-8540-a9d175478ac6
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\37fc6105-d2b5-41ed-bff2-d40188a1388e\metadata.json
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\3fa25139-70d4-4afb-9f7c-6a486d244572\diffs\3c95d382-3128-4683-92d7-17b9e69b3a87
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\3fa25139-70d4-4afb-9f7c-6a486d244572\files\3c95d382-3128-4683-92d7-17b9e69b3a87
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\3fa25139-70d4-4afb-9f7c-6a486d244572\metadata.json
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\702ed7ee-5a52-47e4-bf76-9cc35afa7e7b\diffs\7b744367-7dbf-4f07-8b19-75b416222dfe
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\702ed7ee-5a52-47e4-bf76-9cc35afa7e7b\files\7b744367-7dbf-4f07-8b19-75b416222dfe
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\702ed7ee-5a52-47e4-bf76-9cc35afa7e7b\metadata.json
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\a1c2e07c-8bd1-4aff-be12-b23097008393\diffs\1f654ccd-c0c3-43be-8a89-a31f01d9263b
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\a1c2e07c-8bd1-4aff-be12-b23097008393\diffs\a8460986-5569-416a-8084-32c6cbf35fb1
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\a1c2e07c-8bd1-4aff-be12-b23097008393\files\a8460986-5569-416a-8084-32c6cbf35fb1
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\a1c2e07c-8bd1-4aff-be12-b23097008393\metadata.json
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\diffs\0f11bd4e-74ce-49ba-b086-a4dbeaf45ab5
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\diffs\2b2dcd4e-622f-418b-b9cf-dabda42b6744
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\diffs\6c1c8a0c-5266-41ee-a9ff-b542564a5fee
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\diffs\6d9fde03-6d2b-4dba-bc58-7cdd25c04223
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\diffs\8e8e2169-2519-4b89-a5a1-8db37b211047
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\diffs\a64b3f71-fde4-4f76-b01b-17e8cbe40a7d
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\files\0f11bd4e-74ce-49ba-b086-a4dbeaf45ab5
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\files\2b2dcd4e-622f-418b-b9cf-dabda42b6744
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\files\6c1c8a0c-5266-41ee-a9ff-b542564a5fee
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\files\6d9fde03-6d2b-4dba-bc58-7cdd25c04223
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\files\8e8e2169-2519-4b89-a5a1-8db37b211047
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\c63f2b25-275c-479d-8db8-efadab92e9f1\metadata.json
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\ced85e82-bf62-4199-9aad-86a5f04da60f\diffs\101cb816-3967-4d0c-89df-436d7c8f1f82
+user3\logs\20260413T123548\window1\output_20260413T124019\cursorAuthDebug.workspaceId-af2ece1507cb769e719a3368209bc893.log
+user3\logs\20260413T123548\window1\output_20260413T124019\tasks.workspaceId-af2ece1507cb769e719a3368209bc893.log
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\ced85e82-bf62-4199-9aad-86a5f04da60f\diffs\87855a15-7042-426d-a88f-df937320d020
+user3\logs\20260413T123548\window1\renderer.log
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\ced85e82-bf62-4199-9aad-86a5f04da60f\diffs\d7ac1de2-c853-4911-b029-5826d31d466a
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\ced85e82-bf62-4199-9aad-86a5f04da60f\files\101cb816-3967-4d0c-89df-436d7c8f1f82
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\ced85e82-bf62-4199-9aad-86a5f04da60f\files\d7ac1de2-c853-4911-b029-5826d31d466a
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\ced85e82-bf62-4199-9aad-86a5f04da60f\metadata.json
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\e20a9332-9713-4103-a2a0-88b4c675e7c9\diffs\0979e1b2-1552-47cc-b2c6-4fb979ecfaa7
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\e20a9332-9713-4103-a2a0-88b4c675e7c9\diffs\7462c99f-fcdf-49a5-96c1-4fdd3cb9b058
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\e20a9332-9713-4103-a2a0-88b4c675e7c9\diffs\909eeca4-bb55-494e-ac4d-b1ff242d91d3
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\e20a9332-9713-4103-a2a0-88b4c675e7c9\files\0979e1b2-1552-47cc-b2c6-4fb979ecfaa7
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\e20a9332-9713-4103-a2a0-88b4c675e7c9\files\7462c99f-fcdf-49a5-96c1-4fdd3cb9b058
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\e20a9332-9713-4103-a2a0-88b4c675e7c9\files\909eeca4-bb55-494e-ac4d-b1ff242d91d3
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\e20a9332-9713-4103-a2a0-88b4c675e7c9\metadata.json
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\eb8493f2-3a67-49f3-a495-398ad16b6888\diffs\367a3fab-1374-4091-87c6-a67c9dbf63d4
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\eb8493f2-3a67-49f3-a495-398ad16b6888\diffs\4c9e32ca-51b1-4853-abfa-39db96ee5b6d
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\eb8493f2-3a67-49f3-a495-398ad16b6888\diffs\77087a3d-4a2c-4e3d-902e-cc7bde4914b6
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\eb8493f2-3a67-49f3-a495-398ad16b6888\files\367a3fab-1374-4091-87c6-a67c9dbf63d4
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\eb8493f2-3a67-49f3-a495-398ad16b6888\files\77087a3d-4a2c-4e3d-902e-cc7bde4914b6
+user2\User\globalStorage\anysphere.cursor-commits\checkpoints\eb8493f2-3a67-49f3-a495-398ad16b6888\metadata.json
+user2\User\globalStorage\state.vscdb.options.json
+user2\User\globalStorage\storage.json
+user2\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\anysphere.cursor-retrieval\embeddable_files.txt
+user2\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\anysphere.cursor-retrieval\high_level_folder_description.txt
+user2\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\state.vscdb
+user2\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\state.vscdb.backup
+user2\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\workspace.json
+user3\logs\20260413T123548\window1\views.log
+user3\logs\20260413T123548\window1\workbench.mcp.allowlist.log
+user3\logs\20260413T123548\window1\workbench.mcp.files.log
+user3\logs\20260413T123548\window1\workbench.mcp.oauth.log
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\1ca816b9ce16e371_0
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\3c6aec84e622f668_0
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\41b0f11c5f40a20b_0
+user3\machineid
+user3\Network\Cookies
+user3\Network\Cookies-journal
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\5761116b4594ef88_0
+user3\Network\Network Persistent State
+user3\Network\NetworkDataMigrated
+user3\Network\TransportSecurity
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\a72560fffb961c54_0
+user3\Network\Trust Tokens
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\f271e69955f07b36_0
+user3\Network\Trust Tokens-journal
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\f271e69955f07b36_1
+user3\Preferences
+user3\sentry\queue\queue-v2.json
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\fc06254a6f96af5e_0
+user3\sentry\scope_v3.json
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\index
+user3\sentry\session.json
+user2\WebStorage\1\CacheStorage\ef0c0f70-d6e0-4ec9-a89c-2f708e67ce03\index-dir\the-real-index
+user3\Shared Dictionary\cache\index
+user3\Shared Dictionary\cache\index-dir\the-real-index
+user2\WebStorage\1\CacheStorage\index.txt
+user3\Shared Dictionary\db
+user2\WebStorage\QuotaManager
+user3\Shared Dictionary\db-journal
+user2\WebStorage\QuotaManager-journal
+user3\SharedStorage
+user3\SharedStorage-wal
+user3\snapshots\codebases\2fd87491-8471-4d85-9e65-4c027306a200\objects\pack\pack-11b31ca0d1cb857307cbcde74cb5aa46b9dcbf8c.idx
+user3\snapshots\codebases\2fd87491-8471-4d85-9e65-4c027306a200\objects\pack\pack-11b31ca0d1cb857307cbcde74cb5aa46b9dcbf8c.pack
+user3\snapshots\codebases\2fd87491-8471-4d85-9e65-4c027306a200\refs\cursor\snapshots\head
+user3\snapshots\codebases\2fd87491-8471-4d85-9e65-4c027306a200\refs\cursor\snapshots\last-registered
+user3\Cache\Cache_Data\data_0
+user3\snapshots\codebases\2fd87491-8471-4d85-9e65-4c027306a200\secondary-index
+user3\snapshots\roots\cursor-e1ae1857\baseline.marker
+user3\snapshots\roots\cursor-e1ae1857\objects\pack\pack-27ac435d9b9b43ae2a3c25ea651d61655a14c401.idx
+user3\snapshots\roots\cursor-e1ae1857\objects\pack\pack-27ac435d9b9b43ae2a3c25ea651d61655a14c401.pack
+user3\Cache\Cache_Data\data_1
+user3\Cache\Cache_Data\data_2
+user3\Cache\Cache_Data\f_000001
+user3\snapshots\roots\cursor-e1ae1857\objects\pack\pack-545b3aa978d6c81a7014aae5f22ca9d6c317056e.idx
+user3\snapshots\roots\cursor-e1ae1857\objects\pack\pack-545b3aa978d6c81a7014aae5f22ca9d6c317056e.pack
+user3\Cache\Cache_Data\index
+user3\snapshots\roots\cursor-e1ae1857\objects\pack\pack-b22687e8caddc29298306906191f7bc6560a75c7.idx
+user3\snapshots\roots\cursor-e1ae1857\objects\pack\pack-b22687e8caddc29298306906191f7bc6560a75c7.pack
+user3\snapshots\roots\cursor-e1ae1857\secondary-index-baseline
+user3\Cache\No_Vary_Search\journal.baj
+user3\Cache\No_Vary_Search\snapshot.baf
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\0702e968-3063-4fd6-82dc-c4db9a39f634
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\01970928baf52e76_0
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\09dd8ee6-552d-45c7-8c6c-c226590f4ec1
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\134a2e2656ba96c8_0
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\0efafd51-682d-4e92-8565-405e303205a2
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\1d3db176bb496649_0
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\13314be6-2635-4a03-a6bf-4ee3d40792b6
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\5cfe24457825e09a_0
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\14d31c3e-3ad6-44c5-af5a-d9b5d2200ea4
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\7824660dcea467ed_0
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\1e2c992f-253a-46da-85fc-dfe0ca58c9f8
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\7f731815420c0fef_0
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\1ee1e96f-8f55-4d01-8458-8278338111f4
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\7fa39e7748c37515_0
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\3673c533-dfe7-45d0-9cef-aa6bc9d8b2a1
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\42635e32-76c0-442e-8252-ee274f062988
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\822951575f4f6d64_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\86d9ea6152934847_0
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\55096341-72ec-4b3e-b444-5c9a72a079d5
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\714c216a-913e-4348-9695-7a1f1c1cefec
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\95391d85065bd980_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\983a2ee65c5ae4bb_0
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\7456ce54-69a8-4fe8-95e3-d5c25fb83107
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\943a62bc-ac26-48ae-aacc-2314c73260dd
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\9f095612-e8fa-4979-ac56-bf4bf9ba6e4c
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\ad4d4fea-adab-4753-895b-97bfb772e703
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\c1d79528-09ec-4071-9e76-d4b82264888d
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\c8d26006-13d6-48d8-9761-54ec1b0a0ed0
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\cac698c3-4338-4f04-b789-5bfaff210e97
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\d67292db-f603-4fde-a119-dd70055c2a3a
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\da6fab44-8e5f-4143-8b11-f867304d26e9
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\dad4ac46-6490-403c-bcf3-0ae780d5446a
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\eb70dbc9-8111-4b1d-ac95-d298af37d378
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\ec621c0b-b68e-4f2c-9758-d5b01f325a3b
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\f25a199d-f061-48af-bde3-15abc25851c1
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\diffs\fc661d6f-11b8-4e42-9689-b6da4ca5763f
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\a7b7a65832e4f422_0
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\c06da89f9ccd7d9b_0
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\0702e968-3063-4fd6-82dc-c4db9a39f634
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\cc973b56a074d46e_0
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\09dd8ee6-552d-45c7-8c6c-c226590f4ec1
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\index
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\index-dir\temp-index
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\js\index-dir\the-real-index
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\0efafd51-682d-4e92-8565-405e303205a2
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\13314be6-2635-4a03-a6bf-4ee3d40792b6
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\14d31c3e-3ad6-44c5-af5a-d9b5d2200ea4
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\wasm\index
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\42635e32-76c0-442e-8252-ee274f062988
+user3\CachedData\475871d112608994deb2e3065dfb7c6b0baa0c50\chrome\wasm\index-dir\the-real-index
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\55096341-72ec-4b3e-b444-5c9a72a079d5
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\7456ce54-69a8-4fe8-95e3-d5c25fb83107
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\943a62bc-ac26-48ae-aacc-2314c73260dd
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\ad4d4fea-adab-4753-895b-97bfb772e703
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\c1d79528-09ec-4071-9e76-d4b82264888d
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\c8d26006-13d6-48d8-9761-54ec1b0a0ed0
+user3\CachedProfilesData\__default__profile__\extensions.builtin.cache
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\cac698c3-4338-4f04-b789-5bfaff210e97
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\da6fab44-8e5f-4143-8b11-f867304d26e9
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\dad4ac46-6490-403c-bcf3-0ae780d5446a
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\eb70dbc9-8111-4b1d-ac95-d298af37d378
+user3\CachedProfilesData\__default__profile__\extensions.user.cache
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\files\f25a199d-f061-48af-bde3-15abc25851c1
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\24c0345e-0877-46c9-8569-4b6ff05f3131\metadata.json
+user3\Code Cache\js\index
+user3\Code Cache\js\index-dir\the-real-index
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\92df14eb-922e-4a2d-bb2d-8d4e9b6c63d7\diffs\50b22d08-11fc-4b3d-a6f6-4274d9cd0e59
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\92df14eb-922e-4a2d-bb2d-8d4e9b6c63d7\diffs\565065a4-cea7-4cb2-87e5-37b1c176384b
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\92df14eb-922e-4a2d-bb2d-8d4e9b6c63d7\diffs\6a948b30-3c86-457e-a634-681c76836260
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\92df14eb-922e-4a2d-bb2d-8d4e9b6c63d7\diffs\8d3a3194-2e3a-4680-98ca-083c9837c0a6
+user3\Code Cache\wasm\index
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\92df14eb-922e-4a2d-bb2d-8d4e9b6c63d7\files\50b22d08-11fc-4b3d-a6f6-4274d9cd0e59
+user3\Code Cache\wasm\index-dir\the-real-index
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\92df14eb-922e-4a2d-bb2d-8d4e9b6c63d7\files\565065a4-cea7-4cb2-87e5-37b1c176384b
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\92df14eb-922e-4a2d-bb2d-8d4e9b6c63d7\files\6a948b30-3c86-457e-a634-681c76836260
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\92df14eb-922e-4a2d-bb2d-8d4e9b6c63d7\files\8d3a3194-2e3a-4680-98ca-083c9837c0a6
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\92df14eb-922e-4a2d-bb2d-8d4e9b6c63d7\metadata.json
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\1409bd1b-41c4-49a6-a938-7dfdc0880356
+user3\Crashpad\metadata
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\26492f5f-6650-4b4e-8620-823cc10040e9
+user3\Crashpad\settings.dat
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\36b76962-ba93-4105-a090-bd3d6ecacf36
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\40aa8c3e-810d-4466-83a2-b7e67d71c5eb
+user3\DawnGraphiteCache\data_0
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\6835e285-56e0-419d-b726-3b9a10dc3f93
+user3\DawnGraphiteCache\data_1
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\772acc7e-d39e-403a-963e-ce9903e5b726
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\7da03583-42ab-428b-a64b-bd0b99ddd46d
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\91fbbd8e-677f-4e30-8f8e-3c5f413dc238
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\92c572c3-a77f-45e0-a5b5-becfcec365d0
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\a67d1d00-4b1a-433c-9c9a-dc607653b0ce
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\diffs\e70962e8-cba3-41db-88f3-cdd18cf000d5
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\1409bd1b-41c4-49a6-a938-7dfdc0880356
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\26492f5f-6650-4b4e-8620-823cc10040e9
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\36b76962-ba93-4105-a090-bd3d6ecacf36
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\40aa8c3e-810d-4466-83a2-b7e67d71c5eb
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\6835e285-56e0-419d-b726-3b9a10dc3f93
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\772acc7e-d39e-403a-963e-ce9903e5b726
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\7da03583-42ab-428b-a64b-bd0b99ddd46d
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\91fbbd8e-677f-4e30-8f8e-3c5f413dc238
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\92c572c3-a77f-45e0-a5b5-becfcec365d0
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\a67d1d00-4b1a-433c-9c9a-dc607653b0ce
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\files\e70962e8-cba3-41db-88f3-cdd18cf000d5
+user3\User\globalStorage\anysphere.cursor-commits\checkpoints\aff55c1a-16d3-4fdb-8634-2b9e5406e664\metadata.json
+user3\DawnGraphiteCache\data_2
+user3\DawnGraphiteCache\data_3
+user3\DawnGraphiteCache\index
+user3\User\globalStorage\state.vscdb-shm
+user3\DawnWebGPUCache\data_0
+user3\User\globalStorage\storage.json
+user3\DawnWebGPUCache\data_1
+user3\User\workspaceStorage\1776063951715\state.vscdb
+user3\User\workspaceStorage\1776063951715\state.vscdb-shm
+user3\User\workspaceStorage\1776063951715\state.vscdb-wal
+user3\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\anysphere.cursor-retrieval\embeddable_files.txt
+user3\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\anysphere.cursor-retrieval\high_level_folder_description.txt
+user3\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\state.vscdb
+user3\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\state.vscdb-shm
+user3\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\state.vscdb-wal
+user3\DawnWebGPUCache\data_2
+user3\DawnWebGPUCache\data_3
+user3\DawnWebGPUCache\index
+user3\DIPS
+user3\DIPS-wal
+user3\User\workspaceStorage\af2ece1507cb769e719a3368209bc893\workspace.json

@@ -1,0 +1,87 @@
+2026-04-09 13:35:59.673 [warning] [CursorProclistService] Native module unavailable; disabling proclist metrics: Cannot find module './build/Release/cursor_proclist.node'
+Require stack:
+- C:\Users\nisha\AppData\Local\Programs\cursor\resources\app\node_modules\cursor-proclist\index.js
+- C:\Users\nisha\AppData\Local\Programs\cursor\resources\app\out\main.js
+2026-04-09 13:35:59.674 [error] Error: Error mutex already exists
+    at ug.installMutex (file:///C:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/main.js:265:21582)
+2026-04-09 13:35:59.729 [info] updateURL https://api2.cursor.sh/updates/api/update/win32-x64-user/cursor/2.6.22/456281c5b604790c7a22f3b5d40db7b6f2d7186a6a28c993357dbf229a33e520/stable
+2026-04-09 13:35:59.730 [info] update#setState idle
+2026-04-09 13:36:29.391 [info] update#setState checking for updates
+2026-04-09 13:36:30.209 [info] update#setState downloading
+2026-04-09 13:37:16.168 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-09 13:37:51.361 [info] update#setState downloaded
+2026-04-09 13:37:51.391 [info] update#setState updating
+2026-04-09 13:37:58.024 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-09 13:37:58.052 [info] update#setState ready
+2026-04-09 13:39:23.300 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-09 13:40:42.935 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-09 13:41:16.105 [info] update#setState idle
+2026-04-09 13:43:13.194 [info] TracingService: failed to send envelope undefined undefined
+2026-04-09 13:44:26.325 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-09 13:44:32.416 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-09 13:44:34.622 [info] Extension host with pid 22512 exited with code: 0, signal: unknown.
+2026-04-09 13:44:35.632 [error] Extension host with pid 22512 still exists, forcefully killing it...
+2026-04-09 13:44:37.431 [error] No ptyHost heartbeat after 12 seconds
+2026-04-09 13:45:09.147 [error] CodeWindow: detected unresponsive
+2026-04-09 13:45:25.151 [error] CodeWindow unresponsive samples:
+<1> 
+    at vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:44141:7770
+    at vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:44141:7947
+<1> 
+    at vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:44141:7963
+    at vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:44141:7941
+    at vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:44141:7947
+<1> 
+    at new Tld (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:46082:63046)
+    at Dt (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:61:18154)
+    at vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:46082:64099
+<1> 
+    at vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:46581:36163
+    at vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:46581:36525
+<1> 
+    at vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:47046:7609
+    at vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:47046:7818
+<1> 
+    at bDb (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:47220:4929)
+    at vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:47220:5013
+Total Samples: 6
+For full overview of the unresponsive period, capture cpu profile via https://aka.ms/vscode-tracing-cpu-profile
+2026-04-09 13:45:31.867 [error] CodeWindow: recovered from unresponsive
+2026-04-09 13:45:31.868 [error] CodeWindow unresponsive samples:
+<1> 
+    at new sZw (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:47808:79498)
+    at Dt (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:61:18154)
+    at vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:47823:9421
+<1> 
+    at <static_initializer> (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48046:15586)
+    at vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48046:15583
+<1> 
+    at vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:5:10921
+    at vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:49729:11840
+<1> 
+    at vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:49833:1103
+    at vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:49833:1288
+<1> 
+    at Dc_.createSingleFolderWorkspace (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48674:49204)
+    at Dc_.createWorkspace (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48674:48692)
+    at Dc_.initialize (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48674:47184)
+    at VA_.createWorkspaceService (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:49722:25367)
+    at VA_.initServicesWithWorkspace (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:49722:24468)
+    at VA_.openSingleWorkspace (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:49722:18597)
+Total Samples: 5
+For full overview of the unresponsive period, capture cpu profile via https://aka.ms/vscode-tracing-cpu-profile
+2026-04-09 13:45:36.394 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-09 13:45:53.807 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-09 13:54:54.227 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-09 13:55:21.067 [info] [PowerMainService] Started wakelock id=0 owner=window:1 reason="agent-loop" activeCount=1
+2026-04-09 13:56:01.773 [info] [PowerMainService] Stopping wakelock id=0 owner=window:1 reason="agent-loop" heldForMs=40726
+2026-04-09 13:56:37.922 [warning] No ptyHost heartbeat after 6 seconds
+2026-04-09 13:56:38.847 [info] Extension host with pid 10724 exited with code: 0, signal: unknown.
+2026-04-09 13:56:38.847 [info] Extension host with pid 35796 exited with code: 0, signal: unknown.
+2026-04-09 13:56:38.962 [info] Extension host with pid 34872 exited with code: 0, signal: unknown.
+2026-04-09 13:56:40.882 [error] Extension host with pid 10724 still exists, forcefully killing it...
+2026-04-09 13:56:40.897 [error] Extension host with pid 35796 still exists, forcefully killing it...
+2026-04-09 13:56:40.898 [error] Extension host with pid 34872 still exists, forcefully killing it...
+2026-04-09 13:56:41.988 [warning] [storage main] detected slow close() operation: Time: 9507ms, DB size: 32768b, Large Keys: __$__targetStorageMarker:2128, composer.composerData:1181, workbench.view.debug.state:627, workbench.panel.viewContainersWorkspaceState:325, workbench.explorer.views.state:304
+2026-04-09 13:56:42.025 [warning] [storage main] detected slow close() operation: Time: 9568ms, DB size: 913408b, Large Keys: workbench.experiments.statsigBootstrap:288378, src.vs.platform.reactivestorage.browser.reactiveStorageServiceImpl.persistentStorage.applicationUser:115116, iconThemeData:96922, colorThemeData:40117, cursorai/serverConfig:24174
+2026-04-09 13:56:42.032 [warning] [storage main] detected slow close() operation: Time: 9546ms, DB size: 32768b, Large Keys: __$__targetStorageMarker:2216, terminal.integrated.environmentVariableCollectionsV2:1468, composer.composerData:1026, workbench.view.debug.state:593, workbench.panel.viewContainersWorkspaceState:324

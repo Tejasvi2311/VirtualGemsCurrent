@@ -1,0 +1,78 @@
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useMemo,
+  useState,
+} from "react";
+import {
+  addCartLine as addLineStorage,
+  cartItemCount,
+  loadCart,
+  removeCartLine as removeLineStorage,
+  saveCart,
+  setCartLineQty,
+} from "../services/cartStorage";
+
+const CartContext = createContext(null);
+
+export function CartProvider({ children }) {
+  const [items, setItems] = useState(() => loadCart());
+
+  useEffect(() => {
+    const onStorage = (e) => {
+      if (e.key === "virtualgems_cart" || e.key === null) {
+        setItems(loadCart());
+      }
+    };
+    window.addEventListener("storage", onStorage);
+    return () => window.removeEventListener("storage", onStorage);
+  }, []);
+
+  const sync = useCallback((next) => {
+    saveCart(next);
+    setItems(next);
+  }, []);
+
+  const addItem = useCallback(
+    (item) => {
+      const next = addLineStorage(item);
+      setItems(next);
+      return next;
+    },
+    []
+  );
+
+  const removeItem = useCallback((id) => {
+    const next = removeLineStorage(id);
+    setItems(next);
+  }, []);
+
+  const setQty = useCallback((id, qty) => {
+    const next = setCartLineQty(id, qty);
+    setItems(next);
+  }, []);
+
+  const count = useMemo(() => cartItemCount(items), [items]);
+
+  const value = useMemo(
+    () => ({
+      items,
+      count,
+      addItem,
+      removeItem,
+      setQty,
+      sync,
+    }),
+    [items, count, addItem, removeItem, setQty, sync]
+  );
+
+  return <CartContext.Provider value={value}>{children}</CartContext.Provider>;
+}
+
+export function useCart() {
+  const ctx = useContext(CartContext);
+  if (!ctx) throw new Error("useCart must be used within CartProvider");
+  return ctx;
+}

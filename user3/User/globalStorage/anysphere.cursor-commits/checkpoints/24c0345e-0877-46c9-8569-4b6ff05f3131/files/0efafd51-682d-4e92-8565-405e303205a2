@@ -1,0 +1,21 @@
+import Navbar from "./Navbar";
+import "./Layout.css";
+
+export default function Layout({ children }) {
+  return (
+    <div className="vg-app">
+      <Navbar />
+      <main className="vg-main">
+        <div className="container vg-main__inner">{children}</div>
+      </main>
+      <footer className="vg-footer">
+        <div className="container vg-footer__inner">
+          <span className="muted">
+            VirtualGems • AI-powered jewelry recommendations & virtual try-on
+          </span>
+        </div>
+      </footer>
+    </div>
+  );
+}
+

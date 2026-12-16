@@ -1,0 +1,19 @@
+[2026-04-13T07:05:58.182Z] Initializing Cursor Hooks Service...
+[2026-04-13T07:05:58.182Z] Claude user config path: c:\Users\nisha\.claude\settings.json
+[2026-04-13T07:05:58.182Z] No workspace folder found, project hooks will not be available
+[2026-04-13T07:05:58.183Z] User config path: c:\Users\nisha\.cursor\hooks.json
+[2026-04-13T07:05:58.183Z] Enterprise config path: file:///c%3A/ProgramData/Cursor/hooks.json
+[2026-04-13T07:05:58.184Z] Reloading hooks configuration...
+[2026-04-13T07:05:58.785Z] No Claude user settings found
+[2026-04-13T07:05:58.910Z] No enterprise hooks configuration found
+[2026-04-13T07:05:59.078Z] No user hooks configuration found
+[2026-04-13T07:05:59.078Z] No workspace project hooks configuration paths found
+[2026-04-13T07:05:59.080Z] Refreshing team hooks...
+[2026-04-13T07:05:59.080Z] Cursor Hooks Service initialized successfully
+[2026-04-13T07:06:24.605Z] Reloading hooks configuration...
+[2026-04-13T07:06:24.608Z] No Claude user settings found
+[2026-04-13T07:06:24.613Z] No enterprise hooks configuration found
+[2026-04-13T07:06:24.615Z] No user hooks configuration found
+[2026-04-13T07:06:24.615Z] No workspace project hooks configuration paths found
+[2026-04-13T07:10:01.564Z] Refreshing team hooks...
+[2026-04-13T07:10:01.632Z] Refreshing team hooks...

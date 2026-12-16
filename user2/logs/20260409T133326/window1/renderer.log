@@ -1,0 +1,233 @@
+2026-04-09 13:33:44.614 [info] [CursorExtensionIsolationService] Extension isolation gate is disabled, effective isolation is disabled
+2026-04-09 13:33:44.621 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-toolsai.datawrangler' wants API proposal 'debugFocus' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:33:44.622 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vscode.vscode-copilot-data-analysis' wants API proposal 'chatVariableResolver' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:33:44.623 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.python' wants API proposal 'terminalShellType' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:33:44.625 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.vscode-python-envs' wants API proposal 'terminalShellType' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:33:44.626 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.copilot-chat' wants API proposal 'chatReadonlyPromptReference' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:33:44.627 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-azuretools.vscode-azure-github-copilot' wants API proposal 'lmTools' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:33:44.628 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'vscjava.vscode-java-pack' wants API proposal 'lmTools' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:33:44.629 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'apidev.azure-api-center' wants API proposal 'chatParticipant' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:33:44.630 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'apidev.azure-api-center' wants API proposal 'languageModels' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-04-09 13:33:44.797 [warning] Missing property "alwaysKeepComposerInBound" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.798 [warning] Missing property "location2" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.799 [warning] Missing property "defaultCapabilities" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.800 [warning] Missing property "autoApplyFilesOutsideContext" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.801 [warning] Missing property "yoloCommandAllowlist" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.803 [warning] Missing property "yoloCommandDenylist" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.804 [warning] Missing property "smartAllowlistEnabled" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.805 [warning] Missing property "smartAllowlistDenylist" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.806 [warning] Missing property "yoloMcpToolsDisabled" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.807 [warning] Missing property "doNotShowYoloModeWarningAgain" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.808 [warning] Missing property "doNotShowFullYoloModeWarningAgain" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.809 [warning] Missing property "selectedFakeStreamerId" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.810 [warning] Missing property "yoloDeleteFileDisabled" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.811 [warning] Missing property "yoloOutsideWorkspaceDisabled" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.812 [warning] Missing property "yoloEnableRunEverything" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.813 [warning] Missing property "isWebSearchToolEnabled" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.814 [warning] Missing property "isWebSearchToolEnabled2" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.815 [warning] Missing property "isWebSearchToolEnabled3" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.816 [warning] Missing property "autoAcceptWebSearchTool" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.817 [warning] Missing property "isWebFetchToolEnabled" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.818 [warning] Missing property "webFetchDomainAllowlist" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.819 [warning] Missing property "autoApprovedModeTransitions" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.819 [warning] Missing property "autoRejectedModeTransitions" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.820 [warning] Missing property "backgroundComposerEnv" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.821 [warning] Missing property "useLegacyTerminalTool" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.822 [warning] Missing property "modes4" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.823 [warning] Missing property "codeBlockDisplayPreference" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.824 [warning] Missing property "thinkingLevel" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.824 [warning] Missing property "composerMigrationVersion" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.826 [warning] Missing property "mcpServers" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.826 [warning] Missing property "mcpDisabledTools" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.827 [warning] Missing property "availableDefaultModels2" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.828 [warning] Missing property "featureModelConfigs" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.829 [warning] Missing property "backgroundComposerState" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.830 [warning] Missing property "dialogDontAskAgainPreferences" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.831 [warning] Missing property "cursorIgnore" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.832 [warning] Missing property "teamAdminSettings" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.833 [warning] Missing property "shouldShowViewZoneWhenPreviewBoxIsClipped6" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.835 [warning] Missing property "isFirstLoadForAutoVariants" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.836 [warning] Missing property "cppModelsState" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.837 [warning] Missing property "aiSettings" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.838 [warning] Missing property "authenticationSettings" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.839 [warning] Missing property "websiteUrl" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.840 [warning] Missing property "backendUrl" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.841 [warning] Missing property "authClientId" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.843 [warning] Missing property "authDomain" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.844 [warning] Missing property "repoBackendUrl" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.845 [warning] Missing property "telemBackendUrl" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.845 [warning] Missing property "cmdkBackendUrl" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.846 [warning] Missing property "geoCppBackendUrl" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.847 [warning] Missing property "cppConfigBackendUrl" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.848 [warning] Missing property "bcProxyUrl" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.849 [warning] Missing property "agentBackendUrlPrivacy" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.850 [warning] Missing property "agentBackendUrlNonPrivacy" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.851 [warning] Missing property "credentialsDisplayName" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.852 [warning] Missing property "cmdLineHookState" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.854 [warning] Missing property "shouldOnlyImportOnAccept" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.855 [warning] Missing property "cppAutoImportDecorationStyle" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.856 [warning] Missing property "newUserData" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.856 [warning] Missing property "azureState" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.857 [warning] Missing property "personalDocs" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.859 [warning] Missing property "cppInCmdF" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.860 [warning] Missing property "cppTriggerInComments" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.861 [warning] Missing property "cppShowWhitespaceOnlyChanges" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.862 [warning] Missing property "cppConfig" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.863 [warning] Missing property "indexRepository" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.864 [warning] Missing property "haveNotImportedFromVSC" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.865 [warning] Missing property "shouldAutoParseCmdKLinks" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.866 [warning] Missing property "autoCreateNewChatAfterTimeout" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.867 [warning] Missing property "isFileSyncClientEnabled" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.868 [warning] Missing property "membershipType" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.869 [warning] Missing property "fastApplyModelType" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.870 [warning] Missing property "explicitlyEnableSemanticSearch" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.871 [warning] Missing property "backgroundComposerEnv" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.872 [warning] Missing property "preferredEmbeddingModel" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.872 [warning] Missing property "oneTimeSettings" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.873 [warning] Missing property "eligibleForSnippetLearning" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.875 [warning] Missing property "goneThroughCodeSnippetOnboarding" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.877 [warning] Missing property "goneThroughCodeSnippetChangeManagement" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.877 [warning] Missing property "hasResetModelOnce" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.878 [warning] Missing property "rpcFileLoggerEnabled" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.879 [warning] Missing property "rpcFileLoggerFolder" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:44.960 [warning] Creation of workbench contribution 'workbench.contrib.preferencesActions' took 23ms.
+2026-04-09 13:33:44.999 [warning] Creation of workbench contribution 'workbench.contrib.explorerViewletViews' took 21ms.
+2026-04-09 13:33:45.037 [info] [storage] Database optimization (VACUUM) is disabled via feature flag
+2026-04-09 13:33:47.777 [warning] Unexpected error checking unified sidebar visibility: Index out of bounds
+2026-04-09 13:33:47.778 [warning] Unexpected error checking unified sidebar visibility: Index out of bounds
+2026-04-09 13:33:47.779 [warning] Unexpected error checking unified sidebar visibility: Index out of bounds
+2026-04-09 13:33:47.783 [warning] Unexpected error checking unified sidebar visibility: Index out of bounds
+2026-04-09 13:33:47.785 [warning] Unexpected error checking unified sidebar visibility: Index out of bounds
+2026-04-09 13:33:47.785 [warning] Unexpected error checking unified sidebar visibility: Index out of bounds
+2026-04-09 13:33:47.787 [warning] Unexpected error checking unified sidebar visibility: Index out of bounds
+2026-04-09 13:33:47.794 [warning] Unexpected error checking unified sidebar visibility: Index out of bounds
+2026-04-09 13:33:47.794 [warning] Unexpected error checking unified sidebar visibility: Index out of bounds
+2026-04-09 13:33:47.795 [warning] Unexpected error checking unified sidebar visibility: Index out of bounds
+2026-04-09 13:33:49.169 [warning] Missing property "maxOpenTabsCustomValue" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:49.175 [warning] Missing property "havePerformedSettingsServiceMigration" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:49.177 [warning] Missing property "lastComposerOpenTime" in oldValue. Filling with value from initValue. Please add a migration if necessary.
+2026-04-09 13:33:49.203 [info] Started local extension host with pid 23408.
+2026-04-09 13:33:49.534 [info] [WorktreeCleanupCron] Registering cleanup task with interval of 6 hours
+2026-04-09 13:33:49.535 [info] [WorktreeCleanupCron] Cleanup task registered with interval of 6 hours (21600000ms)
+2026-04-09 13:33:52.781 [info] [Debug] Registered command palette action: debug.classifyRecentConversations
+2026-04-09 13:33:52.781 [info] [Debug] Registered command palette action: debug.getLayoutState
+2026-04-09 13:33:52.782 [info] [Debug] Registered command palette action: debug.simulateSidebarBug
+2026-04-09 13:33:52.783 [info] [Debug] Registered command palette action: debug.simulateLeftIconFlippedHenryBug
+2026-04-09 13:33:52.784 [info] [Debug] Registered command palette action: debug.setSidebarPosition
+2026-04-09 13:33:52.784 [info] [Debug] Registered command palette action: debug.toggleSyncMode
+2026-04-09 13:33:52.785 [info] [Debug] Registered command palette action: debug.toggleAgentMode
+2026-04-09 13:33:52.785 [info] [Debug] Registered command palette action: debug.testLayoutPersistence
+2026-04-09 13:33:52.786 [info] [Debug] Registered command palette action: debug.getApplicationProperty
+2026-04-09 13:33:52.787 [info] [Debug] Registered command palette action: debug.logComposer
+2026-04-09 13:33:52.788 [info] [Debug] Registered command palette action: debug.getContextKeyValue
+2026-04-09 13:33:52.789 [info] [Debug] Registered command palette action: debug.testLinearIssues
+2026-04-09 13:33:52.885 [info] OpenInBrowserWatcher: Initializing terminal log watcher
+2026-04-09 13:33:52.964 [info] [Cursor Proclist Polling] Local collection disabled by config
+2026-04-09 13:34:04.178 [info] [perf] Render performance baseline is 86ms
+2026-04-09 13:34:46.104 [info] [LocalProcessExtensionHost] getDefaultShell result: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2026-04-09 13:34:46.161 [info] [LocalProcessExtensionHost] Final userTerminalHint: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2026-04-09 13:34:46.509 [info] [MainThreadCursor] mcp_snapshot_synchronization gate (session-sticky): false
+2026-04-09 13:34:46.606 [info] [MainThreadShellExec] $updateShellExecCapabilities: hostKind=1, expectedHost=1, isRemote=false, sandboxSupported=false, linuxKernelVersion=none
+2026-04-09 13:34:46.607 [info] [MainThreadShellExec] AppArmor suggestion skipped: sandboxSupported=false, linuxKernelVersion=none
+2026-04-09 13:34:51.759 [error] [Extension Host] (node:23408) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `Cursor --trace-deprecation ...` to show where the warning was created)
+2026-04-09 13:34:57.765 [info] Extension host (LocalProcess pid: 23408) is unresponsive.
+2026-04-09 13:34:57.769 [warning] [ExtensionService] No inspect port found for LocalProcess pid: 23408
+2026-04-09 13:34:58.804 [info] Extension host (LocalProcess pid: 23408) is responsive.
+2026-04-09 13:35:01.947 [info] [Extensions]: Checking for updates. Reason: Product update
+2026-04-09 13:35:20.323 [error] Error fetching user pricing info: [unauthenticated] Error
+2026-04-09 13:35:20.412 [error] [unauthenticated] Error: ConnectError: [unauthenticated] Error
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.availableDocs (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async o3u.availableDocs (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:46710:8022)
+    at async Object.fn (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43658:31500) [unauthenticated] Error
+2026-04-09 13:35:20.430 [error] Error fetching user privacy mode: [unauthenticated] Error
+2026-04-09 13:35:20.436 [error] [unauthenticated] Error: ConnectError: [unauthenticated] Error
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.getDefaultModelNudgeData (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async o3u.performDefaultModelRequest (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:46710:13193) [unauthenticated] Error
+2026-04-09 13:35:20.438 [error] [unauthenticated] Error: ConnectError: [unauthenticated] Error
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.getEmail (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async qqa.getEmailAndSignUpType (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48642:836) [unauthenticated] Error
+2026-04-09 13:35:20.439 [error] [unauthenticated] Error: ConnectError: [unauthenticated] Error
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.availableDocs (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async o3u.availableDocs (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:46710:8022)
+    at async Object.fn (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43658:31500) [unauthenticated] Error
+2026-04-09 13:35:20.441 [error] [unauthenticated] Error: ConnectError: [unauthenticated] Error
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.getEmail (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async qqa.getEmailAndSignUpType (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:48642:836) [unauthenticated] Error
+2026-04-09 13:35:20.447 [error] [unauthenticated] Error: ConnectError: [unauthenticated] Error
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.availableModels (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async Wrd.keepCppModelStateUpdated (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:49817:16501)
+    at async Wrd.loadCppConfigIncludingHandlingProAccess (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:49827:1259) [unauthenticated] Error
+2026-04-09 13:35:20.451 [error] [unauthenticated] Error: ConnectError: [unauthenticated] Error
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.availableDocs (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async o3u.availableDocs (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:46710:8022)
+    at async vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:49853:66758 [unauthenticated] Error
+2026-04-09 13:35:21.634 [info] [Cursor Proclist] Local collection enabled by dynamic config change
+2026-04-09 13:35:21.839 [info] [Cursor Proclist Polling] Started polling (every 5 min)
+2026-04-09 13:35:21.840 [info] [ShellExec] Created session 4376f0bd-0bc5-4c4c-b5a7-719138fdea18 on LocalProcess host
+2026-04-09 13:37:19.792 [info] Extension host (LocalProcess pid: 23408) is unresponsive.
+2026-04-09 13:37:19.793 [warning] [ExtensionService] No inspect port found for LocalProcess pid: 23408
+2026-04-09 13:37:38.845 [info] Extension host (LocalProcess pid: 23408) is responsive.
+2026-04-09 13:37:42.080 [info] Extension host (LocalProcess pid: 23408) is unresponsive.
+2026-04-09 13:37:42.081 [warning] [ExtensionService] No inspect port found for LocalProcess pid: 23408
+2026-04-09 13:37:44.097 [info] Extension host (LocalProcess pid: 23408) is responsive.
+2026-04-09 13:38:12.052 [info] Extension host (LocalProcess pid: 23408) is unresponsive.
+2026-04-09 13:38:12.053 [warning] [ExtensionService] No inspect port found for LocalProcess pid: 23408
+2026-04-09 13:38:21.732 [info] Extension host (LocalProcess pid: 23408) is responsive.
+2026-04-09 13:39:28.247 [error] Error fetching user privacy mode: [internal]
+2026-04-09 13:39:28.285 [error] An unknown error occurred. Please consult the log for more details. {"name":"ConnectError","rawMessage":"read ECONNRESET","code":10,"metadata":{},"details":[],"cause":{"errno":-4077,"code":"ECONNRESET","syscall":"read"}}
+2026-04-09 13:39:29.009 [error] [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh: ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.getDefaultModelNudgeData (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async o3u.performDefaultModelRequest (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:46710:13193)
+    at async Promise.all (index 1)
+    at async Iba.withSemaphore (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34205:257661) [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+2026-04-09 13:39:30.017 [error] An unknown error occurred. Please consult the log for more details. {"name":"ConnectError","rawMessage":"getaddrinfo ENOTFOUND api2.cursor.sh","code":14,"metadata":{},"details":[],"cause":{"errno":-3008,"code":"ENOTFOUND","syscall":"getaddrinfo","hostname":"api2.cursor.sh"}}
+2026-04-09 13:39:34.420 [error] An unknown error occurred. Please consult the log for more details. {"name":"ConnectError","rawMessage":"getaddrinfo ENOTFOUND api2.cursor.sh","code":14,"metadata":{},"details":[],"cause":{"errno":-3008,"code":"ENOTFOUND","syscall":"getaddrinfo","hostname":"api2.cursor.sh"}}
+2026-04-09 13:43:45.043 [error] Error fetching user privacy mode: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+2026-04-09 13:43:52.365 [error] [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh: ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.getDefaultModelNudgeData (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async o3u.performDefaultModelRequest (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:46710:13193)
+    at async Promise.all (index 1)
+    at async Iba.withSemaphore (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34205:257661) [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+2026-04-09 13:44:12.551 [error] An unknown error occurred. Please consult the log for more details. {"name":"ConnectError","rawMessage":"read ECONNRESET","code":10,"metadata":{},"details":[],"cause":{"errno":-4077,"code":"ECONNRESET","syscall":"read"}}
+2026-04-09 13:46:52.761 [info] Extension host (LocalProcess pid: 23408) is unresponsive.
+2026-04-09 13:46:52.764 [warning] [ExtensionService] No inspect port found for LocalProcess pid: 23408
+2026-04-09 13:46:56.468 [info] Extension host (LocalProcess pid: 23408) is responsive.
+2026-04-09 13:48:48.487 [error] Error fetching user privacy mode: [unauthenticated] Error
+2026-04-09 13:48:55.296 [error] [unauthenticated] Error: ConnectError: [unauthenticated] Error
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.getDefaultModelNudgeData (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async o3u.performDefaultModelRequest (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:46710:13193)
+    at async Promise.all (index 1)
+    at async Iba.withSemaphore (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34205:257661) [unauthenticated] Error
+2026-04-09 13:54:09.323 [error] Error fetching user privacy mode: [unauthenticated] Error
+2026-04-09 13:55:04.723 [error] [unauthenticated] Error: ConnectError: [unauthenticated] Error
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.getDefaultModelNudgeData (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async o3u.performDefaultModelRequest (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:46710:13193)
+    at async Promise.all (index 1)
+    at async Iba.withSemaphore (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34205:257661) [unauthenticated] Error
+2026-04-09 13:58:48.255 [error] Error fetching user privacy mode: [unauthenticated] Error
+2026-04-09 13:58:55.776 [error] [unauthenticated] Error: ConnectError: [unauthenticated] Error
+    at t (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:43803:44649)
+    at async Object.getDefaultModelNudgeData (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34099:4386)
+    at async o3u.performDefaultModelRequest (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:46710:13193)
+    at async Promise.all (index 1)
+    at async Iba.withSemaphore (vscode-file://vscode-app/c:/Users/nisha/AppData/Local/Programs/cursor/resources/app/out/vs/workbench/workbench.desktop.main.js:34205:257661) [unauthenticated] Error
+2026-04-09 14:01:38.640 [info] Extension host (LocalProcess pid: 23408) is unresponsive.
+2026-04-09 14:01:38.641 [warning] [ExtensionService] No inspect port found for LocalProcess pid: 23408
+2026-04-09 14:01:38.959 [info] Extension host (LocalProcess pid: 23408) is responsive.
+2026-04-09 14:01:48.058 [info] Extension host (LocalProcess pid: 23408) is unresponsive.
+2026-04-09 14:01:48.058 [warning] [ExtensionService] No inspect port found for LocalProcess pid: 23408
+2026-04-09 14:01:50.146 [info] Extension host (LocalProcess pid: 23408) is responsive.
+2026-04-09 14:02:14.144 [warning] [MainThreadCursor] Failed to flush aggregating provider batch Canceled
+2026-04-09 14:02:15.079 [warning] [lifecycle] onWillShutdown is taking a long time, pending operations: join.closeStorage

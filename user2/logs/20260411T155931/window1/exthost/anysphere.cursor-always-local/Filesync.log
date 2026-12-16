@@ -1,0 +1,92 @@
+2026-04-11 16:00:56.563 [error] Failed to check if file sync is enabled for user {}
+2026-04-11 16:00:56.563 [error] Failed to fetch fsConfig File sync is disabled
+2026-04-11 16:00:56.563 [error] Failed to fetch fsConfig File sync is disabled
+2026-04-11 16:00:56.563 [info] [registerEventListeners] Registering event listeners
+2026-04-11 16:00:58.092 [info] [ENABLED STATUS] Filesync enabled from server.
+2026-04-11 16:00:58.561 [info] Fetched fsConfig in 467.7468999999983ms
+2026-04-11 16:00:58.562 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2026-04-11 16:01:04.578 [info] [ENABLED STATUS] Filesync enabled from server.
+2026-04-11 16:01:04.835 [info] Starting sync of visible tabs
+2026-04-11 16:01:04.835 [info] Synced all visible tabs in 0.460399999996298ms
+2026-04-11 16:01:05.428 [info] [ENABLED STATUS] Filesync enabled from server.
+2026-04-11 16:01:05.434 [info] Fetched fsConfig in 855.6889999999985ms
+2026-04-11 16:01:05.434 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2026-04-11 16:01:05.435 [info] File sync enabled status: true
+2026-04-11 16:01:05.435 [info] Starting sync of visible tabs
+2026-04-11 16:01:05.435 [info] Synced all visible tabs in 0.17859999999927823ms
+2026-04-11 16:01:05.698 [info] Fetched fsConfig in 269.9953999999998ms
+2026-04-11 16:01:05.698 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2026-04-11 16:09:54.310 [info] Uploaded file frontend/src/pages/VirtualTryOn.js modelVersion=2 in 1972.5538999999408ms
+2026-04-11 16:09:59.253 [info] Synced file frontend/src/pages/VirtualTryOn.js modelVersion=3 in 262.65460000000894ms
+2026-04-11 16:10:04.323 [info] Synced file frontend/src/pages/VirtualTryOn.js modelVersion=4 in 254.44160000002012ms
+2026-04-11 16:10:13.626 [info] Synced file frontend/src/pages/VirtualTryOn.js modelVersion=5 in 267.3144999999786ms
+2026-04-11 16:10:21.146 [info] Uploaded file postman_jewelry_seed.json modelVersion=2 in 262.497999999905ms
+2026-04-11 16:22:54.015 [info] Uploaded file backend/routes/ai.py modelVersion=2 in 898.2481000002008ms
+2026-04-11 16:23:02.098 [info] Synced file backend/routes/ai.py modelVersion=3 in 256.0498999999836ms
+2026-04-11 16:23:14.342 [info] Synced file backend/routes/ai.py modelVersion=4 in 284.781799999997ms
+2026-04-11 16:23:23.818 [info] Synced file backend/routes/ai.py modelVersion=5 in 264.4804000000004ms
+2026-04-11 16:23:29.163 [info] Synced file backend/routes/ai.py modelVersion=6 in 253.03879999998026ms
+2026-04-11 16:32:41.441 [info] Uploaded file frontend/src/services/api.js modelVersion=2 in 1343.188300000038ms
+2026-04-11 16:32:42.541 [info] Synced file frontend/src/services/api.js modelVersion=3 in 278.60659999982454ms
+2026-04-11 16:32:51.816 [info] Uploaded file frontend/src/pages/VirtualTryOn.js modelVersion=2 in 700.7095999999437ms
+2026-04-11 16:32:52.924 [info] Synced file frontend/src/pages/VirtualTryOn.js modelVersion=3 in 268.06050000013784ms
+2026-04-11 16:32:57.782 [info] Synced file frontend/src/pages/VirtualTryOn.js modelVersion=4 in 264.3491999998223ms
+2026-04-11 16:32:59.468 [info] Synced file frontend/src/pages/VirtualTryOn.js modelVersion=5 in 269.623399999924ms
+2026-04-11 16:33:01.268 [info] Synced file frontend/src/pages/VirtualTryOn.js modelVersion=6 in 263.9281999999657ms
+2026-04-11 16:33:04.076 [info] Synced file frontend/src/pages/VirtualTryOn.js modelVersion=7 in 257.8229000000283ms
+2026-04-11 16:33:06.075 [info] Synced file frontend/src/pages/VirtualTryOn.js modelVersion=8 in 264.0978999999352ms
+2026-04-11 16:33:07.772 [info] Synced file frontend/src/pages/VirtualTryOn.js modelVersion=9 in 268.0629999998491ms
+2026-04-11 16:33:11.010 [info] Synced file frontend/src/pages/VirtualTryOn.js modelVersion=10 in 257.9643999999389ms
+2026-04-11 16:33:14.210 [info] Synced file frontend/src/pages/VirtualTryOn.js modelVersion=11 in 275.2182999998331ms
+2026-04-11 16:33:18.784 [info] Synced file frontend/src/pages/VirtualTryOn.js modelVersion=12 in 1307.6056000001263ms
+2026-04-11 16:33:18.805 [info] Synced file frontend/src/pages/VirtualTryOn.js modelVersion=13 in 284.6186999999918ms
+2026-04-11 16:33:21.102 [info] Synced file frontend/src/pages/VirtualTryOn.js modelVersion=14 in 265.30000000004657ms
+2026-04-11 16:33:52.773 [info] Uploaded file frontend/src/pages/UploadImage.js modelVersion=2 in 271.0112000000663ms
+2026-04-11 16:34:49.945 [info] [ENABLED STATUS] Filesync enabled from server.
+2026-04-11 16:34:50.222 [info] Fetched fsConfig in 262.04590000002645ms
+2026-04-11 16:34:50.223 [info] FSConfig response: {"checkFilesyncHashPercent":0.004999999888241291,"rateLimiterBreakerResetTimeMs":300000,"rateLimiterRps":10,"rateLimiterBurstCapacity":50,"maxRecentUpdatesStored":100,"maxModelVersionCacheSize":100,"maxFileSizeToSyncBytes":500000,"syncRetryMaxAttempts":3,"syncRetryInitialDelayMs":20,"syncRetryTimeMultiplier":2,"fileSyncStatusMaxCacheSize":5,"successiveSyncsRequiredForReliance":5,"extraSuccessfulSyncsNeededAfterErrors":0,"bigChangeStrippingThresholdBytes":10000,"lastNUpdatesToSend":15,"fileSyncStatusTtlMs":300000,"syncDebounceMs":250,"syncUpdateThreshold":10}
+2026-04-11 16:34:50.235 [info] File sync enabled status: true
+2026-04-11 16:34:50.235 [info] Starting sync of visible tabs
+2026-04-11 16:34:50.236 [info] Synced all visible tabs in 12.518599999835715ms
+2026-04-11 16:58:23.290 [info] Uploaded file frontend/src/pages/VirtualTryOn.js modelVersion=15 in 815.9687000000849ms
+2026-04-11 17:01:07.696 [info] Uploaded file backend/sql/jewelry_delete_examples.sql modelVersion=2 in 499.59689999977127ms
+2026-04-11 17:13:10.201 [info] Uploaded file frontend/src/pages/Recommendations.js modelVersion=1 in 808.3473000004888ms
+2026-04-11 17:13:10.202 [info] Handled visible editors change in 7393.13030000031ms
+2026-04-11 17:13:47.464 [info] Handled visible editors change in 0.2594999996945262ms
+2026-04-11 17:13:48.151 [info] Uploaded file frontend/src/services/aiApi.js modelVersion=1 in 316.3966999994591ms
+2026-04-11 17:13:48.151 [info] Handled visible editors change in 492.46220000088215ms
+2026-04-11 17:13:55.773 [info] Handled visible editors change in 0.2260999996215105ms
+2026-04-11 17:13:56.507 [info] Uploaded file frontend/src/services/api.js modelVersion=3 in 256.9653000002727ms
+2026-04-11 17:13:56.508 [info] Handled visible editors change in 687.6426999997348ms
+2026-04-11 17:14:09.527 [info] Handled visible editors change in 0.28080000076442957ms
+2026-04-11 17:14:10.089 [info] Uploaded file frontend/src/services/jewelryApi.js modelVersion=1 in 350.21059999987483ms
+2026-04-11 17:14:10.090 [info] Handled visible editors change in 479.02969999983907ms
+2026-04-11 17:14:14.442 [info] Handled visible editors change in 0.3087000008672476ms
+2026-04-11 17:14:15.094 [info] Uploaded file frontend/src/services/uploadApi.js modelVersion=1 in 400.7536999993026ms
+2026-04-11 17:14:15.095 [info] Handled visible editors change in 532.785000000149ms
+2026-04-11 17:14:55.771 [info] Handled visible editors change in 0.21909999940544367ms
+2026-04-11 17:14:56.722 [info] Uploaded file backend/app.py modelVersion=1 in 496.42769999988377ms
+2026-04-11 17:14:56.722 [info] Handled visible editors change in 686.7041999995708ms
+2026-04-11 17:15:04.609 [info] Handled visible editors change in 0.25679999962449074ms
+2026-04-11 17:15:05.130 [info] Uploaded file backend/config.py modelVersion=1 in 261.1334000006318ms
+2026-04-11 17:15:05.130 [info] Handled visible editors change in 433.7428999999538ms
+2026-04-11 17:15:14.106 [info] Handled visible editors change in 0.7059000004082918ms
+2026-04-11 17:15:14.804 [info] Uploaded file backend/sql/jewelry_delete_examples.sql modelVersion=2 in 261.02309999987483ms
+2026-04-11 17:15:14.804 [info] Handled visible editors change in 479.67669999971986ms
+2026-04-11 17:15:26.649 [info] Handled visible editors change in 0.23060000035911798ms
+2026-04-11 17:15:27.410 [info] Uploaded file backend/routes/ai.py modelVersion=1 in 375.10279999952763ms
+2026-04-11 17:15:27.410 [info] Handled visible editors change in 578.8473999993876ms
+2026-04-11 17:16:31.531 [info] Handled visible editors change in 0.26179999951273203ms
+2026-04-11 17:16:32.105 [info] Uploaded file backend/routes/auth.py modelVersion=1 in 274.67379999998957ms
+2026-04-11 17:16:32.105 [info] Handled visible editors change in 463.942300000228ms
+2026-04-11 17:16:38.369 [info] Handled visible editors change in 0.24230000004172325ms
+2026-04-11 17:16:38.977 [info] Uploaded file backend/routes/cart.py modelVersion=1 in 356.54359999950975ms
+2026-04-11 17:16:38.977 [info] Handled visible editors change in 523.6072999993339ms
+2026-04-11 17:16:41.479 [info] Handled visible editors change in 0.27949999924749136ms
+2026-04-11 17:16:42.046 [info] Uploaded file backend/routes/jewelry.py modelVersion=1 in 288.175199999474ms
+2026-04-11 17:16:42.047 [info] Handled visible editors change in 464.67690000031143ms
+2026-04-11 17:16:57.370 [info] Handled visible editors change in 0.22589999996125698ms
+2026-04-11 17:16:57.919 [info] Uploaded file backend/routes/upload.py modelVersion=1 in 310.84660000074655ms
+2026-04-11 17:16:57.919 [info] Handled visible editors change in 467.934299999848ms
+2026-04-11 17:17:10.908 [info] Handled visible editors change in 0.2990999994799495ms
+2026-04-11 17:17:11.020 [info] Handled visible editors change in 1.2020999994128942ms

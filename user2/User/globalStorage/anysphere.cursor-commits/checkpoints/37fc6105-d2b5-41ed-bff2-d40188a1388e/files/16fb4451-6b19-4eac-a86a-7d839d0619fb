@@ -1,0 +1,98 @@
+import { useEffect, useState } from "react";
+import { getRecommendations } from "../services/aiApi";
+import "./PageShell.css";
+import "./Jewelry.css";
+
+export default function Recommendations() {
+  const [faceShape, setFaceShape] = useState("");
+  const [items, setItems] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
+
+  useEffect(() => {
+    const savedShape = localStorage.getItem("virtualgems_face_shape") || "";
+    setFaceShape(savedShape);
+
+    if (!savedShape) {
+      setLoading(false);
+      setError("No detected face shape found. Please upload an image first.");
+      return;
+    }
+
+    let cancelled = false;
+    async function loadRecommendations() {
+      setLoading(true);
+      setError("");
+      try {
+        const data = await getRecommendations(savedShape, 6);
+        if (!cancelled) {
+          setItems(data.recommendations || []);
+        }
+      } catch (err) {
+        if (!cancelled) {
+          setError(err.message || "Failed to load recommendations.");
+          setItems([]);
+        }
+      } finally {
+        if (!cancelled) setLoading(false);
+      }
+    }
+
+    loadRecommendations();
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  return (
+    <section className="card page">
+      <h1>Recommendations</h1>
+      <p>Top picks based on your detected face shape.</p>
+      {faceShape ? <p className="hint">Detected shape: {faceShape}</p> : null}
+      {loading ? <p className="hint">Loading recommendations...</p> : null}
+      {error ? <p className="hint upload-err">{error}</p> : null}
+      {!loading && !error && items.length === 0 ? (
+        <p className="hint">No matching jewelry items found.</p>
+      ) : null}
+
+      <div className="jewelry-grid">
+        {items.map((item) => (
+          <article className="card jewelry-card" key={item.id}>
+            <div className="jewelry-card__imageWrap">
+              {item.image ? (
+                <img
+                  className="jewelry-card__image"
+                  src={item.image}
+                  alt={item.name}
+                  loading="lazy"
+                />
+              ) : (
+                <div className="jewelry-card__placeholder">
+                  {item.name?.charAt(0) || "?"}
+                </div>
+              )}
+            </div>
+            <div className="jewelry-card__body">
+              <h2 className="jewelry-card__title">{item.name}</h2>
+              <div className="jewelry-card__meta">
+                <span className="jewelry-tag">{item.type}</span>
+                <span className="jewelry-tag">{item.style}</span>
+                <span className="jewelry-tag">Score: {item.match_score ?? 0}</span>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+
+      <div className="grid two" style={{ marginTop: 16 }}>
+        <div className="card page">
+          <h1 style={{ fontSize: 18 }}>How it works</h1>
+          <p className="hint">
+            Upload Image → Face Shape Detection → Recommendation Engine
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+}
+

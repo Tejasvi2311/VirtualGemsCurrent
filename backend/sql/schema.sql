@@ -1,0 +1,35 @@
+
+
+CREATE DATABASE IF NOT EXISTS virtualgems
+  CHARACTER SET utf8mb4
+  COLLATE utf8mb4_unicode_ci;
+
+USE virtualgems;
+
+CREATE TABLE IF NOT EXISTS users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(120) NOT NULL UNIQUE,
+    password_hash VARCHAR(255) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS jewelry_items (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(200) NOT NULL,
+    type VARCHAR(100) NOT NULL,
+    style VARCHAR(100) NOT NULL,
+    image VARCHAR(500) NOT NULL DEFAULT '',
+    description TEXT,
+    price DECIMAL(10, 2) NOT NULL DEFAULT 2999.00,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS personalized_jewelry (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    user_id INT NULL,
+    original_image_url VARCHAR(500) NOT NULL,
+    edited_image_url VARCHAR(500) NULL,
+    prompt TEXT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

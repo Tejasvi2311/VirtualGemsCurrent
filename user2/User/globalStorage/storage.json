@@ -1,0 +1,75 @@
+{
+    "telemetry.macMachineId": "2a603c22ca6a3b8d9244bdc00265387a86d8b6ff1208b202edab9fa322acc81d",
+    "telemetry.machineId": "456281c5b604790c7a22f3b5d40db7b6f2d7186a6a28c993357dbf229a33e520",
+    "telemetry.sqmId": "{6C562F0B-043F-4D61-A59B-F1A6E9CAFC6A}",
+    "telemetry.devDeviceId": "589ea05f-7da4-4f16-b9e9-a11e799b53c1",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///c%3A/Users/nisha/OneDrive/Desktop/VirtualGemsCur"
+            }
+        ],
+        "emptyWindows": []
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///c%3A/Users/nisha/OneDrive/Desktop/VirtualGemsCur": "__default__profile__"
+        },
+        "emptyWindows": {}
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#181818",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "rgba(228, 228, 228, 0.92)",
+            "background": "#181818",
+            "editorBackground": "#181818",
+            "titleBarBackground": "#141414",
+            "titleBarBorder": "rgba(228, 228, 228, 0.07)",
+            "activityBarBackground": "#141414",
+            "sideBarBackground": "#141414",
+            "sideBarBorder": "rgba(228, 228, 228, 0.07)",
+            "statusBarBackground": "#141414",
+            "statusBarBorder": "rgba(228, 228, 228, 0.07)",
+            "statusBarNoFolderBackground": "#141414"
+        },
+        "layoutInfo": {
+            "sideBarSide": "right",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 0,
+            "sideBarWidth": 214,
+            "auxiliarySideBarWidth": 315,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///c%3A/Users/nisha/OneDrive/Desktop/VirtualGemsCur",
+            "backupPath": "C:\\Users\\nisha\\OneDrive\\Desktop\\VirtualGemsCur\\user2\\Backups\\f58961bc1aabf39695e5be6b57bceb9c",
+            "uiState": {
+                "mode": 0,
+                "x": 268,
+                "y": 32,
+                "width": 1000,
+                "height": 800
+            }
+        },
+        "openedWindows": []
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "auxiliarySideBarWidth": [
+                315,
+                [
+                    "af2ece1507cb769e719a3368209bc893"
+                ]
+            ]
+        }
+    }
+}

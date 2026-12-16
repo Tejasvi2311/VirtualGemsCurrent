@@ -1,0 +1,20 @@
+# VirtualGems backend: Flask API, MySQL, JWT auth, and MediaPipe face routes.
+# Use 64-bit Python 3.10, 3.11, or 3.12 on Windows.
+# Old full machine export (not needed to run this app): requirements-full-legacy.txt
+
+# --- Core API ---
+Flask==3.1.1
+flask-cors==6.0.1
+mysql-connector-python==9.3.0
+python-dotenv==1.1.0
+bcrypt==4.3.0
+PyJWT==2.10.1
+razorpay==1.4.2
+openai
+
+# --- /api/ai/face-detect and /api/ai/face-shape (cv2 + MediaPipe) ---
+# Pin OpenCV contrib to one version so pip does not install two different cv2 builds.
+mediapipe==0.10.18
+opencv-contrib-python==4.10.0.84
+numpy>=1.26,<2.3
+protobuf>=4.25.3,<5

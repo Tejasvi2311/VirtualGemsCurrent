@@ -1,0 +1,12 @@
+2026-04-09 13:34:54.617 [error] Error getting repo info: Failed to execute git
+2026-04-09 13:34:54.618 [error] Error: Failed to execute git
+	at t.Git._execOld (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\git\dist\main.js:2:38262)
+	at async t.Git.exec (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\git\dist\main.js:2:36605)
+	at async t.GitProvider.executeGitCommandStable (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-retrieval\dist\main.js:2:122025)
+	at async t.GitProvider.getRepoInfo (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-retrieval\dist\main.js:2:95564)
+2026-04-09 13:34:54.618 [warning] Failed to get symbolic ref: Failed to execute git
+2026-04-09 13:34:54.618 [error] Error getting repo info: Failed to execute git
+2026-04-09 13:34:54.618 [warning] [FastIndexer] getInitialValues: timeout waiting for auth {"hasCreds":true,"hasToken":false,"pollCount":4,"elapsedMs":2712}
+2026-04-09 13:34:54.618 [warning] Failed to read .git/HEAD: A system error occurred (ENOENT: no such file or directory, open 'C:\Users\nisha\AppData\Local\Programs\cursor\.git\HEAD')
+2026-04-09 13:34:54.618 [error] accessToken is undefined. User is not logged in. We shouldn't do any indexing.
+2026-04-09 13:34:59.477 [warning] Failed to get branches from remote: Failed to execute git

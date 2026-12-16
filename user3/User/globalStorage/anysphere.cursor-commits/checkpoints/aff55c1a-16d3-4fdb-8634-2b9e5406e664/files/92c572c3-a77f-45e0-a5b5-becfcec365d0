@@ -1,0 +1,132 @@
+import { useCallback, useEffect, useState } from "react";
+import { useNavigate } from "react-router-dom";
+import FaceUploadCard from "../components/FaceUploadCard";
+import { getRecommendations } from "../services/aiApi";
+import "./PageShell.css";
+import "./Jewelry.css";
+
+export default function Recommendations() {
+  const navigate = useNavigate();
+  const [faceShape, setFaceShape] = useState(
+    () => localStorage.getItem("virtualgems_face_shape") || ""
+  );
+  const [items, setItems] = useState([]);
+  const [loading, setLoading] = useState(!!localStorage.getItem("virtualgems_face_shape"));
+  const [error, setError] = useState("");
+
+  const loadForShape = useCallback(async (shape) => {
+    if (!shape) {
+      setItems([]);
+      setLoading(false);
+      return;
+    }
+    setLoading(true);
+    setError("");
+    try {
+      const data = await getRecommendations(shape, 12);
+      setItems(data.recommendations || []);
+    } catch (err) {
+      setError(err.message || "Could not load recommendations.");
+      setItems([]);
+    } finally {
+      setLoading(false);
+    }
+  }, []);
+
+  useEffect(() => {
+    loadForShape(faceShape);
+  }, [faceShape, loadForShape]);
+
+  const onUploadDetected = (shape) => {
+    setFaceShape(shape || "");
+  };
+
+  const openTryOn = (item) => {
+    localStorage.setItem("virtualgems_tryon_item", JSON.stringify(item));
+    navigate("/virtual-try-on?autostart=1");
+  };
+
+  return (
+    <div className="rec-page">
+      <section className="card page">
+        <h1>Recommendations</h1>
+        <p>
+          Upload a clear front-facing photo—we analyze your face shape and show a short list of
+          suggested pieces here. Only these recommendations appear in the row below (not the full
+          catalog).
+        </p>
+
+        <FaceUploadCard
+          title="Upload your photo"
+          subtitle="Use good lighting, face the camera, and keep hair away from your jawline for best results."
+          onDetected={onUploadDetected}
+        />
+
+        {faceShape ? (
+          <p className="hint" style={{ marginTop: 12 }}>
+            Face shape used: <strong>{faceShape}</strong>
+          </p>
+        ) : (
+          <p className="hint" style={{ marginTop: 12 }}>
+            Upload a photo above to generate personalized recommendations.
+          </p>
+        )}
+      </section>
+
+      <section className="card page">
+        <h2 className="rec-subheading">Your recommended jewelry</h2>
+        <p className="hint">
+          Scroll sideways on smaller screens. Each card includes a virtual try-on that opens your
+          camera.
+        </p>
+
+        {loading ? <p className="hint">Loading recommendations…</p> : null}
+        {error ? <p className="hint upload-err">{error}</p> : null}
+
+        {!loading && !error && faceShape && items.length === 0 ? (
+          <p className="hint">No recommendations for this profile yet.</p>
+        ) : null}
+
+        {!faceShape && !loading ? (
+          <p className="hint">Recommendations will appear after you upload and analyze a photo.</p>
+        ) : null}
+
+        <div className="vg-rec-scroll">
+          {items.map((item) => (
+            <article className="card jewelry-card" key={item.id}>
+              <div className="jewelry-card__imageWrap">
+                {item.image ? (
+                  <img
+                    className="jewelry-card__image"
+                    src={item.image}
+                    alt={item.name}
+                    loading="lazy"
+                  />
+                ) : (
+                  <div className="jewelry-card__placeholder">
+                    {item.name?.charAt(0) || "?"}
+                  </div>
+                )}
+              </div>
+              <div className="jewelry-card__body">
+                <h2 className="jewelry-card__title">{item.name}</h2>
+                <div className="jewelry-card__meta">
+                  {item.type ? <span className="jewelry-tag">{item.type}</span> : null}
+                  {item.style ? <span className="jewelry-tag">{item.style}</span> : null}
+                  {item.match_score != null ? (
+                    <span className="jewelry-tag">Match {Number(item.match_score).toFixed(2)}</span>
+                  ) : null}
+                </div>
+                <div className="jewelry-card__actions">
+                  <button type="button" className="btn" onClick={() => openTryOn(item)}>
+                    Virtual try-on
+                  </button>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+    </div>
+  );
+}

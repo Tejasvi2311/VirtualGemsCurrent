@@ -1,0 +1,49 @@
+{
+  "_comment": "POST each object as JSON body to http://127.0.0.1:5000/api/jewelry/add with header Content-Type: application/json. Start the React app so localhost:3000 serves /jewelry-samples/*.png, or replace image URLs with your own https links or http://127.0.0.1:5000/uploads/yourfile.png after upload.",
+  "endpoint": "POST http://127.0.0.1:5000/api/jewelry/add",
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "sample_bodies": [
+    {
+      "name": "Gold drop earrings (sample PNG)",
+      "type": "earrings",
+      "style": "drop",
+      "image": "http://localhost:3000/jewelry-samples/earrings-procedural.png",
+      "description": "Transparent-style sample; replace URL with your asset when ready.",
+      "price": 1999
+    },
+    {
+      "name": "Statement gold necklace (photo PNG)",
+      "type": "necklace",
+      "style": "statement",
+      "image": "https://pngimg.com/d/necklace_PNG109.png",
+      "description": "Large transparent PNG from pngimg (check their license for your use case).",
+      "price": 5999
+    },
+    {
+      "name": "Simple gold necklace (sample PNG)",
+      "type": "necklace",
+      "style": "minimal",
+      "image": "http://localhost:3000/jewelry-samples/necklace-procedural.png",
+      "description": "Lightweight sample PNG included in this project.",
+      "price": 4999
+    },
+    {
+      "name": "Pearl strand necklace (photo PNG)",
+      "type": "necklace",
+      "style": "classic",
+      "image": "http://localhost:3000/jewelry-samples/necklace-gold.png",
+      "description": "Downloaded sample; file is large — swap for a smaller PNG if needed.",
+      "price": 5499
+    },
+    {
+      "name": "Silver tone earrings (duplicate sample)",
+      "type": "earrings",
+      "style": "stud",
+      "image": "http://localhost:3000/jewelry-samples/earrings-procedural.png",
+      "description": "Same asset as first row — use as a template; change name/type and point image to your PNG.",
+      "price": 1799
+    }
+  ]
+}

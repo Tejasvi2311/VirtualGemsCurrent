@@ -1,0 +1,471 @@
+2026-04-13 12:36:23.126 [info] Extension host with pid 8148 started
+2026-04-13 12:36:23.126 [info] [ExtHostShellExec] Detecting sandbox support...
+2026-04-13 12:36:23.126 [info] [ExtHostShellExec] Platform: win32, Shell type: unknown
+2026-04-13 12:36:23.126 [info] [ExtHostShellExec] dirname: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\out\vs\workbench\api\node
+2026-04-13 12:36:23.126 [info] [ExtHostShellExec] Sandbox helper path: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\cursorsandbox.exe
+2026-04-13 12:36:23.126 [info] [ExtHostShellExec] process.resourcesPath: C:\Users\nisha\AppData\Local\Programs\cursor\resources
+2026-04-13 12:36:23.126 [info] [ExtHostShellExec] process.execPath: C:\Users\nisha\AppData\Local\Programs\cursor\Cursor.exe
+2026-04-13 12:36:23.127 [info] [shell-exec:sandbox] [isSandboxHelperSupported] Starting sandbox support check...
+2026-04-13 12:36:23.127 [info] [shell-exec:sandbox] [checkBinaryAvailable] Resolved binary path: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\cursorsandbox.exe
+2026-04-13 12:36:23.127 [info] [shell-exec:sandbox] [checkBinaryAvailable] Binary path exists: true
+2026-04-13 12:36:23.127 [info] [shell-exec:sandbox] [isSandboxHelperSupported] win32: returning false (proxy-only, no filesystem sandbox)
+2026-04-13 12:36:23.127 [info] [ExtHostShellExec] Sandbox support detected: false, platform: win32, kernelVersion: N/A
+2026-04-13 12:36:23.132 [info] Extension host with pid 10852 started
+2026-04-13 12:36:23.132 [info] [ExtHostShellExec] Detecting sandbox support...
+2026-04-13 12:36:23.132 [info] [ExtHostShellExec] Platform: win32, Shell type: unknown
+2026-04-13 12:36:23.132 [info] [ExtHostShellExec] dirname: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\out\vs\workbench\api\node
+2026-04-13 12:36:23.132 [info] [ExtHostShellExec] Sandbox helper path: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\cursorsandbox.exe
+2026-04-13 12:36:23.132 [info] [ExtHostShellExec] process.resourcesPath: C:\Users\nisha\AppData\Local\Programs\cursor\resources
+2026-04-13 12:36:23.132 [info] [ExtHostShellExec] process.execPath: C:\Users\nisha\AppData\Local\Programs\cursor\Cursor.exe
+2026-04-13 12:36:23.132 [info] [shell-exec:sandbox] [isSandboxHelperSupported] Starting sandbox support check...
+2026-04-13 12:36:23.132 [info] [shell-exec:sandbox] [checkBinaryAvailable] Resolved binary path: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\cursorsandbox.exe
+2026-04-13 12:36:23.132 [info] [shell-exec:sandbox] [checkBinaryAvailable] Binary path exists: true
+2026-04-13 12:36:23.132 [info] [shell-exec:sandbox] [isSandboxHelperSupported] win32: returning false (proxy-only, no filesystem sandbox)
+2026-04-13 12:36:23.132 [info] [ExtHostShellExec] Sandbox support detected: false, platform: win32, kernelVersion: N/A
+2026-04-13 12:36:23.149 [info] Extension host with pid 20876 started
+2026-04-13 12:36:23.149 [info] [ExtHostShellExec] Detecting sandbox support...
+2026-04-13 12:36:23.149 [info] [ExtHostShellExec] Platform: win32, Shell type: unknown
+2026-04-13 12:36:23.149 [info] [ExtHostShellExec] dirname: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\out\vs\workbench\api\node
+2026-04-13 12:36:23.149 [info] [ExtHostShellExec] Sandbox helper path: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\cursorsandbox.exe
+2026-04-13 12:36:23.149 [info] [ExtHostShellExec] process.resourcesPath: C:\Users\nisha\AppData\Local\Programs\cursor\resources
+2026-04-13 12:36:23.149 [info] [ExtHostShellExec] process.execPath: C:\Users\nisha\AppData\Local\Programs\cursor\Cursor.exe
+2026-04-13 12:36:23.149 [info] [shell-exec:sandbox] [isSandboxHelperSupported] Starting sandbox support check...
+2026-04-13 12:36:23.149 [info] [shell-exec:sandbox] [checkBinaryAvailable] Resolved binary path: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\cursorsandbox.exe
+2026-04-13 12:36:23.149 [info] [shell-exec:sandbox] [checkBinaryAvailable] Binary path exists: true
+2026-04-13 12:36:23.150 [info] [shell-exec:sandbox] [isSandboxHelperSupported] win32: returning false (proxy-only, no filesystem sandbox)
+2026-04-13 12:36:23.150 [info] [ExtHostShellExec] Sandbox support detected: false, platform: win32, kernelVersion: N/A
+2026-04-13 12:36:23.161 [info] Eager extensions activated
+2026-04-13 12:36:23.173 [info] Extension host with pid 21512 started
+2026-04-13 12:36:23.173 [info] [ExtHostShellExec] Detecting sandbox support...
+2026-04-13 12:36:23.173 [info] [ExtHostShellExec] Platform: win32, Shell type: unknown
+2026-04-13 12:36:23.173 [info] [ExtHostShellExec] dirname: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\out\vs\workbench\api\node
+2026-04-13 12:36:23.173 [info] [ExtHostShellExec] Sandbox helper path: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\cursorsandbox.exe
+2026-04-13 12:36:23.173 [info] [ExtHostShellExec] process.resourcesPath: C:\Users\nisha\AppData\Local\Programs\cursor\resources
+2026-04-13 12:36:23.173 [info] [ExtHostShellExec] process.execPath: C:\Users\nisha\AppData\Local\Programs\cursor\Cursor.exe
+2026-04-13 12:36:23.173 [info] [shell-exec:sandbox] [isSandboxHelperSupported] Starting sandbox support check...
+2026-04-13 12:36:23.173 [info] [shell-exec:sandbox] [checkBinaryAvailable] Resolved binary path: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\cursorsandbox.exe
+2026-04-13 12:36:23.173 [info] [shell-exec:sandbox] [checkBinaryAvailable] Binary path exists: true
+2026-04-13 12:36:23.173 [info] [shell-exec:sandbox] [isSandboxHelperSupported] win32: returning false (proxy-only, no filesystem sandbox)
+2026-04-13 12:36:23.173 [info] [ExtHostShellExec] Sandbox support detected: false, platform: win32, kernelVersion: N/A
+2026-04-13 12:36:23.208 [info] Eager extensions activated
+2026-04-13 12:36:23.235 [info] [ExtHostShellExec] Initializing terminal executor with userTerminalHint: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2026-04-13 12:36:23.250 [info] [ExtHostShellExec] Initializing terminal executor with userTerminalHint: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2026-04-13 12:36:23.258 [info] [ExtHostShellExec] Initializing terminal executor with userTerminalHint: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2026-04-13 12:36:23.269 [info] [ExtHostShellExec] Initializing terminal executor with userTerminalHint: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2026-04-13 12:36:23.276 [info] ExtensionService#_doActivateExtension anysphere.cursor-always-local, startup: false, activationEvent: 'onStartupFinished'
+2026-04-13 12:36:23.289 [info] ExtensionService#_doActivateExtension anysphere.cursor-agent, startup: true, activationEvent: '*'
+2026-04-13 12:36:23.299 [info] ExtensionService#_doActivateExtension anysphere.cursor-retrieval, startup: false, activationEvent: 'onStartupFinished'
+2026-04-13 12:36:23.312 [info] ExtensionService#_doActivateExtension anysphere.cursor-agent-exec, startup: true, activationEvent: '*'
+2026-04-13 12:36:24.253 [info] ExtensionService#_doActivateExtension anysphere.cursor-socket, startup: false, activationEvent: 'onStartupFinished'
+2026-04-13 12:36:24.480 [info] ExtensionService#_doActivateExtension anysphere.cursor-checkout, startup: true, activationEvent: '*'
+2026-04-13 12:36:24.544 [info] Extension activated success: anysphere.cursor-always-local — 1140ms (code loading: 950ms, activate call: 10ms, activate resolved: 180ms)
+2026-04-13 12:36:24.546 [info] Extension activated success: anysphere.cursor-socket — 84ms (code loading: 84ms, activate call: 0ms, activate resolved: 0ms)
+2026-04-13 12:36:24.588 [info] Extension activated success: anysphere.cursor-checkout — 55ms (code loading: 54ms, activate call: 1ms, activate resolved: 0ms)
+2026-04-13 12:36:24.645 [info] Extension activated success: anysphere.cursor-agent-exec — 1271ms (code loading: 1163ms, activate call: 19ms, activate resolved: 89ms)
+2026-04-13 12:36:24.645 [info] Eager extensions activated
+2026-04-13 12:36:24.796 [info] ExtensionService#_doActivateExtension anysphere.cursor-polyfills-remote, startup: true, activationEvent: '*'
+2026-04-13 12:36:24.898 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-04-13 12:36:24.937 [info] Extension activated success: anysphere.cursor-agent — 1493ms (code loading: 1488ms, activate call: 0ms, activate resolved: 5ms)
+2026-04-13 12:36:24.940 [info] Extension activated success: anysphere.cursor-polyfills-remote — 101ms (code loading: 101ms, activate call: 0ms, activate resolved: 0ms)
+2026-04-13 12:36:24.941 [info] Extension activated success: vscode.git-base — 33ms (code loading: 33ms, activate call: 0ms, activate resolved: 0ms)
+2026-04-13 12:36:24.946 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-04-13 12:36:25.073 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-04-13 12:36:25.256 [info] Extension activated success: vscode.github — 148ms (code loading: 142ms, activate call: 1ms, activate resolved: 5ms)
+2026-04-13 12:36:25.369 [info] Extension activated success: vscode.git — 275ms (code loading: 126ms, activate call: 4ms, activate resolved: 145ms)
+2026-04-13 12:36:25.373 [info] Eager extensions activated
+2026-04-13 12:36:25.384 [info] ExtensionService#_doActivateExtension cursor.cursor-browser-automation, startup: false, activationEvent: 'onStartupFinished'
+2026-04-13 12:36:25.588 [info] Extension activated success: anysphere.cursor-retrieval — 2280ms (code loading: 2239ms, activate call: 3ms, activate resolved: 38ms)
+2026-04-13 12:36:25.856 [info] ExtensionService#_doActivateExtension anysphere.cursor-commits, startup: false, activationEvent: 'onStartupFinished'
+2026-04-13 12:36:26.748 [info] ExtensionService#_doActivateExtension anysphere.cursor-deeplink, startup: false, activationEvent: 'onStartupFinished'
+2026-04-13 12:36:26.989 [info] ExtensionService#_doActivateExtension anysphere.cursor-explorer, startup: false, activationEvent: 'onStartupFinished'
+2026-04-13 12:36:27.047 [info] ExtensionService#_doActivateExtension anysphere.cursor-mcp, startup: false, activationEvent: 'onStartupFinished'
+2026-04-13 12:36:27.827 [info] ExtensionService#_doActivateExtension anysphere.cursor-resolver-helper, startup: false, activationEvent: 'onStartupFinished'
+2026-04-13 12:36:28.264 [info] ExtensionService#_doActivateExtension anysphere.cursor-shadow-workspace, startup: false, activationEvent: 'onStartupFinished'
+2026-04-13 12:36:28.605 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-04-13 12:36:28.645 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-04-13 12:36:28.796 [info] Extension activated success: cursor.cursor-browser-automation — 474ms (code loading: 471ms, activate call: 2ms, activate resolved: 1ms)
+2026-04-13 12:36:28.799 [info] Extension activated success: anysphere.cursor-commits — 894ms (code loading: 891ms, activate call: 0ms, activate resolved: 3ms)
+2026-04-13 12:36:28.802 [info] Extension activated success: anysphere.cursor-deeplink — 241ms (code loading: 241ms, activate call: 0ms, activate resolved: 0ms)
+2026-04-13 12:36:28.803 [info] [ExtHostCursorExplorerProviderService] ExplorerProvider registered in ext host
+2026-04-13 12:36:28.803 [info] Extension activated success: anysphere.cursor-explorer — 59ms (code loading: 58ms, activate call: 1ms, activate resolved: 0ms)
+2026-04-13 12:36:28.807 [info] Extension activated success: anysphere.cursor-resolver-helper — 440ms (code loading: 438ms, activate call: 1ms, activate resolved: 1ms)
+2026-04-13 12:36:28.808 [info] Extension activated success: anysphere.cursor-shadow-workspace — 342ms (code loading: 341ms, activate call: 1ms, activate resolved: 0ms)
+2026-04-13 12:36:28.810 [info] Extension activated success: vscode.debug-auto-launch — 40ms (code loading: 39ms, activate call: 1ms, activate resolved: 0ms)
+2026-04-13 12:36:28.829 [info] Extension activated success: vscode.merge-conflict — 136ms (code loading: 128ms, activate call: 4ms, activate resolved: 4ms)
+2026-04-13 12:36:28.833 [info] [ExtHostCursorExplorerProviderService] Main thread provider registration acknowledged
+2026-04-13 12:36:28.848 [info] Extension activated success: anysphere.cursor-mcp — 822ms (code loading: 778ms, activate call: 1ms, activate resolved: 43ms)
+2026-04-13 12:40:13.123 [info] Extension host terminating: renderer closed the MessagePort
+2026-04-13 12:40:13.128 [info] Extension host terminating: renderer closed the MessagePort
+2026-04-13 12:40:13.130 [info] Extension host terminating: renderer closed the MessagePort
+2026-04-13 12:40:13.131 [info] Extension host with pid 21512 exiting with code 0
+2026-04-13 12:40:13.132 [info] Extension host terminating: renderer closed the MessagePort
+2026-04-13 12:40:13.134 [info] Extension host with pid 20876 exiting with code 0
+2026-04-13 12:40:13.138 [info] [ExtHostCursorExplorerProviderService] ExplorerProvider unregistered in ext host
+2026-04-13 12:40:13.148 [info] Extension host with pid 8148 exiting with code 0
+2026-04-13 12:40:13.159 [error] [ExtHostCursorExplorerProviderService] Main thread provider unregistration failed Canceled
+2026-04-13 12:40:13.160 [info] Extension host with pid 10852 exiting with code 0
+2026-04-13 12:40:26.631 [info] Extension host with pid 30464 started
+2026-04-13 12:40:26.631 [info] Skipping acquiring lock for c:\Users\nisha\OneDrive\Desktop\VirtualGemsCur\user3\User\workspaceStorage\af2ece1507cb769e719a3368209bc893.
+2026-04-13 12:40:26.631 [info] [ExtHostShellExec] Detecting sandbox support...
+2026-04-13 12:40:26.631 [info] [ExtHostShellExec] Platform: win32, Shell type: unknown
+2026-04-13 12:40:26.631 [info] [ExtHostShellExec] dirname: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\out\vs\workbench\api\node
+2026-04-13 12:40:26.631 [info] [ExtHostShellExec] Sandbox helper path: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\cursorsandbox.exe
+2026-04-13 12:40:26.631 [info] [ExtHostShellExec] process.resourcesPath: C:\Users\nisha\AppData\Local\Programs\cursor\resources
+2026-04-13 12:40:26.631 [info] [ExtHostShellExec] process.execPath: C:\Users\nisha\AppData\Local\Programs\cursor\Cursor.exe
+2026-04-13 12:40:26.631 [info] [shell-exec:sandbox] [isSandboxHelperSupported] Starting sandbox support check...
+2026-04-13 12:40:26.631 [info] [shell-exec:sandbox] [checkBinaryAvailable] Resolved binary path: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\cursorsandbox.exe
+2026-04-13 12:40:26.631 [info] [shell-exec:sandbox] [checkBinaryAvailable] Binary path exists: true
+2026-04-13 12:40:26.631 [info] [shell-exec:sandbox] [isSandboxHelperSupported] win32: returning false (proxy-only, no filesystem sandbox)
+2026-04-13 12:40:26.631 [info] [ExtHostShellExec] Sandbox support detected: false, platform: win32, kernelVersion: N/A
+2026-04-13 12:40:26.631 [info] [ExtHostShellExec] Initializing terminal executor with userTerminalHint: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2026-04-13 12:40:26.634 [info] Extension host with pid 28688 started
+2026-04-13 12:40:26.635 [info] Skipping acquiring lock for c:\Users\nisha\OneDrive\Desktop\VirtualGemsCur\user3\User\workspaceStorage\af2ece1507cb769e719a3368209bc893.
+2026-04-13 12:40:26.635 [info] [ExtHostShellExec] Detecting sandbox support...
+2026-04-13 12:40:26.635 [info] [ExtHostShellExec] Platform: win32, Shell type: unknown
+2026-04-13 12:40:26.635 [info] [ExtHostShellExec] dirname: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\out\vs\workbench\api\node
+2026-04-13 12:40:26.635 [info] [ExtHostShellExec] Sandbox helper path: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\cursorsandbox.exe
+2026-04-13 12:40:26.635 [info] [ExtHostShellExec] process.resourcesPath: C:\Users\nisha\AppData\Local\Programs\cursor\resources
+2026-04-13 12:40:26.635 [info] [ExtHostShellExec] process.execPath: C:\Users\nisha\AppData\Local\Programs\cursor\Cursor.exe
+2026-04-13 12:40:26.635 [info] [shell-exec:sandbox] [isSandboxHelperSupported] Starting sandbox support check...
+2026-04-13 12:40:26.635 [info] [shell-exec:sandbox] [checkBinaryAvailable] Resolved binary path: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\cursorsandbox.exe
+2026-04-13 12:40:26.635 [info] [shell-exec:sandbox] [checkBinaryAvailable] Binary path exists: true
+2026-04-13 12:40:26.635 [info] [shell-exec:sandbox] [isSandboxHelperSupported] win32: returning false (proxy-only, no filesystem sandbox)
+2026-04-13 12:40:26.635 [info] [ExtHostShellExec] Sandbox support detected: false, platform: win32, kernelVersion: N/A
+2026-04-13 12:40:26.635 [info] [ExtHostShellExec] Initializing terminal executor with userTerminalHint: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2026-04-13 12:40:26.643 [info] Eager extensions activated
+2026-04-13 12:40:26.657 [info] ExtensionService#_doActivateExtension anysphere.cursor-agent-exec, startup: true, activationEvent: '*'
+2026-04-13 12:40:26.660 [info] ExtensionService#_doActivateExtension anysphere.cursor-retrieval, startup: false, activationEvent: 'onStartupFinished'
+2026-04-13 12:40:26.803 [info] Extension host with pid 33024 started
+2026-04-13 12:40:26.804 [info] Skipping acquiring lock for c:\Users\nisha\OneDrive\Desktop\VirtualGemsCur\user3\User\workspaceStorage\af2ece1507cb769e719a3368209bc893.
+2026-04-13 12:40:26.804 [info] [ExtHostShellExec] Detecting sandbox support...
+2026-04-13 12:40:26.804 [info] [ExtHostShellExec] Platform: win32, Shell type: unknown
+2026-04-13 12:40:26.804 [info] [ExtHostShellExec] dirname: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\out\vs\workbench\api\node
+2026-04-13 12:40:26.804 [info] [ExtHostShellExec] Sandbox helper path: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\cursorsandbox.exe
+2026-04-13 12:40:26.804 [info] [ExtHostShellExec] process.resourcesPath: C:\Users\nisha\AppData\Local\Programs\cursor\resources
+2026-04-13 12:40:26.804 [info] [ExtHostShellExec] process.execPath: C:\Users\nisha\AppData\Local\Programs\cursor\Cursor.exe
+2026-04-13 12:40:26.804 [info] [shell-exec:sandbox] [isSandboxHelperSupported] Starting sandbox support check...
+2026-04-13 12:40:26.804 [info] [shell-exec:sandbox] [checkBinaryAvailable] Resolved binary path: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\cursorsandbox.exe
+2026-04-13 12:40:26.804 [info] [shell-exec:sandbox] [checkBinaryAvailable] Binary path exists: true
+2026-04-13 12:40:26.804 [info] [shell-exec:sandbox] [isSandboxHelperSupported] win32: returning false (proxy-only, no filesystem sandbox)
+2026-04-13 12:40:26.804 [info] [ExtHostShellExec] Sandbox support detected: false, platform: win32, kernelVersion: N/A
+2026-04-13 12:40:26.804 [info] [ExtHostShellExec] Initializing terminal executor with userTerminalHint: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2026-04-13 12:40:26.806 [info] Extension host with pid 8756 started
+2026-04-13 12:40:26.806 [info] Skipping acquiring lock for c:\Users\nisha\OneDrive\Desktop\VirtualGemsCur\user3\User\workspaceStorage\af2ece1507cb769e719a3368209bc893.
+2026-04-13 12:40:26.806 [info] [ExtHostShellExec] Detecting sandbox support...
+2026-04-13 12:40:26.806 [info] [ExtHostShellExec] Platform: win32, Shell type: unknown
+2026-04-13 12:40:26.806 [info] [ExtHostShellExec] dirname: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\out\vs\workbench\api\node
+2026-04-13 12:40:26.806 [info] [ExtHostShellExec] Sandbox helper path: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\cursorsandbox.exe
+2026-04-13 12:40:26.806 [info] [ExtHostShellExec] process.resourcesPath: C:\Users\nisha\AppData\Local\Programs\cursor\resources
+2026-04-13 12:40:26.806 [info] [ExtHostShellExec] process.execPath: C:\Users\nisha\AppData\Local\Programs\cursor\Cursor.exe
+2026-04-13 12:40:26.806 [info] [shell-exec:sandbox] [isSandboxHelperSupported] Starting sandbox support check...
+2026-04-13 12:40:26.806 [info] [shell-exec:sandbox] [checkBinaryAvailable] Resolved binary path: c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\resources\helpers\cursorsandbox.exe
+2026-04-13 12:40:26.806 [info] [shell-exec:sandbox] [checkBinaryAvailable] Binary path exists: true
+2026-04-13 12:40:26.806 [info] [shell-exec:sandbox] [isSandboxHelperSupported] win32: returning false (proxy-only, no filesystem sandbox)
+2026-04-13 12:40:26.806 [info] [ExtHostShellExec] Sandbox support detected: false, platform: win32, kernelVersion: N/A
+2026-04-13 12:40:26.806 [info] [ExtHostShellExec] Initializing terminal executor with userTerminalHint: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+2026-04-13 12:40:26.824 [info] Eager extensions activated
+2026-04-13 12:40:26.827 [info] ExtensionService#_doActivateExtension anysphere.cursor-always-local, startup: false, activationEvent: 'onStartupFinished'
+2026-04-13 12:40:26.836 [info] ExtensionService#_doActivateExtension anysphere.cursor-agent, startup: true, activationEvent: '*'
+2026-04-13 12:40:27.213 [info] Extension activated success: anysphere.cursor-retrieval — 550ms (code loading: 491ms, activate call: 3ms, activate resolved: 56ms)
+2026-04-13 12:40:27.337 [info] ExtensionService#_doActivateExtension anysphere.cursor-checkout, startup: true, activationEvent: '*'
+2026-04-13 12:40:27.435 [info] ExtensionService#_doActivateExtension anysphere.cursor-socket, startup: false, activationEvent: 'onStartupFinished'
+2026-04-13 12:40:27.503 [info] Extension activated success: anysphere.cursor-always-local — 634ms (code loading: 606ms, activate call: 17ms, activate resolved: 11ms)
+2026-04-13 12:40:27.506 [info] Extension activated success: anysphere.cursor-socket — 23ms (code loading: 22ms, activate call: 1ms, activate resolved: 0ms)
+2026-04-13 12:40:27.562 [info] ExtensionService#_doActivateExtension anysphere.cursor-polyfills-remote, startup: true, activationEvent: '*'
+2026-04-13 12:40:27.619 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-04-13 12:40:27.642 [info] Extension activated success: anysphere.cursor-agent — 734ms (code loading: 722ms, activate call: 3ms, activate resolved: 9ms)
+2026-04-13 12:40:27.645 [info] Extension activated success: anysphere.cursor-polyfills-remote — 56ms (code loading: 56ms, activate call: 0ms, activate resolved: 0ms)
+2026-04-13 12:40:27.646 [info] Extension activated success: vscode.git-base — 11ms (code loading: 10ms, activate call: 0ms, activate resolved: 1ms)
+2026-04-13 12:40:27.649 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-04-13 12:40:27.725 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-04-13 12:40:27.814 [info] Extension activated success: vscode.github — 47ms (code loading: 41ms, activate call: 1ms, activate resolved: 5ms)
+2026-04-13 12:40:27.933 [info] Extension activated success: vscode.git — 240ms (code loading: 75ms, activate call: 4ms, activate resolved: 161ms)
+2026-04-13 12:40:27.937 [info] Eager extensions activated
+2026-04-13 12:40:27.962 [info] ExtensionService#_doActivateExtension cursor.cursor-browser-automation, startup: false, activationEvent: 'onStartupFinished'
+2026-04-13 12:40:28.201 [info] ExtensionService#_doActivateExtension anysphere.cursor-commits, startup: false, activationEvent: 'onStartupFinished'
+2026-04-13 12:40:28.407 [info] ExtensionService#_doActivateExtension anysphere.cursor-deeplink, startup: false, activationEvent: 'onStartupFinished'
+2026-04-13 12:40:28.428 [info] ExtHostSearch [cursorIgnore] internal fileSearch start reason=cursorIgnoreCheck roots=1 include=**/.cursorignore maxResults=0 numThreads=(default) folderQueries=[{"cwd":"c:\\Users\\nisha\\OneDrive\\Desktop\\VirtualGemsCur","disregardIgnoreFiles":false,"disregardParentIgnoreFiles":true,"disregardGlobalIgnoreFiles":true,"ignoreSymlinks":false,"rgNoIgnore":false,"rgNoIgnoreParent":true,"rgNoIgnoreGlobal":true,"rgFollow":true}]
+2026-04-13 12:40:28.438 [info] ExtHostSearch c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\node_modules\@vscode\ripgrep\bin\rg.exe --files --hidden --case-sensitive --no-require-git -g '**/.cursorignore' -g '!**/.git' -g '!**/.svn' -g '!**/.hg' -g '!**/.DS_Store' -g '!**/Thumbs.db' -g '!**/node_modules' -g '!**/bower_components' -g '!**/*.code-search' --no-ignore-parent --follow --no-config --no-ignore-global
+ - cwd: c:\Users\nisha\OneDrive\Desktop\VirtualGemsCur
+ - Sibling clauses: {}
+2026-04-13 12:40:28.441 [info] Extension activated success: anysphere.cursor-checkout — 12ms (code loading: 11ms, activate call: 1ms, activate resolved: 0ms)
+2026-04-13 12:40:28.623 [info] Extension activated success: anysphere.cursor-agent-exec — 1951ms (code loading: 678ms, activate call: 30ms, activate resolved: 1243ms)
+2026-04-13 12:40:28.623 [info] Eager extensions activated
+2026-04-13 12:40:28.636 [info] ExtensionService#_doActivateExtension anysphere.cursor-explorer, startup: false, activationEvent: 'onStartupFinished'
+2026-04-13 12:40:28.645 [info] ExtensionService#_doActivateExtension anysphere.cursor-mcp, startup: false, activationEvent: 'onStartupFinished'
+2026-04-13 12:40:28.660 [info] ExtHostSearch Search finished. Stats: {"cmdTime":231,"fileWalkTime":231,"directoriesWalked":0,"filesWalked":0,"cmdResultCount":0}
+2026-04-13 12:40:28.661 [info] ExtHostSearch [cursorIgnore] internal fileSearch done in 234ms limitHit=false failed=false resultCount=0 cmdTime=231 fileWalkTime=231 providerTime=(unknown)
+2026-04-13 12:40:28.975 [info] ExtensionService#_doActivateExtension anysphere.cursor-resolver-helper, startup: false, activationEvent: 'onStartupFinished'
+2026-04-13 12:40:29.200 [info] ExtensionService#_doActivateExtension anysphere.cursor-shadow-workspace, startup: false, activationEvent: 'onStartupFinished'
+2026-04-13 12:40:29.283 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-04-13 12:40:29.287 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-04-13 12:40:29.309 [info] Extension activated success: cursor.cursor-browser-automation — 242ms (code loading: 239ms, activate call: 1ms, activate resolved: 2ms)
+2026-04-13 12:40:29.313 [info] Extension activated success: anysphere.cursor-commits — 207ms (code loading: 204ms, activate call: 1ms, activate resolved: 2ms)
+2026-04-13 12:40:29.314 [info] Extension activated success: anysphere.cursor-deeplink — 230ms (code loading: 229ms, activate call: 1ms, activate resolved: 0ms)
+2026-04-13 12:40:29.315 [info] [ExtHostCursorExplorerProviderService] ExplorerProvider registered in ext host
+2026-04-13 12:40:29.315 [info] Extension activated success: anysphere.cursor-explorer — 10ms (code loading: 9ms, activate call: 1ms, activate resolved: 0ms)
+2026-04-13 12:40:29.319 [info] Extension activated success: anysphere.cursor-resolver-helper — 201ms (code loading: 199ms, activate call: 1ms, activate resolved: 1ms)
+2026-04-13 12:40:29.323 [info] Extension activated success: anysphere.cursor-shadow-workspace — 83ms (code loading: 83ms, activate call: 0ms, activate resolved: 0ms)
+2026-04-13 12:40:29.324 [info] Extension activated success: vscode.debug-auto-launch — 5ms (code loading: 4ms, activate call: 1ms, activate resolved: 0ms)
+2026-04-13 12:40:29.339 [info] Extension activated success: vscode.merge-conflict — 24ms (code loading: 18ms, activate call: 3ms, activate resolved: 3ms)
+2026-04-13 12:40:29.358 [info] [ExtHostCursorExplorerProviderService] Main thread provider registration acknowledged
+2026-04-13 12:40:29.371 [info] Extension activated success: anysphere.cursor-mcp — 384ms (code loading: 329ms, activate call: 2ms, activate resolved: 53ms)
+2026-04-13 12:43:29.532 [error] ConnectError: [aborted] read ECONNRESET
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at Promise.reject (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:392442)
+	at ClientHttp2Stream.<anonymous> (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:390974)
+	at ClientHttp2Stream.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-13 12:43:29.553 [error] ConnectError: [aborted] read ECONNRESET
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at Promise.reject (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:392442)
+	at ClientHttp2Stream.<anonymous> (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:390974)
+	at ClientHttp2Stream.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-13 12:43:29.554 [error] ConnectError: [aborted] read ECONNRESET
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at Promise.reject (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:392442)
+	at ClientHttp2Stream.<anonymous> (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:390974)
+	at ClientHttp2Stream.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-13 12:43:29.555 [error] ConnectError: [aborted] read ECONNRESET
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at Promise.reject (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:392442)
+	at ClientHttp2Stream.<anonymous> (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:390974)
+	at ClientHttp2Stream.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-13 12:43:29.557 [error] ConnectError: [aborted] read ECONNRESET
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at Promise.reject (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:392442)
+	at ClientHttp2Stream.<anonymous> (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:390974)
+	at ClientHttp2Stream.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-13 12:43:31.201 [error] ConnectError: [unavailable]
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-13 12:43:31.960 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-13 12:45:16.400 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-13 12:45:17.188 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-13 12:45:20.197 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-13 12:45:22.254 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-13 12:45:23.224 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-13 12:45:26.219 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-13 12:45:35.259 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-13 12:45:38.255 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-13 12:45:56.283 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-13 14:46:11.139 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-13 14:46:12.123 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-13 14:46:15.116 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-13 14:46:18.123 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-14 07:00:46.562 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-14 17:03:23.410 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-14 17:03:23.410 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-14 17:03:25.128 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-18 10:46:25.925 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-18 10:46:26.945 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-18 10:46:27.130 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-18 10:46:30.178 [error] ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at ClientHttp2Session.a (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:389282)
+	at ClientHttp2Session.emit (node:events:519:28)
+	at emitClose (node:internal/http2/core:1167:10)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-18 10:55:27.129 [error] ConnectError: [internal] Stream closed with error code NGHTTP2_REFUSED_STREAM
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at Promise.reject (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:392442)
+	at ClientHttp2Stream.<anonymous> (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:390974)
+	at ClientHttp2Stream.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-18 10:55:27.144 [error] ConnectError: [internal] Stream closed with error code NGHTTP2_REFUSED_STREAM
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at Promise.reject (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:392442)
+	at ClientHttp2Stream.<anonymous> (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:390974)
+	at ClientHttp2Stream.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-18 11:10:27.686 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:javascript'
+2026-04-18 11:10:31.799 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-04-18 11:10:37.737 [info] Extension activated success: vscode.typescript-language-features — 8945ms (code loading: 3996ms, activate call: 298ms, activate resolved: 4651ms)
+2026-04-18 11:10:37.852 [info] Extension activated success: vscode.emmet — 666ms (code loading: 610ms, activate call: 56ms, activate resolved: 0ms)
+2026-04-18 11:10:55.768 [info] ExtensionService#_doActivateExtension vscode.css-language-features, startup: false, activationEvent: 'onLanguage:css'
+2026-04-18 11:10:59.022 [info] Extension activated success: vscode.css-language-features — 3251ms (code loading: 757ms, activate call: 97ms, activate resolved: 2397ms)
+2026-04-18 11:17:36.759 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onTerminalQuickFixRequest:ms-vscode.npm-command'
+2026-04-18 11:17:38.107 [info] Extension activated success: vscode.npm — 1343ms (code loading: 796ms, activate call: 3ms, activate resolved: 544ms)
+2026-04-18 11:17:43.160 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-04-18 11:17:43.883 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-04-18 11:17:44.211 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:json'
+2026-04-18 11:17:44.884 [info] Extension activated success: vscode.configuration-editing — 724ms (code loading: 723ms, activate call: 1ms, activate resolved: 0ms)
+2026-04-18 11:17:44.888 [info] Extension activated success: vscode.extension-editing — 328ms (code loading: 326ms, activate call: 2ms, activate resolved: 0ms)
+2026-04-18 11:17:46.041 [info] Extension activated success: vscode.json-language-features — 1822ms (code loading: 670ms, activate call: 1ms, activate resolved: 1151ms)
+2026-04-18 18:44:46.977 [error] Error: read ECONNRESET
+	at TLSWrap.onStreamRead (node:internal/stream_base_commons:216:20)
+2026-04-18 19:35:16.456 [error] ConnectError: [aborted] read ECONNRESET
+	at o.from (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:1017208)
+	at B (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:380335)
+	at Promise.reject (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:392442)
+	at ClientHttp2Stream.<anonymous> (c:\Users\nisha\AppData\Local\Programs\cursor\resources\app\extensions\cursor-always-local\dist\main.js:2:390974)
+	at ClientHttp2Stream.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2026-04-18 19:49:13.577 [info] Extension host terminating: renderer closed the MessagePort
+2026-04-18 19:49:13.771 [info] Extension host terminating: renderer closed the MessagePort
+2026-04-18 19:49:13.774 [info] Extension host terminating: renderer closed the MessagePort
+2026-04-18 19:49:13.998 [info] Extension host terminating: renderer closed the MessagePort
+2026-04-18 19:49:14.398 [info] Extension host with pid 8756 exiting with code 0
+2026-04-18 19:49:15.294 [info] Extension host with pid 30464 exiting with code 0
+2026-04-18 19:49:16.374 [info] Extension host with pid 28688 exiting with code 0
+2026-04-18 19:49:19.072 [info] [ExtHostCursorExplorerProviderService] ExplorerProvider unregistered in ext host
+2026-04-18 19:49:22.493 [error] [ExtHostCursorExplorerProviderService] Main thread provider unregistration failed Canceled
+2026-04-18 19:49:22.545 [info] Extension host with pid 33024 exiting with code 0

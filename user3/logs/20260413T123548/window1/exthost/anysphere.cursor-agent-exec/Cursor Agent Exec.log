@@ -1,0 +1,24 @@
+2026-04-13 12:36:24.675 [info] rg_diagnostics.startup {"rgPath":"c:\\Users\\nisha\\AppData\\Local\\Programs\\cursor\\resources\\app\\node_modules\\@vscode\\ripgrep\\bin\\rg.exe","rgPathExists":true,"rgParentDirExists":true,"platform":"win32","arch":"x64","nodeVersion":"v22.22.1","extensionPath":"c:\\Users\\nisha\\AppData\\Local\\Programs\\cursor\\resources\\app\\extensions\\cursor-agent-exec","execPath":"C:\\Users\\nisha\\AppData\\Local\\Programs\\cursor\\Cursor.exe","uiKind":"desktop","rgFileSize":4309288,"rgFileMode":"100666","rgIsFile":true,"parentDirContents":["rg.exe"],"grandparentDirExists":true,"grandparentDirContents":["bin","build","jsconfig.json","lib","LICENSE","node_modules","package.json"]}
+2026-04-13 12:36:24.675 [info] cursor_agent_exec.startup.workspace_paths {"workspacePathCount":0,"workspacePaths":[]}
+2026-04-13 12:36:24.675 [info] cursor_agent_exec.startup.activation_latency {"durationMs":107}
+2026-04-13 12:40:28.653 [info] rg_diagnostics.startup {"rgPath":"c:\\Users\\nisha\\AppData\\Local\\Programs\\cursor\\resources\\app\\node_modules\\@vscode\\ripgrep\\bin\\rg.exe","rgPathExists":true,"rgParentDirExists":true,"platform":"win32","arch":"x64","nodeVersion":"v22.22.1","extensionPath":"c:\\Users\\nisha\\AppData\\Local\\Programs\\cursor\\resources\\app\\extensions\\cursor-agent-exec","execPath":"C:\\Users\\nisha\\AppData\\Local\\Programs\\cursor\\Cursor.exe","uiKind":"desktop","rgFileSize":4309288,"rgFileMode":"100666","rgIsFile":true,"parentDirContents":["rg.exe"],"grandparentDirExists":true,"grandparentDirContents":["bin","build","jsconfig.json","lib","LICENSE","node_modules","package.json"]}
+2026-04-13 12:40:28.656 [info] cursor_agent_exec.startup.workspace_paths {"workspacePathCount":1,"workspacePaths":["c:\\Users\\nisha\\OneDrive\\Desktop\\VirtualGemsCur"]}
+2026-04-13 12:40:28.656 [info] cursor_agent_exec.startup.activation_latency {"durationMs":1270}
+2026-04-13 14:46:10.785 [warning] Failed to sync managed skills from dashboard {"error":"ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh"}
+2026-04-14 07:00:43.741 [warning] Failed to sync managed skills from dashboard {"error":"ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh"}
+2026-04-14 17:03:21.559 [warning] Failed to sync managed skills from dashboard {"error":"ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh"}
+2026-04-18 10:46:24.403 [warning] Failed to sync managed skills from dashboard {"error":"ConnectError: [unavailable] getaddrinfo ENOTFOUND api2.cursor.sh"}
+2026-04-18 11:13:25.259 [warning] [watchdog, LocalWriteExecutor] permissionsService.shouldBlockWrite still not completed after 3000ms
+2026-04-18 11:14:03.941 [warning] [watchdog, LocalReadExecutor] permissionsService.shouldBlockRead still not completed after 3000ms
+2026-04-18 11:19:16.363 [warning] [watchdog, LocalWriteExecutor] permissionsService.shouldBlockWrite still not completed after 3000ms
+2026-04-18 19:14:13.574 [warning] [watchdog, LocalReadExecutor] permissionsService.shouldBlockRead still not completed after 3000ms
+2026-04-18 19:14:13.618 [warning] [watchdog, LocalReadExecutor] permissionsService.shouldBlockRead still not completed after 3000ms
+2026-04-18 19:14:13.641 [warning] [watchdog, LocalReadExecutor] permissionsService.shouldBlockRead still not completed after 3000ms
+2026-04-18 19:14:13.650 [warning] [watchdog, LocalReadExecutor] permissionsService.shouldBlockRead still not completed after 3000ms
+2026-04-18 19:14:13.666 [warning] [watchdog, LocalReadExecutor] permissionsService.shouldBlockRead still not completed after 3000ms
+2026-04-18 19:14:13.746 [warning] [watchdog, LocalReadExecutor] permissionsService.shouldBlockRead still not completed after 3000ms
+2026-04-18 19:14:13.780 [warning] [watchdog, LocalReadExecutor] permissionsService.shouldBlockRead still not completed after 3000ms
+2026-04-18 19:14:13.900 [warning] [watchdog, LocalReadExecutor] permissionsService.shouldBlockRead still not completed after 3000ms
+2026-04-18 19:14:13.901 [warning] [watchdog, LocalReadExecutor] permissionsService.shouldBlockRead still not completed after 3000ms
+2026-04-18 19:18:57.231 [warning] [watchdog, LocalWriteExecutor] permissionsService.shouldBlockWrite still not completed after 3000ms
+2026-04-18 19:20:42.848 [warning] [watchdog, LocalReadExecutor] permissionsService.shouldBlockRead still not completed after 3000ms

@@ -1,0 +1,14 @@
+[2026-04-09T08:16:19.099Z] Initializing Cursor Hooks Service...
+[2026-04-09T08:16:19.099Z] Claude user config path: c:\Users\nisha\.claude\settings.json
+[2026-04-09T08:16:19.099Z] Project config path: c:\Users\nisha\OneDrive\Desktop\VirtualGemsCur\.cursor\hooks.json
+[2026-04-09T08:16:19.099Z] Claude project config path: c:\Users\nisha\OneDrive\Desktop\VirtualGemsCur\.claude\settings.json
+[2026-04-09T08:16:19.099Z] Claude project local config path: c:\Users\nisha\OneDrive\Desktop\VirtualGemsCur\.claude\settings.local.json
+[2026-04-09T08:16:19.099Z] User config path: c:\Users\nisha\.cursor\hooks.json
+[2026-04-09T08:16:19.099Z] Enterprise config path: file:///c%3A/ProgramData/Cursor/hooks.json
+[2026-04-09T08:16:19.099Z] Reloading hooks configuration...
+[2026-04-09T08:16:19.102Z] No Claude user settings found
+[2026-04-09T08:17:20.101Z] No enterprise hooks configuration found
+[2026-04-09T08:17:20.103Z] No user hooks configuration found
+[2026-04-09T08:17:20.105Z] No project hooks configuration found
+[2026-04-09T08:17:20.106Z] Refreshing team hooks...
+[2026-04-09T08:17:20.106Z] Cursor Hooks Service initialized successfully
