@@ -1,0 +1,123 @@
+.jewelry-page .jewelry-banner {
+  padding: 14px 16px;
+  margin-bottom: 8px;
+}
+
+.jewelry-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.jewelry-card {
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.jewelry-card__imageWrap {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  background: var(--surface-2);
+}
+
+.jewelry-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.jewelry-card__placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #c5cad3;
+}
+
+.jewelry-card__body {
+  padding: 14px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.jewelry-card__title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 650;
+  color: var(--text);
+}
+
+.jewelry-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.jewelry-tag {
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--muted);
+}
+
+.jewelry-card__price {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #b8860b;
+}
+
+.jewelry-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 4px;
+}
+
+/* Recommendations horizontal strip */
+.vg-rec-scroll {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 4px 4px 12px;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.vg-rec-scroll .jewelry-card {
+  flex: 0 0 min(280px, 85vw);
+  scroll-snap-align: start;
+}
+
+.vg-rec-scroll .jewelry-card__actions {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.vg-rec-scroll .jewelry-card__actions .btn {
+  width: 100%;
+  justify-content: center;
+}
+
+.rec-page {
+  display: grid;
+  gap: 20px;
+}
+
+.rec-subheading {
+  margin: 0 0 8px 0;
+  font-size: 1.2rem;
+  font-weight: 650;
+  color: var(--text);
+}

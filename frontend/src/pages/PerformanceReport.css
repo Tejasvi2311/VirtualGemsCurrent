@@ -1,0 +1,76 @@
+.simple-perf-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.simple-perf-header {
+  margin-bottom: 1.5rem;
+}
+
+.simple-perf-header h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.8rem;
+}
+
+.simple-perf-actions {
+  margin-bottom: 1.5rem;
+}
+
+.simple-perf-table-wrapper {
+  overflow-x: auto;
+}
+
+.simple-perf-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+.simple-perf-table th,
+.simple-perf-table td {
+  padding: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  vertical-align: top;
+}
+
+.simple-perf-table th {
+  background: rgba(255, 255, 255, 0.05);
+  font-weight: 600;
+}
+
+.simple-perf-table code {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-family: monospace;
+}
+
+.simple-score-tag {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #e2b714;
+}
+
+.simple-perf-logs h3 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+.simple-log-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 200px;
+  overflow-y: auto;
+  font-family: monospace;
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+.simple-log-list li {
+  padding: 0.3rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}

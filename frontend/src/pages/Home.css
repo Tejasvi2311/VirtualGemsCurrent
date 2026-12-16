@@ -1,0 +1,147 @@
+.home {
+  display: grid;
+  gap: 28px;
+}
+
+.home-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 40px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.home-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("../assets/hero-jewelry-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  filter: blur(7px);
+  transform: scale(1.08);
+  z-index: 0;
+}
+
+.home-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 253, 247, 0.68);
+  z-index: 0;
+}
+
+.home-hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+.home-eyebrow {
+  margin: 0 0 10px 0;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+  color: #6b7280;
+}
+
+.home-title {
+  margin: 0 0 12px 0;
+  font-size: clamp(1.55rem, 2.6vw, 2.1rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  color: var(--text);
+  max-width: 18ch;
+}
+
+.home-lead {
+  margin: 0 0 22px 0;
+  font-size: 1.02rem;
+  color: var(--muted);
+  line-height: 1.6;
+  max-width: 62ch;
+}
+
+.home-cta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.home-h2 {
+  margin: 0 0 16px 0;
+  font-size: 1.25rem;
+  font-weight: 650;
+  color: var(--text);
+}
+
+.home-h2--tight {
+  margin-bottom: 6px;
+}
+
+.home-muted {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+.home-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 768px) {
+  .home-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.home-step {
+  padding: 18px 18px 20px;
+}
+
+.home-step__num {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  color: #ffffff;
+  background: var(--primary);
+  margin-bottom: 10px;
+}
+
+.home-step h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.02rem;
+  font-weight: 650;
+  color: var(--text);
+}
+
+.home-step p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.94rem;
+  line-height: 1.55;
+}
+
+.home-ctaBand {
+  padding: 22px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.home-ctaBand__actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}

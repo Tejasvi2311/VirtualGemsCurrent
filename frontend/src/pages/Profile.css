@@ -1,0 +1,30 @@
+.profile-page .profile-guest {
+  padding: 18px;
+}
+
+.profile-card {
+  padding: 20px 22px;
+  max-width: 520px;
+}
+
+.profile-dl {
+  margin: 0;
+  display: grid;
+  gap: 16px;
+}
+
+.profile-dl dt {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #8b919c;
+  font-weight: 650;
+  margin-bottom: 4px;
+}
+
+.profile-dl dd {
+  margin: 0;
+  font-size: 1.02rem;
+  color: var(--text);
+  font-weight: 550;
+}

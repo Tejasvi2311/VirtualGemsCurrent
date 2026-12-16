@@ -1,0 +1,122 @@
+/* VirtualGems — light, minimal professional theme */
+
+:root {
+  --bg: #fbfaf4;
+  --surface: #ffffff;
+  --surface-2: #faf3dd;
+  --text: #1a1d24;
+  --muted: #5c6370;
+  --primary: #f0c24f;
+  --primary-hover: #e2b23d;
+  --accent: #f7df8f;
+  --border: #ece2c3;
+  --shadow: 0 8px 28px rgba(26, 29, 36, 0.08);
+  --radius: 14px;
+  --max: 1120px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial,
+    "Apple Color Emoji", "Segoe UI Emoji";
+  background: var(--bg);
+  background-image: linear-gradient(180deg, #fffdf7 0%, #fbf7ea 45%, #f8f2df 100%);
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.container {
+  width: min(var(--max), calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid var(--primary);
+  background: var(--primary);
+  color: #3f3211;
+  cursor: pointer;
+  font-weight: 550;
+  transition: background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn:hover:not(:disabled) {
+  background: var(--primary-hover);
+  border-color: var(--primary-hover);
+  box-shadow: 0 4px 14px rgba(226, 178, 61, 0.35);
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.btn.secondary {
+  background: var(--surface);
+  color: var(--text);
+  border-color: var(--border);
+  font-weight: 550;
+}
+
+.btn.secondary:hover:not(:disabled) {
+  background: var(--surface-2);
+  border-color: #cfd4dc;
+  box-shadow: none;
+}
+
+.input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: #ffffff;
+  color: var(--text);
+  outline: none;
+}
+
+.input:focus {
+  border-color: rgba(226, 178, 61, 0.65);
+  box-shadow: 0 0 0 3px rgba(226, 178, 61, 0.18);
+}
+
+.input::placeholder {
+  color: #8b919c;
+}
+
+.muted {
+  color: var(--muted);
+}

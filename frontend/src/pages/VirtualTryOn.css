@@ -1,0 +1,152 @@
+.tryon-section-title {
+  margin: 0 0 8px 0;
+  font-size: 1.05rem;
+  font-weight: 650;
+  color: var(--text);
+}
+
+.tryon-section-title--spaced {
+  margin-top: 18px;
+}
+
+.tryonStage {
+  position: relative;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 16px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto;
+  min-height: 360px;
+  max-height: 52vh;
+  aspect-ratio: 3 / 4;
+}
+
+.tryonVideo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scaleX(-1);
+}
+
+.tryonCanvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  transform: scaleX(-1);
+}
+
+.tryonError {
+  border-color: rgba(180, 35, 24, 0.35);
+  background: rgba(180, 35, 24, 0.08);
+  color: #7a2717;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tryonSelection {
+  margin-top: 12px;
+  display: grid;
+  gap: 10px;
+}
+
+.tryonSelectionRow {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.tryonSelectedText {
+  margin: 0;
+}
+
+.tryonList {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.tryonItem {
+  padding: 12px;
+}
+
+.tryonItemMain {
+  display: grid;
+  gap: 8px;
+}
+
+.tryonItemTitle {
+  font-size: 14px;
+  color: var(--text);
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.tryonItemTitle--compact {
+  -webkit-line-clamp: 1;
+}
+
+.tryonItemActions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.tryonItemTop {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.tryonThumb {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  border-radius: 10px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.tryonThumb--selected {
+  width: 44px;
+  height: 44px;
+}
+
+.tryonThumb--placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 600;
+  color: #a8aeb8;
+}
+
+@media (max-width: 768px) {
+  .tryonStage {
+    max-width: 100%;
+    min-height: 320px;
+    max-height: 48vh;
+  }
+
+  .tryonList {
+    grid-template-columns: 1fr;
+  }
+}
+
+.tryonSelectionCompact {
+  margin-top: 12px;
+  padding: 10px 12px;
+}
+
